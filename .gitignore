@@ -1,0 +1,90 @@
+# ==============================================================================
+# JuruIF .gitignore — Security-First & Minimal
+# ==============================================================================
+
+# Environment variables & secrets (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node.js / Next.js / Playwright
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+playwright-report/
+test-results/
+
+# ML Models, Checkpoints & Large Local Artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+ml/artifacts/
+ml/checkpoints/
+ml/runs/
+wandb/
+.cache/
+
+# Raw/Sensitive Data (keep structure via .gitkeep; commit only approved data)
+data/raw/*
+data/private/*
+!data/.gitkeep
+
+# Non-public workspace folders & governance files (excluded from public GitHub release)
+/.agent/
+/.agent-config/
+/docs/
+/tasks/
+/tests/
+/scripts/
+/infrastructure/
+/graphify-out/
+/AGENTS.md
+/GEMINI.md
+/README_juruif.md
+
+# Admin UI (excluded from public Guest & Student release)
+/frontend/src/app/admin/
+/frontend/src/components/admin/
+/frontend/src/lib/admin-helpers.ts
+/frontend/tests/admin-dashboard.test.ts
+/frontend/e2e/
+
+# OS & Editor local files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*.log

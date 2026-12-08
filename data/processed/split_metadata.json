@@ -1,0 +1,28 @@
+{
+  "dataset_format": "yaml_v1",
+  "domains": [
+    "tugas_akhir"
+  ],
+  "intent_files": [
+    "data/intent/Intents_TugasAkhir.yaml"
+  ],
+  "answer_files": [
+    "data/answer/Answers_TugasAkhir.yaml"
+  ],
+  "dataset_sha256": "35cf0d1fd5443b494cf13cd405abde71ebb328382365b3292440989d499b03a5",
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "total_rows": 1840,
+  "num_intents": 92,
+  "splits": {
+    "train": 1472,
+    "val": 184,
+    "test": 184
+  },
+  "model_checkpoint": "indobenchmark/indobert-base-p1",
+  "out_of_scope_threshold": 0.65
+}

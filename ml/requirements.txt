@@ -1,0 +1,15 @@
+# JuruIF Decoupled ML Microservice Dependencies (docs/TECH_STACK.md Section 2.3)
+# Install CUDA-enabled PyTorch separately if targeting NVIDIA RTX 3050 GPU:
+#   uv pip install --python .\.venv\Scripts\python.exe torch --index-url https://download.pytorch.org/whl/cu124
+
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+torch>=2.5.0
+transformers>=4.46.0,<5.0.0
+safetensors>=0.4.5
+accelerate>=1.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+PyYAML>=6.0.0

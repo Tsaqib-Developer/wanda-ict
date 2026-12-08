@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Light Mode Palette (:root) — docs/UI_UX_DESIGN.md Section 3.1.2 */
+:root {
+  --bg-main: #FAFAFA;
+  --bg-surface: #FFFFFF;
+  --bg-user-bubble: #F3F4F6;
+  --border-default: #E5E7EB;
+  --accent-primary: #FEF116;
+  --text-on-accent: #111827;
+  --accent-alt: #D9C800;
+  --accent-text-accessible: #6B5E00;
+  --accent-muted: rgba(254, 241, 22, 0.15);
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+  --semantic-success: #15803D;
+  --semantic-success-bg: #F0FDF4;
+  --semantic-warning: #B45309;
+  --semantic-warning-bg: #FFFBEB;
+  --semantic-danger: #B91C1C;
+  --semantic-danger-bg: #FEF2F2;
+  --semantic-info: #1D4ED8;
+  --semantic-info-bg: #EFF6FF;
+  --focus-ring: #111827;
+  --focus-ring-offset: #FEF116;
+}
+
+/* Primary Palette — Dark Mode (.dark) — docs/UI_UX_DESIGN.md Section 3.1.1 */
+.dark {
+  --bg-main: #0D0F12;
+  --bg-surface: #171A21;
+  --bg-user-bubble: #232732;
+  --border-default: #262B36;
+  --accent-primary: #FEF116;
+  --text-on-accent: #0D0F12;
+  --accent-alt: #FEF116;
+  --accent-text-accessible: #FEF116;
+  --accent-muted: rgba(254, 241, 22, 0.15);
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --semantic-success: #4ADE80;
+  --semantic-success-bg: rgba(74, 222, 128, 0.12);
+  --semantic-warning: #FBBF24;
+  --semantic-warning-bg: rgba(251, 191, 36, 0.12);
+  --semantic-danger: #F87171;
+  --semantic-danger-bg: rgba(248, 113, 113, 0.12);
+  --semantic-info: #60A5FA;
+  --semantic-info-bg: rgba(96, 165, 250, 0.12);
+  --focus-ring: #FEF116;
+  --focus-ring-offset: #0D0F12;
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-plus-jakarta), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* WCAG 2.1 AA high-contrast focus visibility (Section 3.1.3 & 6.2) */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--focus-ring-offset);
+}
+
+/* Hide native scrollbar while preserving horizontal/vertical scroll interaction */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Reduced motion support (WCAG 2.1 Section 6.2) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

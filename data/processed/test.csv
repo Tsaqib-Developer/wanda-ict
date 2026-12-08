@@ -1,0 +1,185 @@
+Intent,label_id,question,question_clean
+TugasAkhirArtikel_Abstrak_Contoh,0,Dapatkah diberikan contoh abstrak artikel ilmiah?,Dapatkah diberikan contoh abstrak artikel ilmiah?
+TugasAkhirArtikel_Abstrak_Contoh,0,Di mana mahasiswa dapat melihat contoh abstrak artikel ilmiah yang baik?,Di mana mahasiswa dapat melihat contoh abstrak artikel ilmiah yang baik?
+TugasAkhirArtikel_Abstrak_IsiKonten,1,Abstrak artikel itu isinya apa aja?,Abstrak artikel itu isinya apa aja?
+TugasAkhirArtikel_Abstrak_IsiKonten,1,Ketentuan abstrak artikel dlm juknis gmn?,Ketentuan abstrak artikel dlm juknis gmn?
+TugasAkhirArtikel_ArtikelIlmiah_KewajibanPublikasiIlmiah,2,Publikasi ilmih wajib ga bg perguruan tinggi?,Publikasi ilmih wajib ga bg perguruan tinggi?
+TugasAkhirArtikel_ArtikelIlmiah_KewajibanPublikasiIlmiah,2,Apa dasar yang mewajibkan perguruan tinggi melakukan publikasi ilmiah?,Apa dasar yang mewajibkan perguruan tinggi melakukan publikasi ilmiah?
+TugasAkhirArtikel_ArtikelIlmiah_PosisiArtikelIlmiahTerindeksScopusIndonesia,3,Bagaimana peringkat Indonesia dalam jumlah publikasi artikel ilmiah terindeks Scopus?,Bagaimana peringkat Indonesia dalam jumlah publikasi artikel ilmiah terindeks Scopus?
+TugasAkhirArtikel_ArtikelIlmiah_PosisiArtikelIlmiahTerindeksScopusIndonesia,3,Mohon dijelaskan posisi Indonesia dibandingkan negara lain dalam publikasi Scopus.,Mohon dijelaskan posisi Indonesia dibandingkan negara lain dalam publikasi Scopus.
+TugasAkhirArtikel_ArtikelIlmiah_Template,4,Minta contoh template artikel ilmiah dong,Minta contoh template artikel ilmiah dong
+TugasAkhirArtikel_ArtikelIlmiah_Template,4,Template resmi artikel TA jurusan TI ada ga?,Template resmi artikel TA jurusan TI ada ga?
+TugasAkhirArtikel_EtikaPublikasi_Definisi,5,"Integritas akademik, parafrase, & plagiarisme dlm etika publikasi gmn?","Integritas akademik, parafrase, & plagiarisme dlm etika publikasi gmn?"
+TugasAkhirArtikel_EtikaPublikasi_Definisi,5,Etika publikasi itu maksudnya apa sih?,Etika publikasi itu maksudnya apa sih?
+TugasAkhirArtikel_Hasil_IsiKonten,6,Struktur bagian hasil artikel dlm juknis gmn?,Struktur bagian hasil artikel dlm juknis gmn?
+TugasAkhirArtikel_Hasil_IsiKonten,6,Berapa proporsi penulisan bagian hasil dalam artikel ilmiah?,Berapa proporsi penulisan bagian hasil dalam artikel ilmiah?
+TugasAkhirArtikel_Judul_JenisJudul,7,Jenis judul yg dipakai utk artikel TA apa?,Jenis judul yg dipakai utk artikel TA apa?
+TugasAkhirArtikel_Judul_JenisJudul,7,"Apa perbedaan judul deklaratif, deskriptif, dan interogatif?","Apa perbedaan judul deklaratif, deskriptif, dan interogatif?"
+TugasAkhirArtikel_Judul_Tips,8,"Tips bikin judul yg singkat, jelas, & informatif gmn?","Tips bikin judul yg singkat, jelas, & informatif gmn?"
+TugasAkhirArtikel_Judul_Tips,8,Gimana sih tips bikin judul artikel yang bagus?,Gimana sih tips bikin judul artikel yang bagus?
+TugasAkhirArtikel_JurnalInternasionalBereputasi_Definisi,9,Apa itu jurnal intl. bereputasi?,Apa itu jurnal intl. bereputasi?
+TugasAkhirArtikel_JurnalInternasionalBereputasi_Definisi,9,Apakah jurnal terindeks Scopus atau Web of Science termasuk jurnal internasional bereputasi?,Apakah jurnal terindeks Scopus atau Web of Science termasuk jurnal internasional bereputasi?
+TugasAkhirArtikel_JurnalInternasional_Definisi,10,Apa bedanya jurnal internasional sama jurnal nasional?,Apa bedanya jurnal internasional sama jurnal nasional?
+TugasAkhirArtikel_JurnalInternasional_Definisi,10,Jurnal seperti apa yang dikategorikan sebagai jurnal internasional?,Jurnal seperti apa yang dikategorikan sebagai jurnal internasional?
+TugasAkhirArtikel_JurnalNasionalTerakreditasi_Definisi,11,Mohon dijelaskan pengertian jurnal nasional terakreditasi.,Mohon dijelaskan pengertian jurnal nasional terakreditasi.
+TugasAkhirArtikel_JurnalNasionalTerakreditasi_Definisi,11,Apa yg dimaksud jurnl nasional terakreditsi?,Apa yg dimaksud jurnl nasional terakreditsi?
+TugasAkhirArtikel_JurnalNasional_Definisi,12,Pengertian jurnal nasonal apa?,Pengertian jurnal nasonal apa?
+TugasAkhirArtikel_JurnalNasional_Definisi,12,Jurnal nsional itu yg sprti apa?,Jurnal nsional itu yg sprti apa?
+TugasAkhirArtikel_KepengaranganDanAfiliasi_Ketentuan,13,Aturan penulis korespondnsi artikel apa?,Aturan penulis korespondnsi artikel apa?
+TugasAkhirArtikel_KepengaranganDanAfiliasi_Ketentuan,13,Format penulisan afiliasi artikel dlm juknis gmn?,Format penulisan afiliasi artikel dlm juknis gmn?
+TugasAkhirArtikel_Metodologi_IsiKonten,14,Apa sj isi konten metodologi TA artikel ilmiah?,Apa sj isi konten metodologi TA artikel ilmiah?
+TugasAkhirArtikel_Metodologi_IsiKonten,14,Komponen metodolgi artikel ilmiah apa sj?,Komponen metodolgi artikel ilmiah apa sj?
+TugasAkhirArtikel_Parafrase_Jenis,15,Parafrase itu ada berapa macam sih?,Parafrase itu ada berapa macam sih?
+TugasAkhirArtikel_Parafrase_Jenis,15,Jenis parafrase yang bagus buat artikel yang mana?,Jenis parafrase yang bagus buat artikel yang mana?
+TugasAkhirArtikel_PelanggaranIntegrasi_Definisi,16,Jenis pelanggaran integritas akdemik apa sj?,Jenis pelanggaran integritas akdemik apa sj?
+TugasAkhirArtikel_PelanggaranIntegrasi_Definisi,16,Contoh pelanggaran integritas dalam karya ilmiah apa aja?,Contoh pelanggaran integritas dalam karya ilmiah apa aja?
+TugasAkhirArtikel_Pembahasan_IsiKonten,17,Pembahasan artikel porsinya berapa persen?,Pembahasan artikel porsinya berapa persen?
+TugasAkhirArtikel_Pembahasan_IsiKonten,17,Berapa proporsi penulisan bagian pembahasan dalam artikel ilmiah?,Berapa proporsi penulisan bagian pembahasan dalam artikel ilmiah?
+TugasAkhirArtikel_Pendahuluan_IsiKonten,18,Pendahuluan artikel porsinya berapa persen?,Pendahuluan artikel porsinya berapa persen?
+TugasAkhirArtikel_Pendahuluan_IsiKonten,18,Pendahuluan artkel isinya apa aja?,Pendahuluan artkel isinya apa aja?
+TugasAkhirArtikel_PenulisanArtikelIlmiah_Struktur,19,Bagian artikel ilmiah porsinya masing-masing berapa persen?,Bagian artikel ilmiah porsinya masing-masing berapa persen?
+TugasAkhirArtikel_PenulisanArtikelIlmiah_Struktur,19,Aku mau tahu urutan bagian artikel jurnal dong,Aku mau tahu urutan bagian artikel jurnal dong
+TugasAkhirArtikel_Publikasi_SkemaPembiayaanPublikasi,20,Aku mau tahu pembiayaan publikasi TA dong,Aku mau tahu pembiayaan publikasi TA dong
+TugasAkhirArtikel_Publikasi_SkemaPembiayaanPublikasi,20,Bagaimana ketentuan pembiayaan publikasi menurut petunjuk teknis?,Bagaimana ketentuan pembiayaan publikasi menurut petunjuk teknis?
+TugasAkhirArtikel_Referensi_Penulisan,21,Format refrensi artikl jurnal gmn?,Format refrensi artikl jurnal gmn?
+TugasAkhirArtikel_Referensi_Penulisan,21,Boleh nggak pakai Mendeley buat referensi artikel?,Boleh nggak pakai Mendeley buat referensi artikel?
+TugasAkhirArtikel_SIdang_ProsedurSidang,22,Tahapan sidang artkel ilmiah sprti apa?,Tahapan sidang artkel ilmiah sprti apa?
+TugasAkhirArtikel_SIdang_ProsedurSidang,22,Apakh prosedur sidng tugas akhr artikel ilmiah sma dgn skripsi?,Apakh prosedur sidng tugas akhr artikel ilmiah sma dgn skripsi?
+TugasAkhirArtikel_SidangKolokium_Ketentuan,23,Syarat daftar kolokium artikel ilmiah apa aja?,Syarat daftar kolokium artikel ilmiah apa aja?
+TugasAkhirArtikel_SidangKolokium_Ketentuan,23,Bagaimana ketentuan sidang kolokium Tugas Akhir artikel ilmiah?,Bagaimana ketentuan sidang kolokium Tugas Akhir artikel ilmiah?
+TugasAkhirArtikel_Sidang_SOP,24,Bagaimana urutan kegiatan pada sidang Tugas Akhir artikel ilmiah?,Bagaimana urutan kegiatan pada sidang Tugas Akhir artikel ilmiah?
+TugasAkhirArtikel_Sidang_SOP,24,Apa saja tahapan prosedur operasional baku sidang Tugas Akhir artikel ilmiah?,Apa saja tahapan prosedur operasional baku sidang Tugas Akhir artikel ilmiah?
+TugasAkhirArtikel_Simpulan_IsiKonten,25,Komponen simpulan artkel ilmiah apa sj?,Komponen simpulan artkel ilmiah apa sj?
+TugasAkhirArtikel_Simpulan_IsiKonten,25,Simplan artikel isinya apa aja?,Simplan artikel isinya apa aja?
+TugasAkhirArtikel_TugasAkhir_BentukTugasAkhir,26,Tugas akhir cuma bisa bentuk skripsi aja ya?,Tugas akhir cuma bisa bentuk skripsi aja ya?
+TugasAkhirArtikel_TugasAkhir_BentukTugasAkhir,26,Bentuk tugas akhir slain skripsi apa sj?,Bentuk tugas akhir slain skripsi apa sj?
+TugasAkhirSkripsi_BobotMataKuliah_Jumlah,27,Berapa sks yang dapat kalau ngerjain tugas akhir?,Berapa sks yang dapat kalau ngerjain tugas akhir?
+TugasAkhirSkripsi_BobotMataKuliah_Jumlah,27,Mohon dijelaskan bobot kredit mata kuliah Tugas Akhir di Jurusan Teknik Informatika.,Mohon dijelaskan bobot kredit mata kuliah Tugas Akhir di Jurusan Teknik Informatika.
+TugasAkhirSkripsi_DosenPembimbing_Definisi,28,Definsi dosen pembimbing apa ya?,Definsi dosen pembimbing apa ya?
+TugasAkhirSkripsi_DosenPembimbing_Definisi,28,Siapa yg disebut dosen pembimbng tugas akhr?,Siapa yg disebut dosen pembimbng tugas akhr?
+TugasAkhirSkripsi_DosenPembimbing_Diskusi,29,"Saya bingung, diskusi TA sebaiknya ke siapa ya?","Saya bingung, diskusi TA sebaiknya ke siapa ya?"
+TugasAkhirSkripsi_DosenPembimbing_Diskusi,29,Kepada siapa konsultasi akademik mengenai topik penelitian Tugas Akhir harus dilakukan?,Kepada siapa konsultasi akademik mengenai topik penelitian Tugas Akhir harus dilakukan?
+TugasAkhirSkripsi_LingkupPengetahuanInformatika_TopikPenelitian,30,Lingkup kajian TI utk skripsi apa sj?,Lingkup kajian TI utk skripsi apa sj?
+TugasAkhirSkripsi_LingkupPengetahuanInformatika_TopikPenelitian,30,"Aku mau cari topik TA, bidang informatika mencakup apa aja ya?","Aku mau cari topik TA, bidang informatika mencakup apa aja ya?"
+TugasAkhirSkripsi_Munaqosyah_SOPPelaksanaan,31,"Pas hari sidang, urutan acaranya gimana?","Pas hari sidang, urutan acaranya gimana?"
+TugasAkhirSkripsi_Munaqosyah_SOPPelaksanaan,31,Bagaimana urutan kegiatan pada saat sidang munaqosyah berlangsung?,Bagaimana urutan kegiatan pada saat sidang munaqosyah berlangsung?
+TugasAkhirSkripsi_Munaqosyah_SOPPersiapan,32,"Mau sidang TA, persiapannya gimana ya?","Mau sidang TA, persiapannya gimana ya?"
+TugasAkhirSkripsi_Munaqosyah_SOPPersiapan,32,Persiapan munaqosyh skripsi apa sj?,Persiapan munaqosyh skripsi apa sj?
+TugasAkhirSkripsi_Orisinal_Definisi,33,Definisi orisinalitas dlm karya ilmiah apa?,Definisi orisinalitas dlm karya ilmiah apa?
+TugasAkhirSkripsi_Orisinal_Definisi,33,Apa arti orisinalitas utk tugas akhir?,Apa arti orisinalitas utk tugas akhir?
+TugasAkhirSkripsi_Penelitian_Definisi,34,Apa sih maksud dari kegiatan penelitian?,Apa sih maksud dari kegiatan penelitian?
+TugasAkhirSkripsi_Penelitian_Definisi,34,Penelitiaan itu apa sih?,Penelitiaan itu apa sih?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_BagianUtama,35,Laporan Tugas Akhir skripsi terdiri atas bagian utama apa saja?,Laporan Tugas Akhir skripsi terdiri atas bagian utama apa saja?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_BagianUtama,35,Apa saja bagian utama dalam penulisan laporan Tugas Akhir skripsi?,Apa saja bagian utama dalam penulisan laporan Tugas Akhir skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatAbstrak,36,Bagaimana cara membuat abstrak pada laporan Tugas Akhir skripsi?,Bagaimana cara membuat abstrak pada laporan Tugas Akhir skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatAbstrak,36,Abstrak TA maks brp kata?,Abstrak TA maks brp kata?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab1,37,Subbab bab 1 TA skripsi apa sj?,Subbab bab 1 TA skripsi apa sj?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab1,37,Isi bab satu tugas akhr apa sj?,Isi bab satu tugas akhr apa sj?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab2,38,Cara bikin landasan teori dan penelitian terkait gimana?,Cara bikin landasan teori dan penelitian terkait gimana?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab2,38,Isi bab 2 TA apa aja dlm juknis?,Isi bab 2 TA apa aja dlm juknis?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab3,39,Bagaimana cara menulis Bab 3 metodologi penelitian pada laporan Tugas Akhir skripsi?,Bagaimana cara menulis Bab 3 metodologi penelitian pada laporan Tugas Akhir skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab3,39,Gmna cara nulis bab 3 metodologi penelitan skripsi?,Gmna cara nulis bab 3 metodologi penelitan skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab4,40,Subbab bab 4 TA skripsi apa sj?,Subbab bab 4 TA skripsi apa sj?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab4,40,Gmn cara buat bab 4 hasil & pembahasan TA skripsi?,Gmn cara buat bab 4 hasil & pembahasan TA skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab5,41,Subbab bab 5 TA skripsi apa sj?,Subbab bab 5 TA skripsi apa sj?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatBab5,41,Cra bikin kesimpulan di bab 5 bgmn?,Cra bikin kesimpulan di bab 5 bgmn?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarGambar,42,Penomoran gbr di daftar gambar TA gmn?,Penomoran gbr di daftar gambar TA gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarGambar,42,Cara nulis daftar gambar tugas akhir gimana ya?,Cara nulis daftar gambar tugas akhir gimana ya?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarIsi,43,Daftar isi skripsi sampai subbab ke berapa?,Daftar isi skripsi sampai subbab ke berapa?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarIsi,43,Isi daftar isi skripsi apa aja?,Isi daftar isi skripsi apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarIstilah,44,Gmn cara buat daftar istilah TA skripsi?,Gmn cara buat daftar istilah TA skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarIstilah,44,Isi daftar isitlah TA apa sj ya?,Isi daftar isitlah TA apa sj ya?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarLampiran,45,Cara bikin daftar lamp. lap. TA gmn?,Cara bikin daftar lamp. lap. TA gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarLampiran,45,Bagaimna menyusun daftar lampiran laporan TA?,Bagaimna menyusun daftar lampiran laporan TA?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarRiwayatHidup,46,Bagaimana cara membuat daftar riwayat hidup pada laporan Tugas Akhir skripsi?,Bagaimana cara membuat daftar riwayat hidup pada laporan Tugas Akhir skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarRiwayatHidup,46,Gimana cara bikin daftar riwayat hidup skripsi?,Gimana cara bikin daftar riwayat hidup skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarTabel,47,"Aku mau bikin daftar tabel, caranya gimana?","Aku mau bikin daftar tabel, caranya gimana?"
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatDaftarTabel,47,Isi daftar tabel skripsi apa aja?,Isi daftar tabel skripsi apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanJudul,48,Bagaimana format halaman judul skripsi menurut petunjuk teknis?,Bagaimana format halaman judul skripsi menurut petunjuk teknis?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanJudul,48,Bagaimna menulis halaman judul laporan TA?,Bagaimna menulis halaman judul laporan TA?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPengesahan,49,Gimana cara bikin halaman pengesahan skripsi?,Gimana cara bikin halaman pengesahan skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPengesahan,49,Cara nulis halaman pengesahan tugas akhir gimana ya?,Cara nulis halaman pengesahan tugas akhir gimana ya?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPernyataanKeaslian,50,Apa saja isi yang harus dicantumkan pada halaman pernyataan keaslian Tugas Akhir?,Apa saja isi yang harus dicantumkan pada halaman pernyataan keaslian Tugas Akhir?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPernyataanKeaslian,50,Isi hal. pernyataan keaslian skripsi apa aja?,Isi hal. pernyataan keaslian skripsi apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPersembahan,51,Apakah halaman persembahan wajib ada dalam laporan Tugas Akhir?,Apakah halaman persembahan wajib ada dalam laporan Tugas Akhir?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPersembahan,51,Bagaimna menulis halaman persembahan laporan TA?,Bagaimna menulis halaman persembahan laporan TA?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPersetujuan,52,"Aku mau bikin lembar persetujuan, formatnya gimana?","Aku mau bikin lembar persetujuan, formatnya gimana?"
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatHalamanPersetujuan,52,Bagaimana format halaman persetujuan skripsi menurut petunjuk teknis?,Bagaimana format halaman persetujuan skripsi menurut petunjuk teknis?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatKataPengantar,53,Kata pengantar TA itu isinya apa aja sih?,Kata pengantar TA itu isinya apa aja sih?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatKataPengantar,53,Isi kata pengantar TA apa sj ya?,Isi kata pengantar TA apa sj ya?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatLampiran,54,Gmn cara buat lamp. TA skripsi?,Gmn cara buat lamp. TA skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatLampiran,54,Isi lamp. skripsi apa aja?,Isi lamp. skripsi apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatReferensi,55,Cara bikin daftar ref. TA gmn?,Cara bikin daftar ref. TA gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhirSkripsi_CaraBuatReferensi,55,Format refrensi TA sprti apa?,Format refrensi TA sprti apa?
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianAkhir,56,Apa sj yg termasuk bag. akhir penulisan TA skripsi?,Apa sj yg termasuk bag. akhir penulisan TA skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianAkhir,56,Mohon dijelaskan isi bagian akhir laporan Tugas Akhir.,Mohon dijelaskan isi bagian akhir laporan Tugas Akhir.
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianAwal,57,Mohon dijelaskan isi bagian awal laporan Tugas Akhir.,Mohon dijelaskan isi bagian awal laporan Tugas Akhir.
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianAwal,57,Halaman-halaman sebelum bab 1 itu apa aja ya?,Halaman-halaman sebelum bab 1 itu apa aja ya?
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianKedua,58,Komponen bagan kedua skripsi apa aja?,Komponen bagan kedua skripsi apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhir_BagianKedua,58,Bag. kedua lap. TA terdiri dr apa aja?,Bag. kedua lap. TA terdiri dr apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhir_ContohFormat,59,Kasih contoh laporan skripsi yang sesuai aturan dong,Kasih contoh laporan skripsi yang sesuai aturan dong
+TugasAkhirSkripsi_PenulisanTugasAkhir_ContohFormat,59,Dmana bsa dapat contoh format skripsi?,Dmana bsa dapat contoh format skripsi?
+TugasAkhirSkripsi_PenulisanTugasAkhir_Format,60,Spsi dan margn laporan TA berapa?,Spsi dan margn laporan TA berapa?
+TugasAkhirSkripsi_PenulisanTugasAkhir_Format,60,Margin skripsi itu berapa ya?,Margin skripsi itu berapa ya?
+TugasAkhirSkripsi_PenulisanTugasAkhir_JumlahBab,61,Aku mau tahu jumlah bab minimal tugas akhir dong,Aku mau tahu jumlah bab minimal tugas akhir dong
+TugasAkhirSkripsi_PenulisanTugasAkhir_JumlahBab,61,Ada ketentuan min. bab utk TA ga?,Ada ketentuan min. bab utk TA ga?
+TugasAkhirSkripsi_PenulisanTugasAkhir_KesediaanMempublikasikanHasilPenelitian,62,Ketentuan authorsip ethics di jurusan TI UIN Bandung gmn?,Ketentuan authorsip ethics di jurusan TI UIN Bandung gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhir_KesediaanMempublikasikanHasilPenelitian,62,Aturan urutan penulis publikasi hasil TA dlm juknis gmn?,Aturan urutan penulis publikasi hasil TA dlm juknis gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhir_PenulisanDaftarRujukan,63,Cara nulis rujukn jurnal di tugas akhr gmn?,Cara nulis rujukn jurnal di tugas akhr gmn?
+TugasAkhirSkripsi_PenulisanTugasAkhir_PenulisanDaftarRujukan,63,Mohon dijelaskan format penulisan daftar rujukan menurut petunjuk teknis.,Mohon dijelaskan format penulisan daftar rujukan menurut petunjuk teknis.
+TugasAkhirSkripsi_PenulisanTugasAkhir_PenulisanJurnalDanProsiding,64,Format penulisan jurnal dari skripsi itu gimana ya?,Format penulisan jurnal dari skripsi itu gimana ya?
+TugasAkhirSkripsi_PenulisanTugasAkhir_PenulisanJurnalDanProsiding,64,Ketentuan penulisan jurnal & prosiding TA apa aja?,Ketentuan penulisan jurnal & prosiding TA apa aja?
+TugasAkhirSkripsi_PenulisanTugasAkhir_Struktur,65,Urutan komponen lap. TA dr awal smp akhir apa?,Urutan komponen lap. TA dr awal smp akhir apa?
+TugasAkhirSkripsi_PenulisanTugasAkhir_Struktur,65,Sistmatika skripsi lengkapnya gmn?,Sistmatika skripsi lengkapnya gmn?
+TugasAkhirSkripsi_Plagiat_BentukTindakan,66,Perbuatan apa yg termasuk plagiat?,Perbuatan apa yg termasuk plagiat?
+TugasAkhirSkripsi_Plagiat_BentukTindakan,66,Bentuk2 plagiat itu apa aja?,Bentuk2 plagiat itu apa aja?
+TugasAkhirSkripsi_Plagiat_Dampak,67,Plagiat bisa berakibat apa bagi mahasiswa?,Plagiat bisa berakibat apa bagi mahasiswa?
+TugasAkhirSkripsi_Plagiat_Dampak,67,Apa dampak akademik yang timbul apabila mahasiswa terbukti melakukan plagiat?,Apa dampak akademik yang timbul apabila mahasiswa terbukti melakukan plagiat?
+TugasAkhirSkripsi_Plagiat_Definisi,68,Apa yang dimaksud dengan plagiat dalam penulisan karya ilmiah?,Apa yang dimaksud dengan plagiat dalam penulisan karya ilmiah?
+TugasAkhirSkripsi_Plagiat_Definisi,68,Apa makna plagiat dalam konteks integritas akademik?,Apa makna plagiat dalam konteks integritas akademik?
+TugasAkhirSkripsi_ProposalPenelitian_KegiatanSelanjutnya,69,"Stlh sempro lulus, kegiatan selanjutnya apa?","Stlh sempro lulus, kegiatan selanjutnya apa?"
+TugasAkhirSkripsi_ProposalPenelitian_KegiatanSelanjutnya,69,Lanjutan setelh proposal TA lulus apa sj?,Lanjutan setelh proposal TA lulus apa sj?
+TugasAkhirSkripsi_SeminarDanSidangTugasAkhirSkripsi_Proses,70,Bagaimana mekanisme penyelenggaraan seminar dan sidang Tugas Akhir bagi mahasiswa?,Bagaimana mekanisme penyelenggaraan seminar dan sidang Tugas Akhir bagi mahasiswa?
+TugasAkhirSkripsi_SeminarDanSidangTugasAkhirSkripsi_Proses,70,Mhs hrs ngapain stlh daftar sem dan sidang TA?,Mhs hrs ngapain stlh daftar sem dan sidang TA?
+TugasAkhirSkripsi_SeminarHasilKolokium_SOPPelaksanaan,71,"Pas hari kolokium, urutan acaranya gimana?","Pas hari kolokium, urutan acaranya gimana?"
+TugasAkhirSkripsi_SeminarHasilKolokium_SOPPelaksanaan,71,Tahapan pelaksanaan sem TA apa sj?,Tahapan pelaksanaan sem TA apa sj?
+TugasAkhirSkripsi_SeminarHasilKolokium_SOPPersiapan,72,Apa yg hrs disiapkan mhs utk kolokium?,Apa yg hrs disiapkan mhs utk kolokium?
+TugasAkhirSkripsi_SeminarHasilKolokium_SOPPersiapan,72,Mohon dijelaskan prosedur operasional baku persiapan seminar hasil Tugas Akhir.,Mohon dijelaskan prosedur operasional baku persiapan seminar hasil Tugas Akhir.
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsiKolokium_Dokumen,73,Persiapan administrasi kolokium itu butuh dokumen apa?,Persiapan administrasi kolokium itu butuh dokumen apa?
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsiKolokium_Dokumen,73,Apa saja berkas persyaratan administrasi untuk pendaftaran seminar kolokium?,Apa saja berkas persyaratan administrasi untuk pendaftaran seminar kolokium?
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsiKolokium_syarat,74,Persyaratan pendaftaran seminar TA skripsi apa?,Persyaratan pendaftaran seminar TA skripsi apa?
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsiKolokium_syarat,74,"Kalau mau ikut seminar tugas akhr, syaratnya apa?","Kalau mau ikut seminar tugas akhr, syaratnya apa?"
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsi_Proses,75,Bagaimana prosedur teknis pelaksanaan seminar hasil Tugas Akhir menurut petunjuk teknis?,Bagaimana prosedur teknis pelaksanaan seminar hasil Tugas Akhir menurut petunjuk teknis?
+TugasAkhirSkripsi_SeminarTugasAkhirSkripsi_Proses,75,Bagaimana proses pelaksanaan seminar Tugas Akhir skripsi atau kolokium?,Bagaimana proses pelaksanaan seminar Tugas Akhir skripsi atau kolokium?
+TugasAkhirSkripsi_SidangTugasAkhirSkripsiMunaqosyah_Syarat,76,Ketentuan mhs utk mengikuti munaqosyah apa saja?,Ketentuan mhs utk mengikuti munaqosyah apa saja?
+TugasAkhirSkripsi_SidangTugasAkhirSkripsiMunaqosyah_Syarat,76,"Sebelum ikut munaqosyah, mahasiswa harus memenuhi ketentuan apa?","Sebelum ikut munaqosyah, mahasiswa harus memenuhi ketentuan apa?"
+TugasAkhirSkripsi_SidangTugasAkhirSkripsi_Proses,77,"Kalau mau sidang TA, langkah-langkahnya apa aja?","Kalau mau sidang TA, langkah-langkahnya apa aja?"
+TugasAkhirSkripsi_SidangTugasAkhirSkripsi_Proses,77,Apa saja tahapan yang harus dilalui mahasiswa dalam sidang munaqosyah Tugas Akhir?,Apa saja tahapan yang harus dilalui mahasiswa dalam sidang munaqosyah Tugas Akhir?
+TugasAkhirSkripsi_SuratTugasAkhir_SuratPernyataan,78,"Aku mau bikin surat pernyataan skripsi, templatenya gimana?","Aku mau bikin surat pernyataan skripsi, templatenya gimana?"
+TugasAkhirSkripsi_SuratTugasAkhir_SuratPernyataan,78,Template surat pernyataan TA gmn?,Template surat pernyataan TA gmn?
+TugasAkhirSkripsi_TugasAkhirSkripsi_Ketentuan,79,"Aku ingin tahu aturan penelitian skripsi, dijelaskan bagaimana?","Aku ingin tahu aturan penelitian skripsi, dijelaskan bagaimana?"
+TugasAkhirSkripsi_TugasAkhirSkripsi_Ketentuan,79,Juknis mengatur pelaksanaan penelitian skripsi bgmn?,Juknis mengatur pelaksanaan penelitian skripsi bgmn?
+TugasAkhirSkripsi_TugasAkhir_Alasan,80,Mohon dijelaskan latar belakang kewajiban pengerjaan Tugas Akhir.,Mohon dijelaskan latar belakang kewajiban pengerjaan Tugas Akhir.
+TugasAkhirSkripsi_TugasAkhir_Alasan,80,Alasan TA wajib bg mhs TI apa?,Alasan TA wajib bg mhs TI apa?
+TugasAkhirSkripsi_TugasAkhir_Definisi,81,"Kalau mahasiswa diminta mengerjakan TA, sebenarnya harus mengerjakan apa?","Kalau mahasiswa diminta mengerjakan TA, sebenarnya harus mengerjakan apa?"
+TugasAkhirSkripsi_TugasAkhir_Definisi,81,"Secara akademik, apa yang dimaksud dengan Tugas Akhir?","Secara akademik, apa yang dimaksud dengan Tugas Akhir?"
+TugasAkhirSkripsi_TugasAkhir_HakDanKewajibanMahasiswa,82,Apa yg menjadi hak serta kewajiban mahasiswa?,Apa yg menjadi hak serta kewajiban mahasiswa?
+TugasAkhirSkripsi_TugasAkhir_HakDanKewajibanMahasiswa,82,Bagaimana posisi hak dan kewajiban mahasiswa selama menjalani proses Tugas Akhir?,Bagaimana posisi hak dan kewajiban mahasiswa selama menjalani proses Tugas Akhir?
+TugasAkhirSkripsi_TugasAkhir_Kegiatan,83,Mohon dijelaskan jenis kegiatan yang dapat dijadikan Tugas Akhir menurut petunjuk teknis.,Mohon dijelaskan jenis kegiatan yang dapat dijadikan Tugas Akhir menurut petunjuk teknis.
+TugasAkhirSkripsi_TugasAkhir_Kegiatan,83,Apa aja yang bisa dipakai buat gantiin skripsi?,Apa aja yang bisa dipakai buat gantiin skripsi?
+TugasAkhirSkripsi_TugasAkhir_KegiatanSelanjutnya,84,"Jika sdh selesai penelitian dan lporan TA, apa yg hrs dilakukn?","Jika sdh selesai penelitian dan lporan TA, apa yg hrs dilakukn?"
+TugasAkhirSkripsi_TugasAkhir_KegiatanSelanjutnya,84,Mohon dijelaskan langkah lanjutan setelah laporan Tugas Akhir rampung.,Mohon dijelaskan langkah lanjutan setelah laporan Tugas Akhir rampung.
+TugasAkhirSkripsi_TugasAkhir_Syarat,85,Persyaratan apa yang wajib diperhatikan mahasiswa ketika menyusun Tugas Akhir?,Persyaratan apa yang wajib diperhatikan mahasiswa ketika menyusun Tugas Akhir?
+TugasAkhirSkripsi_TugasAkhir_Syarat,85,Persyaratan TA itu meliputi apa aja?,Persyaratan TA itu meliputi apa aja?
+TugasAkhirSkripsi_TugasAkhir_SyaratDosenPembimbing,86,Apa ketentuan akademik mengenai kualifikasi dosen pembimbing Tugas Akhir?,Apa ketentuan akademik mengenai kualifikasi dosen pembimbing Tugas Akhir?
+TugasAkhirSkripsi_TugasAkhir_SyaratDosenPembimbing,86,Apa saja kriteria yang ditetapkan bagi dosen pembimbing menurut petunjuk teknis?,Apa saja kriteria yang ditetapkan bagi dosen pembimbing menurut petunjuk teknis?
+TugasAkhirSkripsi_TugasAkhir_SyaratDosenPenguji,87,Apa syarat dosen penguji TA?,Apa syarat dosen penguji TA?
+TugasAkhirSkripsi_TugasAkhir_SyaratDosenPenguji,87,Dosen penguji skripsi harus memenuhi kriteria apa?,Dosen penguji skripsi harus memenuhi kriteria apa?
+TugasAkhirSkripsi_TugasAkhir_TugasDanTanggungJawabDosenPembimbing,88,Dosen pembimbing harus membantu mahasiswa dalam hal apa saja?,Dosen pembimbing harus membantu mahasiswa dalam hal apa saja?
+TugasAkhirSkripsi_TugasAkhir_TugasDanTanggungJawabDosenPembimbing,88,Apa saja tugas dosen pembimbing dalam proses penyusunan Tugas Akhir?,Apa saja tugas dosen pembimbing dalam proses penyusunan Tugas Akhir?
+TugasAkhirSkripsi_TugasAkhir_TugasDanTanggungJawabMahasiswa,89,Apa tanggung jawab yg hrs dipenuhi mahasiswa utk TA?,Apa tanggung jawab yg hrs dipenuhi mahasiswa utk TA?
+TugasAkhirSkripsi_TugasAkhir_TugasDanTanggungJawabMahasiswa,89,Tanggung jawab mahasiswa saat nyusun TA apa aja?,Tanggung jawab mahasiswa saat nyusun TA apa aja?
+TugasAkhirSkripsi_TugasAkhir_Tujuan,90,Bagaimana tujuan penyusunan Tugas Akhir dijelaskan dalam petunjuk teknis?,Bagaimana tujuan penyusunan Tugas Akhir dijelaskan dalam petunjuk teknis?
+TugasAkhirSkripsi_TugasAkhir_Tujuan,90,Apa tujuan dr penyusunan TA menurut juknis?,Apa tujuan dr penyusunan TA menurut juknis?
+TugasAkhirSkripsi_TugasAkhir_Waktu,91,Batas wkt penyusunan TA itu brp lama?,Batas wkt penyusunan TA itu brp lama?
+TugasAkhirSkripsi_TugasAkhir_Waktu,91,"Kalau lagi menyusun TA, batas waktunya sampai kapan?","Kalau lagi menyusun TA, batas waktunya sampai kapan?"
