@@ -340,16 +340,16 @@ answers:
   page: "30"
   last_update: "2026-11-29"
 
-- intent: GenerativeAI_apatujuanmenggunakanaigen
+- intent: GenerativeAI_PenggunaaAIPadaPendidikan_Tujuan
   answer:
   - text: "Penggunaan AI/GenAI dalam pendidikan dan pembelajaran bertujuan untuk memperkuat pemahaman, kreativitas, literasi digital, dan mutu proses belajar. AI/GenAI tidak boleh menggantikan proses berpikir, latihan akademik, interaksi pedagogik, maupun tanggung jawab manusia. Setiap penggunaan wajib selaras dengan Rencana Pembelajaran Semester (RPS), instruksi tugas, integritas akademik, nilai amanah, kejujuran (shidq), keadilan ('adl), dan kemaslahatan."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2027"
   section:
   - "BAB V PERAN DAN TANGGUNG JAWAB SIVITAS AKADEMIKA; A.  Aturan Penggunaan AI/GenAI untuk kegiatan Pendidikan dan Pembelajaran"
   page: "31"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apasajaaturanpenggunaanai
+- intent: GenerativeAI_PenggunaanAI_Aturan
   answer:
   - text: "Aturan Penggunaan AI/GenAI bagi Mahasiswa Tanggung jawab utama mahasiswa adalah memastikan AI/GenAI digunakan untuk mendukung proses belajar, bukan menggantikan proses berpikir dan kerja akademik. Mahasiswa wajib:"
   - list:
@@ -422,13 +422,13 @@ answers:
       items:
       - ''Dalam pembimbingan skripsi, tesis, atau disertasi, memastikan AI tidak''
   - text: "menggantikan kontribusi ilmiah mahasiswa dan meminta dokumentasi penggunaan AI apabila diperlukan untuk menjamin akuntabilitas."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2028"
   section:
   - "A.  Aturan Penggunaan AI/GenAI untuk kegiatan Pendidikan dan Pembelajaran"
   page: "31 , 32"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apayangmenjadiketentuanop
+- intent: GenerativeAI_PembelajaranAI_Ketentuan
   answer:
   - text: "Ketentuan Operasional Pembelajaran"
   - list:
@@ -460,22 +460,106 @@ answers:
       style: alpha
       items:
       - ''Matriks Aturan dan Pemangku Kepentingan Bidang Pendidikan/Pembelajaran:''
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2029"
   section:
   - "A.  Aturan Penggunaan AI/GenAI untuk kegiatan Pendidikan dan Pembelajaran"
   page: "33"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apatujuanaigenaipadakegia
+- intent: GenerativeAI_KegiatanPenelitian_Tujuan
   answer:
   - text: "AI/GenAI dapat digunakan untuk meningkatkan efisiensi dan mutu proses penelitian, tetapi tidak boleh menggantikan tanggung jawab ilmiah peneliti. Seluruh penggunaan wajib mematuhi etika penelitian, integritas ilmiah, perlindungan partisipan, ketentuan publikasi, dan prinsip human-in-the-loop. Analisis, interpretasi, argumentasi, dan kesimpulan tetap merupakan tanggung jawab manusia."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2030"
   section:
   - "B. Aturan Penggunaan AI/GenAI untuk kegiatan Penelitian"
   page: "34"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apatanggungjawabpembimbin
+- intent: GenerativeAI_PenggunaAI_Aturan
+  answer:
+  - text: "Aturan bagi Mahasiswa sebagai Peneliti"
+  - list:
+      style: alpha
+      items:
+      - ''Mematuhi arahan pembimbing, pedoman penulisan karya ilmiah, ketentuan''
+  - text: "program studi/pascasarjana, dan kebijakan etik penelitian."
+  - list:
+      style: alpha
+      items:
+      - ''Menjaga kontribusi intelektual pribadi pada rumusan masalah, metode,''
+  - text: "pengumpulan data, analisis, interpretasi, dan kesimpulan."
+  - list:
+      style: alpha
+      items:
+      - ''Memastikan setiap sumber, kutipan, dan referensi benar-benar ada, relevan,''
+  - text: "dan telah diperiksa pada sumber asli."
+  - list:
+      style: alpha
+      items:
+      - ''Tidak memasukkan data partisipan, transkrip wawancara, dokumen rahasia,''
+  - text: "atau data belum dipublikasikan ke layanan AI tanpa izin dan perlindungan yang memadai."
+  - list:
+      style: alpha
+      items:
+      - ''Melakukan disclosure dan menyediakan dokumentasi penggunaan AI apabila''
+  - text: "diminta pembimbing, penguji, komite etik, atau pengelola program."
+  - list:
+      style: alpha
+      items:
+      - ''Mempertanggungjawabkan karya melalui bimbingan, seminar, ujian lisan,''
+  - text: "sidang, atau pemeriksaan bukti proses penelitian. Aturan bagi Dosen dan Peneliti"
+  - list:
+      style: alpha
+      items:
+      - ''Menggunakan AI hanya untuk aktivitas yang diperbolehkan, seperti pencarian''
+  - text: "dan peringkasan awal literatur, dukungan analisis, penyuntingan bahasa, atau bantuan kode, dengan verifikasi ketat dan pembandingan terhadap sumber tepercaya."
+  - list:
+      style: alpha
+      items:
+      - ''Tidak menggunakan AI untuk fabrikasi data, falsifikasi atau manipulasi hasil,''
+  - text: "pembuatan sitasi palsu, pemalsuan gambar atau bukti, maupun penyusunan klaim yang tidak didukung data."
+  - list:
+      style: alpha
+      items:
+      - ''Menjaga kepatuhan terhadap hak cipta dan lisensi atas teks, gambar, tabel,''
+  - text: "dataset, diagram, infografis, audio, video, serta kode program, dan mematuhi kebijakan jurnal atau penerbit mengenai penggunaan AI."
+  - list:
+      style: alpha
+      items:
+      - ''Tidak mencantumkan AI/GenAI sebagai penulis. Seluruh penulis manusia''
+  - text: "bertanggung jawab penuh atas substansi, akurasi, metode, data, dan kesimpulan karya ilmiah."
+  - list:
+      style: alpha
+      items:
+      - ''Melindungi data riset dan data partisipan, memastikan persetujuan (consent)''
+  - text: "bila relevan, serta tidak mengunggah data sensitif atau rahasia ke layanan AI yang tidak disetujui."
+  - list:
+      style: alpha
+      items:
+      - ''Menganalisis dan menginterpretasi hasil penelitian secara mandiri. GenAI dapat''
+  - text: "membantu pencarian literatur terkait temuan dan penyuntingan bahasa, tetapi tidak digunakan untuk menghasilkan analisis atau interpretasi ilmiah yang menggantikan peneliti."
+  - list:
+      style: alpha
+      items:
+      - ''Pada bagian hasil dan pembahasan, penggunaan GenAI dibatasi. Keluaran AI''
+  - text: "tidak boleh menjadi dasar utama penyajian hasil atau interpretasi; penggunaan untuk pencarian literatur terkait temuan dan penyuntingan bahasa hanya dilakukan setelah analisis manusia selesai, diverifikasi, dan diungkapkan bila material."
+  - list:
+      style: alpha
+      items:
+      - ''Mendokumentasikan penggunaan AI yang memengaruhi substansi penelitian,''
+  - text: "termasuk alat, tujuan, bagian yang dibantu, data yang diproses, langkah verifikasi, dan keputusan manusia."
+  - list:
+      style: alpha
+      items:
+      - ''Mengikuti persetujuan etik, tata kelola data, kebijakan institusi, kebijakan''
+  - text: "sponsor, dan ketentuan penerbit yang relevan sebelum menggunakan AI dalam penelitian."
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2031"
+  section:
+  - "B. Aturan Penggunaan AI/GenAI untuk kegiatan Penelitian"
+  page: "34 , 35"
+  last_update: "2026-11-29"
+
+- intent: GenerativeAI_Pembimbing_Penguji_danPengelola_TanggungJawab
   answer:
   - text: "Tanggung Jawab Pembimbing, Penguji, dan Pengelola Penelitian"
   - list:
@@ -502,32 +586,32 @@ answers:
       style: alpha
       items:
       - ''Matriks Aturan dan Pemangku Kepentingan Bidang Penelitian:''
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2032"
   section:
   - "B. Aturan Penggunaan AI/GenAI untuk kegiatan Penelitian"
   page: "35 , 36"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanastandarpembimbin
+- intent: GenerativeAI_PenelitianMahasiswa_StandarPembimbingan
   answer:
-  - text: "Belum tersedia jawaban resmi."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  - text: "https://docs.google.com/document/d/16BL54P4UT0ZNEeIsdO-921CorztfZSpC/edit?usp=sharing&ouid=110214751017664678039&rtpof=true&sd=true"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2033"
   section:
   - "Umum"
   page: "37"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apatujuanpenggunaanaigena
+- intent: GenerativeAI_PenggunaanAI_Tujuan
   answer:
   - text: "Penggunaan AI/GenAI dalam pengabdian kepada masyarakat diarahkan untuk meningkatkan mutu layanan, efektivitas komunikasi, pengembangan materi, analisis kebutuhan, dan keberlanjutan program. Pemanfaatannya harus bersifat partisipatoris, inklusif, transparan, aman, dan berorientasi pada kemaslahatan. AI tidak boleh menggantikan relasi manusia, musyawarah, penilaian profesional, maupun penghormatan terhadap nilai agama, budaya, dan kearifan lokal."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2034"
   section:
   - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada
 Masyarakat"
   page: "38"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanatanggungjawablp2
+- intent: GenerativeAI_UnitPengelola_TanggungJawab
   answer:
   - list:
       style: alpha
@@ -554,70 +638,41 @@ Masyarakat"
       items:
       - ''Matriks Aturan dan Pemangku Kepentingan Bidang Pengabdian kepada''
   - text: "Masyarakat:"
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2036"
   section:
   - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada
 Masyarakat"
   page: "38 , 39"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apaaturanpenggunaanaibagi
-  answer:
-  - text: "Tanggung jawab utama tenaga kependidikan adalah menggunakan AI/GenAI untuk meningkatkan kualitas layanan tanpa melanggar privasi, keamanan data, dan kerahasiaan institusi. Tenaga kependidikan wajib:"
-  - list:
-      style: alpha
-      items:
-      - ''Menggunakan AI untuk otomasi tugas administratif yang aman, namun''
-  - text: "memastikan akurasi sebelum disahkan atau disebarluaskan."
-  - list:
-      style: alpha
-      items:
-      - ''Tidak memasukkan data pribadi sensitif (data mahasiswa, nilai, NIK, data''
-  - text: "keuangan, dokumen internal rahasia) ke platform AI yang tidak disetujui."
-  - list:
-      style: alpha
-      items:
-      - ''Menjaga keterlacakan dengan menyimpan catatan penggunaan untuk dokumen''
-  - text: "layanan yang berisiko sedang–tinggi."
-  - list:
-      style: alpha
-      items:
-      - ''Mengacu SOP dan otorisasi sehingga keluaran AI tidak boleh menjadi dasar''
-  - text: "keputusan layanan tanpa pengecekan pejabat berwenang. UIN Sunan Gunung Djati Bandung juga telah mengatur kode etik untuk dosen dan tenaga kependidikan sesuai dengan Surat Keputusan Rektor Nomor B- 225A/Un.05/Kp.07.6/011/2016 Bagian 3 tentang Kode Etik Tenaga Kependidikan. Oleh karena itu, penggunaan AI pun tidak boleh melangkar kode etik yang berlaku."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
-  section:
-  - "C. Aturan Penggunaan AI bagi Tenaga Kependidikan"
-  page: "40"
-  last_update: "19/12/2026"
-
-- intent: GenerativeAI_apakahperandosendigantide
+- intent: GenerativeAI_Dosen_Peran
   answer:
   - text: "Dosen tetap menjadi otoritas akademik dalam penyelenggaraan pembelajaran, termasuk pada era AI/GenAI. Dosen berwenang menetapkan capaian pembelajaran pad amata kuliah yang diampu (CPMK), merancang strategi pembelajaran, menentukan kriteria dan rubrik penilaian, serta menetapkan batasan dan ketentuan penggunaan AI/GenAI pada setiap mata kuliah. Dalam konteks ini, dosen berhak menentukan apakah AI/GenAI diperbolehkan, dibatasi, atau dilarang untuk aktivitas tertentu. Dosen juga bertanggung jawab menjaga mutu akademik dengan memastikan bahwa penggunaan AI tidak menghilangkan proses belajar yang esensial, seperti penalaran kritis, kemampuan berargumentasi, dan keterampilan metodologis, melalui desain asesmen yang menilai proses (draft bertahap, catatan refleksi, log kerja, presentasi, dan uji lisan). Selain itu, dosen berperan sebagai pembina etika penggunaan AI melalui keteladanan (role model) dan dialog akademik dengan menunjukkan cara memverifikasi keluaran AI (tabayyun), cara menempatkan AI sebagai alat bantu, bukan otoritas, serta cara menjaga integritas akademik, adab ilmiah, dan penghormatan terhadap hak cipta serta privasi data. Dengan demikian, dosen tidak hanya mengatur aspek teknis pemakaian AI, tetapi juga membentuk budaya akademik yang amanah, jujur, adil, dan bertanggung jawab."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2038"
   section:
   - "D. Peran Dosen sebagai Otoritas Akademik dan Keilmuan"
   page: "40 , 41"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apasajahalyangmenjadibata
+- intent: GenerativeAI_PenggunaanAI_Batasan
   answer:
   - text: "Dalam ranah keagamaan, syariah, dan hukum Islam, AI/GenAI hanya boleh digunakan sebagai alat bantu awal untuk mendukung aktivitas pendahuluan, seperti pemetaan topik, penyusunan kata kunci, penjelasan istilah, ringkasan bacaan, atau pengorganisasian bahan. AI tidak boleh diperlakukan sebagai otoritas yang menetapkan kebenaran normatif, karena keluaran AI berpotensi mengandung bias, kekeliruan rujukan, generalisasi yang tidak tepat, atau “halusinasi” yang tampak meyakinkan. Oleh sebab itu, setiap penetapan hukum atau pendapat keagamaan, termasuk fatwa, tarjih, istinbath, atau kesimpulan normatif, wajib merujuk pada sumber otoritatif dan metodologi yang diakui, yaitu Al-Qur’an, Sunnah, ijma’, qiyas, serta rujukan mazhab yang relevan, dengan memperhatikan kaidah ushul fiqh, qawa’id fiqhiyyah, takhrij, tahqiq al-manath, dan prosedur ilmiah yang berlaku dalam disiplin tersebut."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2039"
   section:
   - "E. Batasan Penggunaan AI dalam Bidang Keagamaan, Syariah, dan Hukum Islam"
   page: "41"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanakeluaranaigenaiy
+- intent: GenerativeAI_AI_GenAI_Keluara_n
   answer:
   - text: "Keluaran AI yang digunakan dalam pembahasan keagamaan harus melalui proses tabayyun atau diverifikasi terhadap sumber primer, diperiksa konteksnya (asbab al- nuzul/asbab al-wurud, kualitas sanad/matan, maqashid al-syari’ah, dan konteks sosial). Luaran ini pun harus ditelaah oleh dosen atau ahli yang berwenang sebelum dijadikan rujukan pengajaran, penelitian, publikasi, atau rekomendasi kepada publik. Pembatasan ini bertujuan menjaga kemurnian metodologi keilmuan Islam, mencegah penyebaran kesimpulan yang keliru, dan memastikan bahwa pemanfaatan AI tetap berada dalam koridor amanah, shidq, ‘adl, hifzh al-‘aql, dan hifzh al-‘irdh, serta sejalan dengan prinsip moderasi dan kerukunan antar umat beragama yang menjaga ruang akademik tetap inklusif, beradab, dan membawa kemaslahatan."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2040"
   section:
   - "E. Batasan Penggunaan AI dalam Bidang Keagamaan, Syariah, dan Hukum Islam"
   page: "41"
-  last_update: "19/12/2026"
+  last_update: "2026-11-30"
 
-- intent: GenerativeAI_apasajapenggunaangenaidal
+- intent: GenerativeAI_PenggunaanGenAI_ProsesPembelajaran
   answer:
   - list:
       style: alpha
@@ -649,15 +704,15 @@ Masyarakat"
       items:
       - ''Pendampingan literasi sumber (tabayyun) dengan meminta AI menyarankan''
   - text: "daftar sumber awal, lalu pengguna memeriksa sumber primer. Contoh: AI menyarankan beberapa rujukan tentang “moderasi dan kerukunan antar umat beragama”. Mahasiswa kemudian mencari versi resmi atau terindeks dan hanya memakai sumber yang benar-benar ditemukan dan relevan."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2041"
   section:
   - "BAB VI
 
 PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses Pembelajaran"
   page: "42"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanaintegrasiaidalam
+- intent: GenerativeAI_AIdalamRPS_Tugas_danProyekAkademik_Integrasi
   answer:
   - text: "Setiap RPS dianjurkan memuat komponen berikut:"
   - list:
@@ -695,13 +750,13 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
       items:
       - ''Ketentuan khusus mata kuliah keagamaan denganpenetapan kesimpulan''
   - text: "normatif (hukum/pendapat) yang wajib merujuk pada sumber asli seperti Al- Qur’an, Sunnah, ijma’, qiyas, dan dokumen terpercaya lainnya, AI hanya alat bantu awal."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2042"
   section:
   - "B. Integrasi AI dalam RPS, Tugas, dan Proyek Akademik"
   page: "42 ,43"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanadesainassessment
+- intent: GenerativeAI_EraAIGenerative_DesainAssessment
   answer:
   - text: "Desain asesmen pembelajaran GenAI membutuhkan strategi khusus, seperti:"
   - list:
@@ -734,13 +789,13 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
       items:
       - ''Desain soal yang tahan AI (AI-resilient)''
   - text: "Contoh: soal meminta interpretasi data kelas sendiri, mengaitkan dengan kebijakan kampus atau masyarakat lokal, atau membandingkan dua sumber primer yang ditentukan dosen."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2043"
   section:
   - "C. Desain Assessment di Era AI Generatif"
   page: "43 , 44"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanamekanismepenilai
+- intent: GenerativeAI_Orisinalitas_Mekasnisme
   answer:
   - text: "Dosen dapat meminta lampiran kerangka, catatan baca, versi revisi, dan daftar prompt (bila AI digunakan). Untuk tugas tertentu, dosen dapat menetapkan penggunaan AI sebagai bagian dari kompetensi misalnya terdapat tugas “AI-assisted writing” dengan disclosure dan verifikasi."
   - list:
@@ -752,59 +807,59 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
       - ''Dialog akademik saat ada indikasi masalah''
       - ''Penggunaan alat deteksi (bila dipakai) dengan kehati-hatian''
       - ''Ketentuan perbaikan bila ada kesalahan keluaran AI''
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2044"
   section:
   - "D. Mekanisme Penilaian yang Menjaga Orisinalitas Mahasiswa"
   page: "44"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_dilingkunganuinsunangunun
+- intent: GenerativeAI_AlatDeteksiAI_UINSUNANGUNUNGDJATIBANDUNG
   answer:
   - text: "Alat deteksi AI (AI detector) dapat digunakan di lingkungan UIN Sunan Gunung Djati Bandung sebagai indikator awal untuk membantu dosen melakukan screening terhadap tugas, laporan, atau naskah. Namun, alat deteksi tidak boleh diperlakukan sebagai bukti tunggal karena tingkat akurasinya bervariasi tergantung pada jenis teks, bahasa, bidang ilmu, panjang dokumen, serta model AI yang diduga digunakan. Dikarenakan AI semakin pintar dan semakin banyak belajar melaui interaksi dengan manusia, maka seringkali hasil generasi teks pun menyerupai manusia. Tak jarang alat deteksi AI menghasilkan deteksi AI yang tinggi pada karya asli manusia."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2045"
   section:
   - "BAB VII
 DETEKSI AI DAN MEKANISME EVALUASI"
   page: "45"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bericontohdeteksigenaiden
+- intent: GenerativeAI_SciSpace_Contoh
   answer:
-  - text: "gambar hal  45"
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  - text: "https://docs.google.com/document/d/1zJtNVvLt6MdyDrVfREqNRyNSIP5iLzYZ/edit?usp=sharing&ouid=110214751017664678039&rtpof=true&sd=true"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2046"
   section:
   - "DETEKSI AI DAN MEKANISME EVALUASI"
   page: "45"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apasajahasildeteksiyangwa
+- intent: GenerativeAI_PemeriksaanAkademik_HasilDeteksi
   answer:
   - text: "(1) pemeriksaan konsistensi gaya bahasa dan kedalaman argumen, (2) pemeriksaan bukti proses (draft bertahap, catatan baca, log eksperimen atau prompting, riwayat revisi), (3) wawancara singkat atau uji lisan untuk menguji pemahaman, dan (4) pemeriksaan ketepatan rujukan apakah sumber benar ada, relevan, dan benar-benar dibaca. Dalam praktiknya, alat deteksi lebih tepat diposisikan sebagai deteksi dini untuk memandu dosen melakukan klarifikasi dan meningkatkan pembinaan literasi akademik, bukan sebagai perangkat yang menghakimi otomatis."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2047"
   section:
   - "DETEKSI AI DAN MEKANISME EVALUASI"
   page: "45, 46"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_mahasiswaharusbagaimanaji
+- intent: GenerativeAI_AlatDeteksi_Indikasi
   answer:
   - text: "mahasiswa berhak: (1) menjelaskan proses penyusunan karya (bagaimana menentukan topik, mencari sumber, membuat draf, dan merevisi), (2) menunjukkan bukti proses seperti draft bertahap, catatan bacaan, outline, catatan bimbingan, riwayat revisi, atau log prompt bila AI digunakan, dan (3) mengikuti klarifikasi melalui dialog akademik atau wawancara singkat untuk menguji pemahaman substansi. Selanjutnya, apabila setelah klarifikasi masih terdapat dugaan kuat pelanggaran (misalnya plagiarisme, sitasi fiktif, pemalsuan data, atau penggunaan AI tanpa disclosure sesuai ketentuan mata kuliah), penanganannya harus mengikuti prosedur integritas akademik kampus, bukan keputusan sepihak, melalui mekanisme yang ditetapkan (misalnya pelaporan, pemeriksaan, kesempatan pembelaan, dan keputusan oleh pihak berwenang). Prinsip utamanya adalah menjaga hak mahasiswa sekaligus menjaga marwah integritas akademik universitas."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2048"
   section:
   - "DETEKSI AI DAN MEKANISME EVALUASI"
   page: "46"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanasistenstandarope
+- intent: GenerativeAI_StandarOperasionalProsedur_Sistem
   answer:
-  - text: "gambar hal  47"
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  - text: "https://docs.google.com/document/d/1Ad0TyZwuKUIqXKX_v_Yi9jo5fo6gmfNE/edit?usp=sharing&ouid=110214751017664678039&rtpof=true&sd=true"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2049"
   section:
   - "DETEKSI AI DAN MEKANISME EVALUASI"
   page: "47"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apayangmenjaditujuanmekan
+- intent: GenerativeAI_MekanismeDeteksi_Tujuan
   answer:
   - text: "Mekanisme deteksi dan penilaian penggunaan GenAI dilaksanakan untuk menjaga integritas akademik, memastikan ketercapaian hasil belajar, dan menilai kontribusi intelektual mahasiswa secara adil."
   - list:
@@ -838,13 +893,13 @@ DETEKSI AI DAN MEKANISME EVALUASI"
       items:
       - ''Persentase yang dihasilkan aplikasi pendeteksi AI adalah sinyal pemeriksaan,''
   - text: "bukan bukti final bahwa suatu teks dibuat oleh AI. Keputusan akademik harus didasarkan pada gabungan bukti dan verifikasi manusia."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2050"
   section:
   - "A. Prinsip Tujuan"
   page: "47, 48"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_dalampenilaiantugasperkul
+- intent: GenerativeAI_PenilaianTugas_Pendekatan
   answer:
   - text: "Penilaian tugas perkuliahan yang memungkinkan penggunaan GenAI dilaksanakan dengan pendekatan authentic assessment atau asesmen autentik. Pendekatan ini menilai kemampuan mahasiswa menerapkan pengetahuan, keterampilan, sikap, dan penalaran pada tugas yang nyata, kontekstual, dan dapat dipertanggungjawabkan. Bentuk asesmen autentik dapat berupa:"
   - list:
@@ -857,76 +912,81 @@ DETEKSI AI DAN MEKANISME EVALUASI"
       - ''presentasi, ujian lisan, atau oral defense;''
       - ''tugas berbasis pengalaman lapangan, kondisi lokal, atau data yang''
   - text: "dikumpulkan mahasiswa."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2051"
   section:
   - "B. Mekanisme Penilaian pada Pembelajaran"
   page: "48"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanakomponenpenilaia
+- intent: GenerativeAI_AssesmenAutentik_Penilaian
   answer:
-  - text: "tabel 48"
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  - list:
+      style: alpha
+      items:
+      - ''Penguasaan substansi (25%): Memahami konsep, teori, dan materi yang digunakan (tidak terindikasi ghost writer).''
+      - ''Proses pengerjaan (20%): Tersedia draf, catatan kerja, sumber, revisi, dan bukti perkembangan tugas (tidak terindikasi patch writing).''
+      - ''Penerapan kontekstual (20%): Tugas berkaitan dengan kasus, kondisi, pengalaman, atau data nyata.''
+      - ''Penalaran dan orisinalitas (20%): Menunjukkan analisis, argumentasi, dan keputusan mahasiswa (tidak terindikasi AI is).''
+      - ''Verifikasi dan sumber (10%): Fakta, kutipan, data, dan referensi telah diperiksa (tidak terindikasi sumber fiktif).''
+      - ''Transparansi penggunaan GenAI (5%): Alat, tujuan, bagian yang dibantu, dan proses verifikasi diungkapkan.''
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2052"
   section:
   - "B. Mekanisme Penilaian pada Pembelajaran"
   page: "48, 49"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_bagaimanatanggungjawabhuk
+- intent: GenerativeAI_PenilaianPadaSkripsi_Tesis_danDisertasi
+  answer:
+  - list:
+      style: alpha
+      items:
+      - ''Pendekatan Self-Assessment''
+  - text: "Mahasiswa yang menggunakan GenAI dalam penyusunan skripsi, tesis, atau disertasi wajib melakukan self-assessment sebelum naskah diajukan untuk seminar, ujian, atau penilaian akhir. Self-assessment bertujuan untuk:"
+  - list:
+      style: alpha
+      items:
+      - ''meningkatkan kesadaran mahasiswa atas batas penggunaan GenAI;''
+      - ''memastikan kontribusi intelektual mahasiswa tetap dominan;''
+      - ''mendokumentasikan penggunaan GenAI;''
+      - ''membantu pembimbing mengidentifikasi bagian yang perlu diverifikasi;''
+      - ''mencegah penggunaan GenAI yang tidak transparan;''
+      - ''memastikan seluruh isi karya dapat dipertanggungjawabkan.''
+      - ''Ambang Toleransi untuk Pemeriksaan.''
+  - text: "tabel hal 49 50 Aplikasi yang dapat digunakan pada Self-assessment dapat menggunakan QuillBot, SciSpace, Grammarly, atau aplikasi AI Detector lain yang memiliki fungsi setara dan disetujui program studi atau perguruan tinggi. Apabila hasil pertama tidak konsisten atau meragukan, pemeriksaan dengan lebih dari satu aplikasi dianjurkan."
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2053"
+  section:
+  - "C. Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi"
+  page: "49, 50"
+  last_update: "2026-11-29"
+
+- intent: GenerativeAI_KontenAI_TanggungJawab
   answer:
   - text: "Pemanfaatan AI/GenAI tidak menghapus tanggung jawab hukum pengguna. Setiap sivitas akademika yang membuat, menggunakan, atau memublikasikan konten dengan bantuan AI tetap dipandang sebagai pihak yang bertanggung jawab atas dampak konten tersebut, baik di lingkungan kampus maupun di ruang publik. Tanggung jawab ini mencakup kewajiban memastikan konten tidak melanggar peraturan perundang- undangan, tidak memuat informasi palsu yang merugikan, tidak melakukan pencemaran nama baik, tidak mengandung ujaran kebencian atau diskriminasi, serta tidak melanggar hak cipta dan hak kekayaan intelektual. Karena AI dapat menghasilkan keluaran yang keliru namun meyakinkan, pengguna wajib melakukan verifikasi (tabayyun) sebelum konten dipakai sebagai dasar keputusan akademik, disebarkan melalui media sosial, atau diterbitkan sebagai dokumen resmi. Dalam konteks institusi, konten yang membawa nama UIN Sunan Gunung Djati bandung, seperti rilis, publikasi resmi, materi promosi, atau konten edukasi public, harus melalui proses pengecekan dan otorisasi sesuai SOP agar tidak menimbulkan risiko hukum dan reputasi bagi universitas."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2054"
   section:
   - "BAB VIII
 TANGGUNG JAWAB HUKUM, SOSIAL, DAN DAMPAK AI ; 
 A. Tanggung Jawab Hukum atas Konten yang Dihasilkan AI"
   page: "51"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apayangmenjadirisikohakci
+- intent: GenerativeAI_Hak_Cipta__Disinformasi__dan_Deepfake_Risikp
   answer:
   - text: "Pemanfaatan AI/GenAI memiliki tiga risiko utama yang sering muncul bersamaan: hak cipta, disinformasi, dan deepfake. Pertama, dari sisi hak cipta, pengguna wajib memastikan bahwa gambar, dataset, tabel, audio, video, atau kode yang digunakan sebagai bahan maupun yang dihasilkan AI tidak melanggar lisensi dan ketentuan penggunaan. Sivitas akademika perlu membiasakan diri memeriksa sumber materi (asal-usul), status lisensi (misalnya apakah bebas pakai, perlu atribusi, atau dilarang untuk tujuan komersial), serta mencantumkan atribusi bila dipersyaratkan. Kedua, dari sisi disinformasi, AI dapat “mengarang” fakta, angka, kutipan, atau rujukan. Oleh karena itu setiap klaim faktual harus diverifikasi pada sumber utama dan tepercaya sebelum dibagikan. Ketiga, terkait deepfake dan manipulasi media, kampus menetapkan sikap tegas bahwa pembuatan atau penyebaran konten palsu yang menipu, memanipulasi identitas, atau berpotensi merugikan orang lain (misalnya memalsukan suara atau wajah tokoh, dosen, mahasiswa, atau pejabat) adalah tindakan yang dilarang dan bertentangan dengan etika akademik serta nilai hifzh al-‘irdh (menjaga kehormatan). Untuk memitigasi risiko-risiko tersebut, pedoman menekankan prinsip tabayyun dengan verifikasi sumber, cek konteks, cek keaslian media, dan hindari menyebarkan konten sebelum tervalidasi, terutama pada isu sensitif yang dapat memicu keresahan publik atau konflik sosial-keagamaan."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2055"
   section:
   - "B. Risiko Hak Cipta, Disinformasi, dan Deepfake"
   page: "51, 52"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
-- intent: GenerativeAI_apasajadampaksosialpendid
+- intent: GenerativeAI_TeknologiAI_Dampak
   answer:
   - text: "AI/GenAI akan memengaruhi cara belajar, cara bekerja, serta standar kompetensi lulusan. Karena itu, kampus perlu memandang literasi AI bukan sekadar keterampilan teknis, melainkan bagian dari kompetensi abad 21 yang mencakup berpikir kritis, literasi informasi, etika digital, dan komunikasi ilmiah. Bahkan, merujuk pada hasil penelitian World Economic Forum yang memprediksi pada tahun 2030 keterampilan terhadap teknologi AI menjadi utama, UIN Sunan Gunung Djati Bandung mendorong sivitas akademika menguasai cara menggunakan AI secara produktif tanpa kehilangan kemampuan nalar, metodologi, dan integritas. Dalam pembelajaran, AI perlu diarahkan agar mahasiswa tidak menjadi “pengguna pasif” yang menerima jawaban instan, melainkan menjadi pembelajar yang mampu menguji argumen, menilai kualitas sumber, dan membuat keputusan berbasis bukti. Dalam penelitian dan pengabdian, AI dapat mempercepat pemetaan masalah dan komunikasi program, namun tetap membutuhkan validasi lapangan, kepekaan sosial, dan tanggung jawab etik. Dengan pendekatan ini, lulusan diharapkan siap menghadapi perubahan dunia kerja: mampu memanfaatkan AI untuk kemaslahatan, bersikap profesional, serta menjaga amanah dan kejujuran dalam praktik keilmuan dan pekerjaan."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
+  source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2056"
   section:
   - "C. Dampak Sosial, Pendidikan, dan Kesiapan Lulusan"
   page: "52"
-  last_update: "19/12/2026"
-
-- intent: GenerativeAI_apadampakteknologiaiterha
-  answer:
-  - text: "Teknologi AI memiliki dampak beragam pada lingkungan, mencakup aspek yang merugikan dan menguntungkan. Di satu sisi, pengembangan dan penyebaran AI berkontribusi pada biaya lingkungan yang signifikan, termasuk konsumsi energi yang tinggi, emisi karbon, dan penggunaan air. Di sisi lain, AI menawarkan solusi yang menjanjikan untuk keberlanjutan lingkungan melalui aplikasinya di berbagai sektor. Sifat ganda dampak AI ini memerlukan pendekatan yang seimbang untuk memanfaatkan potensinya sambil mengurangi efek buruknya. Tabel .53"
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
-  section:
-  - "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
-  page: "52"
-  last_update: "19/12/2026"
-
-- intent: GenerativeAI_apadampaknyangmerugikanda
-  answer:
-  - text: "Biaya Lingkungan AI 1) Konsumsi Energi dan Emisi Karbon: Teknologi AI, terutama yang melibatkan pemrosesan data skala besar dan pembelajaran mesin, membutuhkan energi yang besar, terutama bersumber dari sumber daya yang tidak terbarukan. Hal ini menghasilkan emisi karbon yang signifikan. Misalnya, pusat data AI mengkonsumsi puluhan terawatt-jam listrik setiap tahun, berkontribusi terhadap permintaan energi global dan jejak karbon (Karakaş & Özdemir, 2025; Sidorkin, 2025; Zhuk, 2023). 2) Penggunaan Air: Pendinginan pusat data, penting untuk operasi AI, melibatkan penggunaan air tawar yang cukup besar. Diperkirakan bahwa kueri AI dapat menggunakan sekitar 10 mililiter air tawar per kueri, dengan pusat data mengkonsumsi miliaran galon setiap tahun (Sidorkin, 2025). 3) E-Waste and Resource Depletion: Kemajuan pesat teknologi AI menyebabkan peningkatan peralatan yang sering terjadi, berkontribusi pada limbah elektronik dan menipisnya mineral langka (Karakaş & Özdemir, 2025; Zhuk, 2023)."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
-  section:
-  - "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
-  page: "52, 53"
-  last_update: "19/12/2026"
-
-- intent: GenerativeAI_apadampakyangmenguntungka
-  answer:
-  - text: "Kontribusi Positif AI untuk Keberlanjutan Lingkungan 1) Mitigasi Perubahan Iklim: AI membantu dalam pemodelan prediktif untuk skenario iklim, mengoptimalkan sistem energi terbarukan, dan pemantauan emisi secara real-time, sehingga berkontribusi pada pengurangan emisi gas rumah kaca (Agrawal, 2024; Rahman et al., 2024). 2) Keanekaragaman Hayati dan Konservasi: Teknologi AI digunakan dalam identifikasi spesies, pemetaan habitat, dan inisiatif anti-perburuan liar, meningkatkan upaya dalam perlindungan keanekaragaman hayati (Qi, 2024; Rahman et al., 2024). 3) Pertanian Cerdas dan Keberlanjutan Perkotaan: AI meningkatkan pertanian presisi, pemantauan tanaman, dan pengelolaan perikanan berkelanjutan. Hal ini juga mengoptimalkan perencanaan kota dan pengelolaan limbah, meningkatkan penggunaan sumber daya dan efisiensi energi (Rahman et al., 2024; Sharf & Sharf, 2025)."
-  source_reference: "PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026"
-  section:
-  - "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
-  page: "53"
-  last_update: "19/12/2026"
+  last_update: "2026-11-29"
 
 - intent: GenerativeAI_PerlindunganData_klasifikasi
   answer:
@@ -1018,7 +1078,7 @@ A. Perlindungan Data Pribadi dan Data Sensitif"
   section:
   - "E. Peran Unit Keamanan Informasi Kampus"
   page: "57, 58"
-  last_update: "2026-11-29"
+  last_update: "2026-11-30"
 
 - intent: GenerativeAI_GugusTugas_Keterlibatan
   answer:
@@ -1534,7 +1594,7 @@ A. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
 
 - intent: GenerativeAI_LiterasiEtis_silabus
   answer:
-  - text: "A. SILABUS PELATIHAN Nama Program : Pelatihan Literasi AI dan Generative AI Sasaran : Mahasiswa, Dosen, Tenaga Kependidikan Penyelenggara : UIN Sunan Gunung Djati Bandung Durasi : 32 JP (4 Hari @8 JP) Metode : Workshop Terpadu Bentuk : Teori, Praktik, dan Proyek Deskripsi Pelatihan ini dirancang untuk meningkatkan kompetensi sivitas akademika dalam memanfaatkan AI dan GenAI secara etis, produktif, dan sesuai nilai-nilai keislaman. Tujuan Pelatihan 1) Memahami konsep AI dan transformasi digital 2) Menerapkan etika AI 3) Menggunakan tools AI untuk pendidikan dan administrasi 4) Mengembangkan otomasi layanan Struktur Materi 1) Pengantar AI & Transformasi Digital (4 JP) 2) Etika dan Risiko AI (4 JP) 3) Hands-on Tools AI (4 JP) 4) AI untuk Pembelajaran (4 JP) 5) AI untuk Administrasi (Miro) (4 JP) 6) Prompt Engineering (4 JP) 7) AI untuk Riset & Publikasi (4 JP) 8) Otomasi N8N (4 JP) 9) Evaluasi & Sertifikasi (4 JP) Evaluasi Kehadiran : 10% Praktik : 30% Proyek : 30% Post-Test : 20% Partisipasi : 10%"
+  - text: "https://docs.google.com/document/d/1iPCM6rHgR3FXtvqOu0KTjudbWhY-aLilmeEmYAcGNDE/edit?usp=sharing"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2059"
   section:
   - "B. Modul dan Program Pelatihan AI Etis"
@@ -1548,7 +1608,7 @@ A. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
   section:
   - "B. Modul dan Program Pelatihan AI Etis"
   page: "73"
-  last_update: "2026-11-29"
+  last_update: "2026-11-30"
 
 - intent: GenerativeAI_PelatihanLiterasiAI_Rencana
   answer:

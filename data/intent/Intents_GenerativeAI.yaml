@@ -1327,8 +1327,8 @@ intents:
     - "aturan terkait fabrikasi dan falsifikasi data menggunakan genai, bener nggak?"
     - "aturan terkait fabrikasi dan falsifikasi data menggunakan genai, contoh?"
 
-- intent: GenerativeAI_apatujuanmenggunakanaigen
-  description: Mahasiswa menanyakan tentang generativeai apatujuanmenggunakanaigen
+- intent: GenerativeAI_PenggunaaAIPadaPendidikan_Tujuan
+  description: Mahasiswa menanyakan tentang generativeai penggunaaaipadapendidikan tujuan
   question_variations:
     formal:
       - "Bagaimana tujuan menggunakan AI/ GenAI pada Kegiatan Pendidikan?"
@@ -1376,8 +1376,8 @@ intents:
     - "tujuan menggunakan ai/ genai pada kegiatan pendidikan, bener nggak?"
     - "tujuan menggunakan ai/ genai pada kegiatan pendidikan, contoh?"
 
-- intent: GenerativeAI_apasajaaturanpenggunaanai
-  description: Mahasiswa menanyakan tentang generativeai apasajaaturanpenggunaanai
+- intent: GenerativeAI_PenggunaanAI_Aturan
+  description: Mahasiswa menanyakan tentang generativeai penggunaanai aturan
   question_variations:
     formal:
       - "Bagaimana saja aturan Penggunaan AI/GenAI untuk Kegiatan Pendidikan dan Pembelajaran?"
@@ -1425,8 +1425,8 @@ intents:
     - "saja aturan penggunaan ai/genai untuk kegiatan pendidikan dan pembelajaran, bener nggak?"
     - "saja aturan penggunaan ai/genai untuk kegiatan pendidikan dan pembelajaran, contoh?"
 
-- intent: GenerativeAI_apayangmenjadiketentuanop
-  description: Mahasiswa menanyakan tentang generativeai apayangmenjadiketentuanop
+- intent: GenerativeAI_PembelajaranAI_Ketentuan
+  description: Mahasiswa menanyakan tentang generativeai pembelajaranai ketentuan
   question_variations:
     formal:
       - "Bagaimana yang menjadi Ketentuan Opsional Pembelajaran AI/GenAI?"
@@ -1474,8 +1474,8 @@ intents:
     - "yang menjadi ketentuan opsional pembelajaran ai/genai, bener nggak?"
     - "yang menjadi ketentuan opsional pembelajaran ai/genai, contoh?"
 
-- intent: GenerativeAI_apatujuanaigenaipadakegia
-  description: Mahasiswa menanyakan tentang generativeai apatujuanaigenaipadakegia
+- intent: GenerativeAI_KegiatanPenelitian_Tujuan
+  description: Mahasiswa menanyakan tentang generativeai kegiatanpenelitian tujuan
   question_variations:
     formal:
       - "Bagaimana tujuan AI/GenAI pada Kegiatan Penelitian?"
@@ -1523,8 +1523,57 @@ intents:
     - "tujuan ai/genai pada kegiatan penelitian, bener nggak?"
     - "tujuan ai/genai pada kegiatan penelitian, contoh?"
 
-- intent: GenerativeAI_apatanggungjawabpembimbin
-  description: Mahasiswa menanyakan tentang generativeai apatanggungjawabpembimbin
+- intent: GenerativeAI_PenggunaAI_Aturan
+  description: Mahasiswa menanyakan tentang generativeai penggunaai aturan
+  question_variations:
+    formal:
+      - "Bagaimana saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+      - "Dapatkah dijelaskan tentang saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+      - "Mohon jelaskan saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian menurut pedoman yang berlaku?"
+      - "Apa yang dimaksud dengan saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+      - "Apakah saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    nonformal:
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, ya?"
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian gimana sih?"
+      - "Boleh jelasin apa saja aturan penggunaan ai/genai untuk kegiatan penelitian?"
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian itu apa sih?"
+      - "Aku mau tahu apa saja aturan penggunaan ai/genai untuk kegiatan penelitian, tolong dong"
+    typo:
+      - "Penelitian Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan?"
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+      - "saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, tolong penjelasin"
+      - "Apasaja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, maksudnya apa?"
+    singkatan:
+      - "Gmn saja aturan penggunaan ai/genai untuk kegiatan penelitian?"
+      - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian"
+      - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, gmn?"
+      - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, bener nggak?"
+      - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, contoh?"
+  questions:
+    - "Bagaimana saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "Dapatkah dijelaskan tentang saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "Mohon jelaskan saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian menurut pedoman yang berlaku?"
+    - "Apa yang dimaksud dengan saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "Apakah saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, ya?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian gimana sih?"
+    - "Boleh jelasin apa saja aturan penggunaan ai/genai untuk kegiatan penelitian?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian itu apa sih?"
+    - "Aku mau tahu apa saja aturan penggunaan ai/genai untuk kegiatan penelitian, tolong dong"
+    - "Penelitian Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, tolong penjelasin"
+    - "Apasaja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian, maksudnya apa?"
+    - "Gmn saja aturan penggunaan ai/genai untuk kegiatan penelitian?"
+    - "Apa saja aturan Penggunaan AI/GenAI untuk Kegiatan Penelitian"
+    - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, gmn?"
+    - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, bener nggak?"
+    - "saja aturan penggunaan ai/genai untuk kegiatan penelitian, contoh?"
+
+- intent: GenerativeAI_Pembimbing_Penguji_danPengelola_TanggungJawab
+  description: Mahasiswa menanyakan tentang generativeai pembimbing penguji danpengelola tanggungjawab
   question_variations:
     formal:
       - "Bagaimana tanggung Jawab Pembimbing, Penguji, dan Pengelola Penelitian?"
@@ -1572,8 +1621,8 @@ intents:
     - "tanggung jawab pembimbing, penguji, dan pengelola penelitian, bener nggak?"
     - "tanggung jawab pembimbing, penguji, dan pengelola penelitian, contoh?"
 
-- intent: GenerativeAI_bagaimanastandarpembimbin
-  description: Mahasiswa menanyakan tentang generativeai bagaimanastandarpembimbin
+- intent: GenerativeAI_PenelitianMahasiswa_StandarPembimbingan
+  description: Mahasiswa menanyakan tentang generativeai penelitianmahasiswa standarpembimbingan
   question_variations:
     formal:
       - "Bagaimana Standar Pembimbingan yang Baik untuk Penelitian Mahasiswa dengan Menggunakan GenAI UIN Bandung?"
@@ -1621,8 +1670,8 @@ intents:
     - "standar pembimbingan yang baik untuk penelitian mahasiswa dengan menggunakan genai uin bandung, bener nggak?"
     - "standar pembimbingan yang baik untuk penelitian mahasiswa dengan menggunakan genai uin bandung, contoh?"
 
-- intent: GenerativeAI_apatujuanpenggunaanaigena
-  description: Mahasiswa menanyakan tentang generativeai apatujuanpenggunaanaigena
+- intent: GenerativeAI_PenggunaanAI_Tujuan
+  description: Mahasiswa menanyakan tentang generativeai penggunaanai tujuan
   question_variations:
     formal:
       - "Bagaimana tujuan Penggunaan AI/GenAI pada Kegiatan Pengabdian Kepada Masyarakat?"
@@ -1670,8 +1719,8 @@ intents:
     - "tujuan penggunaan ai/genai pada kegiatan pengabdian kepada masyarakat, bener nggak?"
     - "tujuan penggunaan ai/genai pada kegiatan pengabdian kepada masyarakat, contoh?"
 
-- intent: GenerativeAI_bagaimanatanggungjawablp2
-  description: Mahasiswa menanyakan tentang generativeai bagaimanatanggungjawablp2
+- intent: GenerativeAI_UnitPengelola_TanggungJawab
+  description: Mahasiswa menanyakan tentang generativeai unitpengelola tanggungjawab
   question_variations:
     formal:
       - "Bagaimana Tanggung Jawab LP2M, Unit Pengelola, dan Mitra mengenani AI/GenAI?"
@@ -1719,57 +1768,8 @@ intents:
     - "tanggung jawab lp2m, unit pengelola, dan mitra mengenani ai/genai, bener nggak?"
     - "tanggung jawab lp2m, unit pengelola, dan mitra mengenani ai/genai, contoh?"
 
-- intent: GenerativeAI_apaaturanpenggunaanaibagi
-  description: Mahasiswa menanyakan tentang generativeai apaaturanpenggunaanaibagi
-  question_variations:
-    formal:
-      - "Bagaimana Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-      - "Dapatkah dijelaskan tentang Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-      - "Mohon jelaskan Aturan Penggunaan AI bagi Tenaga Kependidikan menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-      - "Apakah Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    nonformal:
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan, ya?"
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan gimana sih?"
-      - "Boleh jelasin apa aturan penggunaan ai bagi tenaga kependidikan?"
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan itu apa sih?"
-      - "Aku mau tahu apa aturan penggunaan ai bagi tenaga kependidikan, tolong dong"
-    typo:
-      - "Kependidikan Apa Aturan Penggunaan AI bagi Tenaga?"
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-      - "Aturan Penggunaan AI bagi Tenaga Kependidikan, tolong penjelasin"
-      - "ApaAturan Penggunaan AI bagi Tenaga Kependidikan?"
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan, maksudnya apa?"
-    singkatan:
-      - "Gmn aturan penggunaan ai bagi tenaga kependidikan?"
-      - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan"
-      - "aturan penggunaan ai bagi tenaga kependidikan, gmn?"
-      - "aturan penggunaan ai bagi tenaga kependidikan, bener nggak?"
-      - "aturan penggunaan ai bagi tenaga kependidikan, contoh?"
-  questions:
-    - "Bagaimana Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Dapatkah dijelaskan tentang Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Mohon jelaskan Aturan Penggunaan AI bagi Tenaga Kependidikan menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Apakah Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan, ya?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan gimana sih?"
-    - "Boleh jelasin apa aturan penggunaan ai bagi tenaga kependidikan?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan itu apa sih?"
-    - "Aku mau tahu apa aturan penggunaan ai bagi tenaga kependidikan, tolong dong"
-    - "Kependidikan Apa Aturan Penggunaan AI bagi Tenaga?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Aturan Penggunaan AI bagi Tenaga Kependidikan, tolong penjelasin"
-    - "ApaAturan Penggunaan AI bagi Tenaga Kependidikan?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan, maksudnya apa?"
-    - "Gmn aturan penggunaan ai bagi tenaga kependidikan?"
-    - "Apa Aturan Penggunaan AI bagi Tenaga Kependidikan"
-    - "aturan penggunaan ai bagi tenaga kependidikan, gmn?"
-    - "aturan penggunaan ai bagi tenaga kependidikan, bener nggak?"
-    - "aturan penggunaan ai bagi tenaga kependidikan, contoh?"
-
-- intent: GenerativeAI_apakahperandosendigantide
-  description: Mahasiswa menanyakan tentang generativeai apakahperandosendigantide
+- intent: GenerativeAI_Dosen_Peran
+  description: Mahasiswa menanyakan tentang generativeai dosen peran
   question_variations:
     formal:
       - "Bagaimana peran dosen  diganti dengan AI/GenAI?"
@@ -1817,8 +1817,8 @@ intents:
     - "peran dosen  diganti dengan ai/genai, bener nggak?"
     - "peran dosen  diganti dengan ai/genai, contoh?"
 
-- intent: GenerativeAI_apasajahalyangmenjadibata
-  description: Mahasiswa menanyakan tentang generativeai apasajahalyangmenjadibata
+- intent: GenerativeAI_PenggunaanAI_Batasan
+  description: Mahasiswa menanyakan tentang generativeai penggunaanai batasan
   question_variations:
     formal:
       - "Bagaimana saja hal yang menjadi Batasan Penggunaan AI dalam Bidang Keagamaan, Syariah, dan Hukum Islam?"
@@ -1866,8 +1866,8 @@ intents:
     - "saja hal yang menjadi batasan penggunaan ai dalam bidang keagamaan, syariah, dan hukum islam, bener nggak?"
     - "saja hal yang menjadi batasan penggunaan ai dalam bidang keagamaan, syariah, dan hukum islam, contoh?"
 
-- intent: GenerativeAI_bagaimanakeluaranaigenaiy
-  description: Mahasiswa menanyakan tentang generativeai bagaimanakeluaranaigenaiy
+- intent: GenerativeAI_AI_GenAI_Keluara_n
+  description: Mahasiswa menanyakan tentang generativeai ai genai keluara n
   question_variations:
     formal:
       - "Bagaimana keluaran AI/GenAI yang digunakan?"
@@ -1915,8 +1915,8 @@ intents:
     - "keluaran ai/genai yang digunakan, bener nggak?"
     - "keluaran ai/genai yang digunakan, contoh?"
 
-- intent: GenerativeAI_apasajapenggunaangenaidal
-  description: Mahasiswa menanyakan tentang generativeai apasajapenggunaangenaidal
+- intent: GenerativeAI_PenggunaanGenAI_ProsesPembelajaran
+  description: Mahasiswa menanyakan tentang generativeai penggunaangenai prosespembelajaran
   question_variations:
     formal:
       - "Bagaimana saja Penggunaan GenAI dalam Proses Pembelajaran?"
@@ -1964,8 +1964,8 @@ intents:
     - "saja penggunaan genai dalam proses pembelajaran, bener nggak?"
     - "saja penggunaan genai dalam proses pembelajaran, contoh?"
 
-- intent: GenerativeAI_bagaimanaintegrasiaidalam
-  description: Mahasiswa menanyakan tentang generativeai bagaimanaintegrasiaidalam
+- intent: GenerativeAI_AIdalamRPS_Tugas_danProyekAkademik_Integrasi
+  description: Mahasiswa menanyakan tentang generativeai aidalamrps tugas danproyekakademik integrasi
   question_variations:
     formal:
       - "Bagaimana Integrasi AI dalam RPS, Tugas, dan Proyek Akademik?"
@@ -2013,8 +2013,8 @@ intents:
     - "integrasi ai dalam rps, tugas, dan proyek akademik, bener nggak?"
     - "integrasi ai dalam rps, tugas, dan proyek akademik, contoh?"
 
-- intent: GenerativeAI_bagaimanadesainassessment
-  description: Mahasiswa menanyakan tentang generativeai bagaimanadesainassessment
+- intent: GenerativeAI_EraAIGenerative_DesainAssessment
+  description: Mahasiswa menanyakan tentang generativeai eraaigenerative desainassessment
   question_variations:
     formal:
       - "Bagaimana Desain Assessment di Era AI Generatif?"
@@ -2062,8 +2062,8 @@ intents:
     - "desain assessment di era ai generatif, bener nggak?"
     - "desain assessment di era ai generatif, contoh?"
 
-- intent: GenerativeAI_bagaimanamekanismepenilai
-  description: Mahasiswa menanyakan tentang generativeai bagaimanamekanismepenilai
+- intent: GenerativeAI_Orisinalitas_Mekasnisme
+  description: Mahasiswa menanyakan tentang generativeai orisinalitas mekasnisme
   question_variations:
     formal:
       - "Bagaimana Mekanisme Penilaian yang Menjaga Orisinalitas Mahasiswa?"
@@ -2111,8 +2111,8 @@ intents:
     - "mekanisme penilaian yang menjaga orisinalitas mahasiswa, bener nggak?"
     - "mekanisme penilaian yang menjaga orisinalitas mahasiswa, contoh?"
 
-- intent: GenerativeAI_dilingkunganuinsunangunun
-  description: Mahasiswa menanyakan tentang generativeai dilingkunganuinsunangunun
+- intent: GenerativeAI_AlatDeteksiAI_UINSUNANGUNUNGDJATIBANDUNG
+  description: Mahasiswa menanyakan tentang generativeai alatdeteksiai uinsunangunungdjatibandung
   question_variations:
     formal:
       - "Bagaimana Di lingkungan UIN SUNAN GUNUNG DJATI BANDUNG alat deteksi AI digunakan sebagai apa?"
@@ -2160,8 +2160,8 @@ intents:
     - "di lingkungan uin sunan gunung djati bandung alat deteksi ai digunakan sebagai apa, bener nggak?"
     - "di lingkungan uin sunan gunung djati bandung alat deteksi ai digunakan sebagai apa, contoh?"
 
-- intent: GenerativeAI_bericontohdeteksigenaiden
-  description: Mahasiswa menanyakan tentang generativeai bericontohdeteksigenaiden
+- intent: GenerativeAI_SciSpace_Contoh
+  description: Mahasiswa menanyakan tentang generativeai scispace contoh
   question_variations:
     formal:
       - "Bagaimana Beri contoh deteksi GenAI dengan SciSpace?"
@@ -2209,8 +2209,8 @@ intents:
     - "beri contoh deteksi genai dengan scispace, bener nggak?"
     - "beri contoh deteksi genai dengan scispace, contoh?"
 
-- intent: GenerativeAI_apasajahasildeteksiyangwa
-  description: Mahasiswa menanyakan tentang generativeai apasajahasildeteksiyangwa
+- intent: GenerativeAI_PemeriksaanAkademik_HasilDeteksi
+  description: Mahasiswa menanyakan tentang generativeai pemeriksaanakademik hasildeteksi
   question_variations:
     formal:
       - "Bagaimana saja hasil deteksi yang wajib dikombinasikan dengan pemeriksaan akademik?"
@@ -2258,8 +2258,8 @@ intents:
     - "saja hasil deteksi yang wajib dikombinasikan dengan pemeriksaan akademik, bener nggak?"
     - "saja hasil deteksi yang wajib dikombinasikan dengan pemeriksaan akademik, contoh?"
 
-- intent: GenerativeAI_mahasiswaharusbagaimanaji
-  description: Mahasiswa menanyakan tentang generativeai mahasiswaharusbagaimanaji
+- intent: GenerativeAI_AlatDeteksi_Indikasi
+  description: Mahasiswa menanyakan tentang generativeai alatdeteksi indikasi
   question_variations:
     formal:
       - "Bagaimana Mahasiswa harus  bagaimana jika ada indikasi dari alat deteksi atau observasi dosen?"
@@ -2307,57 +2307,57 @@ intents:
     - "mahasiswa harus  bagaimana jika ada indikasi dari alat deteksi atau observasi dosen, bener nggak?"
     - "mahasiswa harus  bagaimana jika ada indikasi dari alat deteksi atau observasi dosen, contoh?"
 
-- intent: GenerativeAI_bagaimanasistenstandarope
-  description: Mahasiswa menanyakan tentang generativeai bagaimanasistenstandarope
+- intent: GenerativeAI_StandarOperasionalProsedur_Sistem
+  description: Mahasiswa menanyakan tentang generativeai standaroperasionalprosedur sistem
   question_variations:
     formal:
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-      - "Dapatkah dijelaskan tentang sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-      - "Mohon jelaskan sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-      - "Apakah sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+      - "Dapatkah dijelaskan tentang sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+      - "Mohon jelaskan sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI menurut pedoman yang berlaku?"
+      - "Apa yang dimaksud dengan sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+      - "Apakah sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
     nonformal:
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, ya?"
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI gimana sih?"
-      - "Boleh jelasin bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI itu apa sih?"
-      - "Aku mau tahu bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, tolong dong"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, ya?"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI gimana sih?"
+      - "Boleh jelasin bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI itu apa sih?"
+      - "Aku mau tahu bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, tolong dong"
     typo:
-      - "GenAI Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan?"
-      - "Bagaimana sisten standar operasional prosedur deteksi evaluasi penggunaan GenAI?"
-      - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, tolong penjelasin"
-      - "Bagaimanasisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, maksudnya apa?"
+      - "GenAI Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan?"
+      - "Bagaimana sistem standar operasional prosedur deteksi evaluasi penggunaan GenAI?"
+      - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, tolong penjelasin"
+      - "Bagaimanasistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, maksudnya apa?"
     singkatan:
-      - "Gmn sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
-      - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI"
-      - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, gmn?"
-      - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, bener nggak?"
-      - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, contoh?"
+      - "Gmn sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
+      - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI"
+      - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, gmn?"
+      - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, bener nggak?"
+      - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, contoh?"
   questions:
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-    - "Dapatkah dijelaskan tentang sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-    - "Mohon jelaskan sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-    - "Apakah sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, ya?"
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI gimana sih?"
-    - "Boleh jelasin bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI itu apa sih?"
-    - "Aku mau tahu bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, tolong dong"
-    - "GenAI Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan?"
-    - "Bagaimana sisten standar operasional prosedur deteksi evaluasi penggunaan GenAI?"
-    - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, tolong penjelasin"
-    - "Bagaimanasisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, maksudnya apa?"
-    - "Gmn sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
-    - "Bagaimana sisten standar operasional prosedur deteksi dan evaluasi penggunaan GenAI"
-    - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, gmn?"
-    - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, bener nggak?"
-    - "sisten standar operasional prosedur deteksi dan evaluasi penggunaan genai, contoh?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+    - "Dapatkah dijelaskan tentang sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+    - "Mohon jelaskan sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI menurut pedoman yang berlaku?"
+    - "Apa yang dimaksud dengan sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+    - "Apakah sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, ya?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI gimana sih?"
+    - "Boleh jelasin bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI itu apa sih?"
+    - "Aku mau tahu bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, tolong dong"
+    - "GenAI Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan?"
+    - "Bagaimana sistem standar operasional prosedur deteksi evaluasi penggunaan GenAI?"
+    - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, tolong penjelasin"
+    - "Bagaimanasistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI, maksudnya apa?"
+    - "Gmn sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai?"
+    - "Bagaimana sistem standar operasional prosedur deteksi dan evaluasi penggunaan GenAI"
+    - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, gmn?"
+    - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, bener nggak?"
+    - "sistem standar operasional prosedur deteksi dan evaluasi penggunaan genai, contoh?"
 
-- intent: GenerativeAI_apayangmenjaditujuanmekan
-  description: Mahasiswa menanyakan tentang generativeai apayangmenjaditujuanmekan
+- intent: GenerativeAI_MekanismeDeteksi_Tujuan
+  description: Mahasiswa menanyakan tentang generativeai mekanismedeteksi tujuan
   question_variations:
     formal:
       - "Bagaimana yang menjadi tujuan mekanisme deteksi dan penilaian penggunaan GenAI?"
@@ -2405,8 +2405,8 @@ intents:
     - "yang menjadi tujuan mekanisme deteksi dan penilaian penggunaan genai, bener nggak?"
     - "yang menjadi tujuan mekanisme deteksi dan penilaian penggunaan genai, contoh?"
 
-- intent: GenerativeAI_dalampenilaiantugasperkul
-  description: Mahasiswa menanyakan tentang generativeai dalampenilaiantugasperkul
+- intent: GenerativeAI_PenilaianTugas_Pendekatan
+  description: Mahasiswa menanyakan tentang generativeai penilaiantugas pendekatan
   question_variations:
     formal:
       - "Bagaimana Dalam penilaian tugas perkuliahan penggunaan GenAI dilaksanakan dengan pendepakatan apa?"
@@ -2454,57 +2454,106 @@ intents:
     - "dalam penilaian tugas perkuliahan penggunaan genai dilaksanakan dengan pendepakatan apa, bener nggak?"
     - "dalam penilaian tugas perkuliahan penggunaan genai dilaksanakan dengan pendepakatan apa, contoh?"
 
-- intent: GenerativeAI_bagaimanakomponenpenilaia
-  description: Mahasiswa menanyakan tentang generativeai bagaimanakomponenpenilaia
+- intent: GenerativeAI_AssesmenAutentik_Penilaian
+  description: Mahasiswa menanyakan tentang generativeai assesmenautentik penilaian
   question_variations:
     formal:
-      - "Bagaimana komponen penilaian Asesmen Autentik?"
-      - "Dapatkah dijelaskan tentang komponen penilaian Asesmen Autentik?"
-      - "Mohon jelaskan komponen penilaian Asesmen Autentik menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan komponen penilaian Asesmen Autentik?"
-      - "Apakah komponen penilaian Asesmen Autentik?"
+      - "Bagaimana komponen penilaian Assesmen Autentik?"
+      - "Dapatkah dijelaskan tentang komponen penilaian Assesmen Autentik?"
+      - "Mohon jelaskan komponen penilaian Assesmen Autentik menurut pedoman yang berlaku?"
+      - "Apa yang dimaksud dengan komponen penilaian Assesmen Autentik?"
+      - "Apakah komponen penilaian Assesmen Autentik?"
     nonformal:
-      - "Bagaimana komponen penilaian Asesmen Autentik, ya?"
-      - "Bagaimana komponen penilaian Asesmen Autentik gimana sih?"
-      - "Boleh jelasin bagaimana komponen penilaian asesmen autentik?"
-      - "Bagaimana komponen penilaian Asesmen Autentik itu apa sih?"
-      - "Aku mau tahu bagaimana komponen penilaian asesmen autentik, tolong dong"
+      - "Bagaimana komponen penilaian Assesmen Autentik, ya?"
+      - "Bagaimana komponen penilaian Assesmen Autentik gimana sih?"
+      - "Boleh jelasin bagaimana komponen penilaian assesmen autentik?"
+      - "Bagaimana komponen penilaian Assesmen Autentik itu apa sih?"
+      - "Aku mau tahu bagaimana komponen penilaian assesmen autentik, tolong dong"
     typo:
-      - "Autentik Bagaimana komponen penilaian Asesmen?"
-      - "Bagaimana komponen penilaian Asesmen Autentik?"
-      - "komponen penilaian Asesmen Autentik, tolong penjelasin"
-      - "Bagaimanakomponen penilaian Asesmen Autentik?"
-      - "Bagaimana komponen penilaian Asesmen Autentik, maksudnya apa?"
+      - "Autentik Bagaimana komponen penilaian Assesmen?"
+      - "Bagaimana komponen penilaian Assesmen Autentik?"
+      - "komponen penilaian Assesmen Autentik, tolong penjelasin"
+      - "Bagaimanakomponen penilaian Assesmen Autentik?"
+      - "Bagaimana komponen penilaian Assesmen Autentik, maksudnya apa?"
     singkatan:
-      - "Gmn komponen penilaian asesmen autentik?"
-      - "Bagaimana komponen penilaian Asesmen Autentik"
-      - "komponen penilaian asesmen autentik, gmn?"
-      - "komponen penilaian asesmen autentik, bener nggak?"
-      - "komponen penilaian asesmen autentik, contoh?"
+      - "Gmn komponen penilaian assesmen autentik?"
+      - "Bagaimana komponen penilaian Assesmen Autentik"
+      - "komponen penilaian assesmen autentik, gmn?"
+      - "komponen penilaian assesmen autentik, bener nggak?"
+      - "komponen penilaian assesmen autentik, contoh?"
   questions:
-    - "Bagaimana komponen penilaian Asesmen Autentik?"
-    - "Dapatkah dijelaskan tentang komponen penilaian Asesmen Autentik?"
-    - "Mohon jelaskan komponen penilaian Asesmen Autentik menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan komponen penilaian Asesmen Autentik?"
-    - "Apakah komponen penilaian Asesmen Autentik?"
-    - "Bagaimana komponen penilaian Asesmen Autentik, ya?"
-    - "Bagaimana komponen penilaian Asesmen Autentik gimana sih?"
-    - "Boleh jelasin bagaimana komponen penilaian asesmen autentik?"
-    - "Bagaimana komponen penilaian Asesmen Autentik itu apa sih?"
-    - "Aku mau tahu bagaimana komponen penilaian asesmen autentik, tolong dong"
-    - "Autentik Bagaimana komponen penilaian Asesmen?"
-    - "Bagaimana komponen penilaian Asesmen Autentik?"
-    - "komponen penilaian Asesmen Autentik, tolong penjelasin"
-    - "Bagaimanakomponen penilaian Asesmen Autentik?"
-    - "Bagaimana komponen penilaian Asesmen Autentik, maksudnya apa?"
-    - "Gmn komponen penilaian asesmen autentik?"
-    - "Bagaimana komponen penilaian Asesmen Autentik"
-    - "komponen penilaian asesmen autentik, gmn?"
-    - "komponen penilaian asesmen autentik, bener nggak?"
-    - "komponen penilaian asesmen autentik, contoh?"
+    - "Bagaimana komponen penilaian Assesmen Autentik?"
+    - "Dapatkah dijelaskan tentang komponen penilaian Assesmen Autentik?"
+    - "Mohon jelaskan komponen penilaian Assesmen Autentik menurut pedoman yang berlaku?"
+    - "Apa yang dimaksud dengan komponen penilaian Assesmen Autentik?"
+    - "Apakah komponen penilaian Assesmen Autentik?"
+    - "Bagaimana komponen penilaian Assesmen Autentik, ya?"
+    - "Bagaimana komponen penilaian Assesmen Autentik gimana sih?"
+    - "Boleh jelasin bagaimana komponen penilaian assesmen autentik?"
+    - "Bagaimana komponen penilaian Assesmen Autentik itu apa sih?"
+    - "Aku mau tahu bagaimana komponen penilaian assesmen autentik, tolong dong"
+    - "Autentik Bagaimana komponen penilaian Assesmen?"
+    - "Bagaimana komponen penilaian Assesmen Autentik?"
+    - "komponen penilaian Assesmen Autentik, tolong penjelasin"
+    - "Bagaimanakomponen penilaian Assesmen Autentik?"
+    - "Bagaimana komponen penilaian Assesmen Autentik, maksudnya apa?"
+    - "Gmn komponen penilaian assesmen autentik?"
+    - "Bagaimana komponen penilaian Assesmen Autentik"
+    - "komponen penilaian assesmen autentik, gmn?"
+    - "komponen penilaian assesmen autentik, bener nggak?"
+    - "komponen penilaian assesmen autentik, contoh?"
 
-- intent: GenerativeAI_bagaimanatanggungjawabhuk
-  description: Mahasiswa menanyakan tentang generativeai bagaimanatanggungjawabhuk
+- intent: GenerativeAI_PenilaianPadaSkripsi_Tesis_danDisertasi
+  description: Mahasiswa menanyakan tentang generativeai penilaianpadaskripsi tesis dandisertasi
+  question_variations:
+    formal:
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+      - "Dapatkah dijelaskan tentang Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+      - "Mohon jelaskan Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi menurut pedoman yang berlaku?"
+      - "Apa yang dimaksud dengan Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+      - "Apakah Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    nonformal:
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, ya?"
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi gimana sih?"
+      - "Boleh jelasin bagaimana mekanisme penilaian pada skripsi, tesis, dan disertasi?"
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi itu apa sih?"
+      - "Aku mau tahu bagaimana mekanisme penilaian pada skripsi, tesis, dan disertasi, tolong dong"
+    typo:
+      - "Disertasi Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan?"
+      - "Bagaimana Mekanisme Penilaian Skripsi, Tesis, Disertasi?"
+      - "Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, tolong penjelasin"
+      - "BagaimanaMekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, maksudnya apa?"
+    singkatan:
+      - "Gmn mekanisme penilaian pada skripsi, tesis, dan disertasi?"
+      - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi"
+      - "mekanisme penilaian pada skripsi, tesis, dan disertasi, gmn?"
+      - "mekanisme penilaian pada skripsi, tesis, dan disertasi, bener nggak?"
+      - "mekanisme penilaian pada skripsi, tesis, dan disertasi, contoh?"
+  questions:
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    - "Dapatkah dijelaskan tentang Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    - "Mohon jelaskan Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi menurut pedoman yang berlaku?"
+    - "Apa yang dimaksud dengan Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    - "Apakah Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, ya?"
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi gimana sih?"
+    - "Boleh jelasin bagaimana mekanisme penilaian pada skripsi, tesis, dan disertasi?"
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi itu apa sih?"
+    - "Aku mau tahu bagaimana mekanisme penilaian pada skripsi, tesis, dan disertasi, tolong dong"
+    - "Disertasi Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan?"
+    - "Bagaimana Mekanisme Penilaian Skripsi, Tesis, Disertasi?"
+    - "Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, tolong penjelasin"
+    - "BagaimanaMekanisme Penilaian pada Skripsi, Tesis, dan Disertasi?"
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi, maksudnya apa?"
+    - "Gmn mekanisme penilaian pada skripsi, tesis, dan disertasi?"
+    - "Bagaimana Mekanisme Penilaian pada Skripsi, Tesis, dan Disertasi"
+    - "mekanisme penilaian pada skripsi, tesis, dan disertasi, gmn?"
+    - "mekanisme penilaian pada skripsi, tesis, dan disertasi, bener nggak?"
+    - "mekanisme penilaian pada skripsi, tesis, dan disertasi, contoh?"
+
+- intent: GenerativeAI_KontenAI_TanggungJawab
+  description: Mahasiswa menanyakan tentang generativeai kontenai tanggungjawab
   question_variations:
     formal:
       - "Bagaimana Tanggung Jawab Hukum atas Konten yang Dihasilkan AI?"
@@ -2552,8 +2601,8 @@ intents:
     - "tanggung jawab hukum atas konten yang dihasilkan ai, bener nggak?"
     - "tanggung jawab hukum atas konten yang dihasilkan ai, contoh?"
 
-- intent: GenerativeAI_apayangmenjadirisikohakci
-  description: Mahasiswa menanyakan tentang generativeai apayangmenjadirisikohakci
+- intent: GenerativeAI_Hak_Cipta__Disinformasi__dan_Deepfake_Risikp
+  description: Mahasiswa menanyakan tentang generativeai hak cipta  disinformasi  dan deepfake risikp
   question_variations:
     formal:
       - "Bagaimana yang menjadi Risiko Hak Cipta, Disinformasi, dan Deepfake?"
@@ -2601,201 +2650,54 @@ intents:
     - "yang menjadi risiko hak cipta, disinformasi, dan deepfake, bener nggak?"
     - "yang menjadi risiko hak cipta, disinformasi, dan deepfake, contoh?"
 
-- intent: GenerativeAI_apasajadampaksosialpendid
-  description: Mahasiswa menanyakan tentang generativeai apasajadampaksosialpendid
+- intent: GenerativeAI_TeknologiAI_Dampak
+  description: Mahasiswa menanyakan tentang generativeai teknologiai dampak
   question_variations:
     formal:
-      - "Bagaimana saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-      - "Dapatkah dijelaskan tentang saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-      - "Mohon jelaskan saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-      - "Apakah saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
+      - "Bagaimana saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+      - "Dapatkah dijelaskan tentang saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+      - "Mohon jelaskan saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan menurut pedoman yang berlaku?"
+      - "Apa yang dimaksud dengan saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+      - "Apakah saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
     nonformal:
-      - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, ya?"
-      - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan gimana sih?"
-      - "Boleh jelasin apa saja dampak sosial, pendidikan, dan kesiapan lulusan?"
-      - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan itu apa sih?"
-      - "Aku mau tahu apa saja dampak sosial, pendidikan, dan kesiapan lulusan, tolong dong"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, ya?"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan gimana sih?"
+      - "Boleh jelasin apa saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan?"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan itu apa sih?"
+      - "Aku mau tahu apa saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, tolong dong"
     typo:
-      - "Lulusan Apa saja Dampak Sosial, Pendidikan, dan Kesiapan?"
-      - "Apa saja Dampak Sosial, Pendidikan, Kesiapan Lulusan?"
-      - "saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, tolong penjelasin"
-      - "Apasaja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-      - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, maksudnya apa?"
+      - "Lulusan Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan?"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, Kesiapan Lulusan?"
+      - "saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, tolong penjelasin"
+      - "Apasaja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, maksudnya apa?"
     singkatan:
-      - "Gmn saja dampak sosial, pendidikan, dan kesiapan lulusan?"
-      - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan"
-      - "saja dampak sosial, pendidikan, dan kesiapan lulusan, gmn?"
-      - "saja dampak sosial, pendidikan, dan kesiapan lulusan, bener nggak?"
-      - "saja dampak sosial, pendidikan, dan kesiapan lulusan, contoh?"
+      - "Gmn saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan?"
+      - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan"
+      - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, gmn?"
+      - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, bener nggak?"
+      - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, contoh?"
   questions:
-    - "Bagaimana saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-    - "Dapatkah dijelaskan tentang saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-    - "Mohon jelaskan saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-    - "Apakah saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-    - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, ya?"
-    - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan gimana sih?"
-    - "Boleh jelasin apa saja dampak sosial, pendidikan, dan kesiapan lulusan?"
-    - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan itu apa sih?"
-    - "Aku mau tahu apa saja dampak sosial, pendidikan, dan kesiapan lulusan, tolong dong"
-    - "Lulusan Apa saja Dampak Sosial, Pendidikan, dan Kesiapan?"
-    - "Apa saja Dampak Sosial, Pendidikan, Kesiapan Lulusan?"
-    - "saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, tolong penjelasin"
-    - "Apasaja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan?"
-    - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan, maksudnya apa?"
-    - "Gmn saja dampak sosial, pendidikan, dan kesiapan lulusan?"
-    - "Apa saja Dampak Sosial, Pendidikan, dan Kesiapan Lulusan"
-    - "saja dampak sosial, pendidikan, dan kesiapan lulusan, gmn?"
-    - "saja dampak sosial, pendidikan, dan kesiapan lulusan, bener nggak?"
-    - "saja dampak sosial, pendidikan, dan kesiapan lulusan, contoh?"
-
-- intent: GenerativeAI_apadampakteknologiaiterha
-  description: Mahasiswa menanyakan tentang generativeai apadampakteknologiaiterha
-  question_variations:
-    formal:
-      - "Bagaimana dampak teknologi AI terhadap lingkungan?"
-      - "Dapatkah dijelaskan tentang dampak teknologi AI terhadap lingkungan?"
-      - "Mohon jelaskan dampak teknologi AI terhadap lingkungan menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan dampak teknologi AI terhadap lingkungan?"
-      - "Apakah dampak teknologi AI terhadap lingkungan?"
-    nonformal:
-      - "Apa dampak teknologi AI terhadap lingkungan, ya?"
-      - "Apa dampak teknologi AI terhadap lingkungan gimana sih?"
-      - "Boleh jelasin apa dampak teknologi ai terhadap lingkungan?"
-      - "Apa dampak teknologi AI terhadap lingkungan itu apa sih?"
-      - "Aku mau tahu apa dampak teknologi ai terhadap lingkungan, tolong dong"
-    typo:
-      - "lingkungan Apa dampak teknlogi AI terhadap?"
-      - "Apa dampak teknlogi AI terhadap lingkungan?"
-      - "dampak teknologi AI terhadap lingkungan, tolong penjelasin"
-      - "Apadampak teknologi AI terhadap lingkungan?"
-      - "Apa dampak teknologi AI terhadap lingkungan, maksudnya apa?"
-    singkatan:
-      - "Gmn dampak teknologi ai terhadap lingkungan?"
-      - "Apa dampak teknologi AI terhadap lingkungan"
-      - "Apa dampak tek AI terhadap lingkungan"
-      - "dampak teknologi ai terhadap lingkungan, gmn?"
-      - "dampak teknologi ai terhadap lingkungan, bener nggak?"
-  questions:
-    - "Bagaimana dampak teknologi AI terhadap lingkungan?"
-    - "Dapatkah dijelaskan tentang dampak teknologi AI terhadap lingkungan?"
-    - "Mohon jelaskan dampak teknologi AI terhadap lingkungan menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan dampak teknologi AI terhadap lingkungan?"
-    - "Apakah dampak teknologi AI terhadap lingkungan?"
-    - "Apa dampak teknologi AI terhadap lingkungan, ya?"
-    - "Apa dampak teknologi AI terhadap lingkungan gimana sih?"
-    - "Boleh jelasin apa dampak teknologi ai terhadap lingkungan?"
-    - "Apa dampak teknologi AI terhadap lingkungan itu apa sih?"
-    - "Aku mau tahu apa dampak teknologi ai terhadap lingkungan, tolong dong"
-    - "lingkungan Apa dampak teknlogi AI terhadap?"
-    - "Apa dampak teknlogi AI terhadap lingkungan?"
-    - "dampak teknologi AI terhadap lingkungan, tolong penjelasin"
-    - "Apadampak teknologi AI terhadap lingkungan?"
-    - "Apa dampak teknologi AI terhadap lingkungan, maksudnya apa?"
-    - "Gmn dampak teknologi ai terhadap lingkungan?"
-    - "Apa dampak teknologi AI terhadap lingkungan"
-    - "Apa dampak tek AI terhadap lingkungan"
-    - "dampak teknologi ai terhadap lingkungan, gmn?"
-    - "dampak teknologi ai terhadap lingkungan, bener nggak?"
-
-- intent: GenerativeAI_apadampaknyangmerugikanda
-  description: Mahasiswa menanyakan tentang generativeai apadampaknyangmerugikanda
-  question_variations:
-    formal:
-      - "Bagaimana dampak nyang merugikan dari teknologi AI?"
-      - "Dapatkah dijelaskan tentang dampak nyang merugikan dari teknologi AI?"
-      - "Mohon jelaskan dampak nyang merugikan dari teknologi AI menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan dampak nyang merugikan dari teknologi AI?"
-      - "Apakah dampak nyang merugikan dari teknologi AI?"
-    nonformal:
-      - "Apa dampak nyang merugikan dari teknologi AI, ya?"
-      - "Apa dampak nyang merugikan dari teknologi AI gimana sih?"
-      - "Boleh jelasin apa dampak nyang merugikan dari teknologi ai?"
-      - "Apa dampak nyang merugikan dari teknologi AI itu apa sih?"
-      - "Aku mau tahu apa dampak nyang merugikan dari teknologi ai, tolong dong"
-    typo:
-      - "AI Apa dampak nyang merugikan dari teknlogi?"
-      - "Apa dampak nmerugikan dari teknlogi AI?"
-      - "dampak nyang merugikan dari teknologi AI, tolong penjelasin"
-      - "Apadampak nyang merugikan dari teknologi AI?"
-      - "Apa dampak nyang merugikan dari teknologi AI, maksudnya apa?"
-    singkatan:
-      - "Gmn dampak nyang merugikan dari teknologi ai?"
-      - "Apa dampak nyang merugikan dari teknologi AI"
-      - "Apa dampak nyang merugikan dari tek AI"
-      - "dampak nyang merugikan dari teknologi ai, gmn?"
-      - "dampak nyang merugikan dari teknologi ai, bener nggak?"
-  questions:
-    - "Bagaimana dampak nyang merugikan dari teknologi AI?"
-    - "Dapatkah dijelaskan tentang dampak nyang merugikan dari teknologi AI?"
-    - "Mohon jelaskan dampak nyang merugikan dari teknologi AI menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan dampak nyang merugikan dari teknologi AI?"
-    - "Apakah dampak nyang merugikan dari teknologi AI?"
-    - "Apa dampak nyang merugikan dari teknologi AI, ya?"
-    - "Apa dampak nyang merugikan dari teknologi AI gimana sih?"
-    - "Boleh jelasin apa dampak nyang merugikan dari teknologi ai?"
-    - "Apa dampak nyang merugikan dari teknologi AI itu apa sih?"
-    - "Aku mau tahu apa dampak nyang merugikan dari teknologi ai, tolong dong"
-    - "AI Apa dampak nyang merugikan dari teknlogi?"
-    - "Apa dampak nmerugikan dari teknlogi AI?"
-    - "dampak nyang merugikan dari teknologi AI, tolong penjelasin"
-    - "Apadampak nyang merugikan dari teknologi AI?"
-    - "Apa dampak nyang merugikan dari teknologi AI, maksudnya apa?"
-    - "Gmn dampak nyang merugikan dari teknologi ai?"
-    - "Apa dampak nyang merugikan dari teknologi AI"
-    - "Apa dampak nyang merugikan dari tek AI"
-    - "dampak nyang merugikan dari teknologi ai, gmn?"
-    - "dampak nyang merugikan dari teknologi ai, bener nggak?"
-
-- intent: GenerativeAI_apadampakyangmenguntungka
-  description: Mahasiswa menanyakan tentang generativeai apadampakyangmenguntungka
-  question_variations:
-    formal:
-      - "Bagaimana dampak yang menguntungkan dari teknologi AI?"
-      - "Dapatkah dijelaskan tentang dampak yang menguntungkan dari teknologi AI?"
-      - "Mohon jelaskan dampak yang menguntungkan dari teknologi AI menurut pedoman yang berlaku?"
-      - "Apa yang dimaksud dengan dampak yang menguntungkan dari teknologi AI?"
-      - "Apakah dampak yang menguntungkan dari teknologi AI?"
-    nonformal:
-      - "Apa dampak yang menguntungkan dari teknologi AI, ya?"
-      - "Apa dampak yang menguntungkan dari teknologi AI gimana sih?"
-      - "Boleh jelasin apa dampak yang menguntungkan dari teknologi ai?"
-      - "Apa dampak yang menguntungkan dari teknologi AI itu apa sih?"
-      - "Aku mau tahu apa dampak yang menguntungkan dari teknologi ai, tolong dong"
-    typo:
-      - "AI Apa dampak yang menguntungkan dari teknlogi?"
-      - "Apa dampak menguntungkan dari teknlogi AI?"
-      - "dampak yang menguntungkan dari teknologi AI, tolong penjelasin"
-      - "Apadampak yang menguntungkan dari teknologi AI?"
-      - "Apa dampak yang menguntungkan dari teknologi AI, maksudnya apa?"
-    singkatan:
-      - "Gmn dampak yang menguntungkan dari teknologi ai?"
-      - "Apa dampak yang menguntungkan dari teknologi AI"
-      - "Apa dampak yang menguntungkan dari tek AI"
-      - "dampak yang menguntungkan dari teknologi ai, gmn?"
-      - "dampak yang menguntungkan dari teknologi ai, bener nggak?"
-  questions:
-    - "Bagaimana dampak yang menguntungkan dari teknologi AI?"
-    - "Dapatkah dijelaskan tentang dampak yang menguntungkan dari teknologi AI?"
-    - "Mohon jelaskan dampak yang menguntungkan dari teknologi AI menurut pedoman yang berlaku?"
-    - "Apa yang dimaksud dengan dampak yang menguntungkan dari teknologi AI?"
-    - "Apakah dampak yang menguntungkan dari teknologi AI?"
-    - "Apa dampak yang menguntungkan dari teknologi AI, ya?"
-    - "Apa dampak yang menguntungkan dari teknologi AI gimana sih?"
-    - "Boleh jelasin apa dampak yang menguntungkan dari teknologi ai?"
-    - "Apa dampak yang menguntungkan dari teknologi AI itu apa sih?"
-    - "Aku mau tahu apa dampak yang menguntungkan dari teknologi ai, tolong dong"
-    - "AI Apa dampak yang menguntungkan dari teknlogi?"
-    - "Apa dampak menguntungkan dari teknlogi AI?"
-    - "dampak yang menguntungkan dari teknologi AI, tolong penjelasin"
-    - "Apadampak yang menguntungkan dari teknologi AI?"
-    - "Apa dampak yang menguntungkan dari teknologi AI, maksudnya apa?"
-    - "Gmn dampak yang menguntungkan dari teknologi ai?"
-    - "Apa dampak yang menguntungkan dari teknologi AI"
-    - "Apa dampak yang menguntungkan dari tek AI"
-    - "dampak yang menguntungkan dari teknologi ai, gmn?"
-    - "dampak yang menguntungkan dari teknologi ai, bener nggak?"
+    - "Bagaimana saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+    - "Dapatkah dijelaskan tentang saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+    - "Mohon jelaskan saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan menurut pedoman yang berlaku?"
+    - "Apa yang dimaksud dengan saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+    - "Apakah saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, ya?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan gimana sih?"
+    - "Boleh jelasin apa saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan itu apa sih?"
+    - "Aku mau tahu apa saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, tolong dong"
+    - "Lulusan Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, Kesiapan Lulusan?"
+    - "saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, tolong penjelasin"
+    - "Apasaja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan, maksudnya apa?"
+    - "Gmn saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan?"
+    - "Apa saja Dampak AI bagi Sosial, Pendidikan, dan Kesiapan Lulusan"
+    - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, gmn?"
+    - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, bener nggak?"
+    - "saja dampak ai bagi sosial, pendidikan, dan kesiapan lulusan, contoh?"
 
 - intent: GenerativeAI_PerlindunganData_klasifikasi
   description: Mahasiswa menanyakan tentang generativeai perlindungandata klasifikasi
