@@ -2,6 +2,63 @@
 domain: generative_ai
 source_document: PEDOMAN GENERATIVE AI UIN SUNAN GUNUNG DJATI BANDUNG 2026
 answers:
+- intent: GenerativeAI_apadampakteknologiaiterha
+  answer: |
+    Teknologi AI memiliki dampak beragam pada lingkungan, mencakup aspek yang
+    merugikan dan menguntungkan. Di satu sisi, pengembangan dan penyebaran AI
+    berkontribusi pada biaya lingkungan yang signifikan, termasuk konsumsi energi yang
+    tinggi, emisi karbon, dan penggunaan air. Di sisi lain, AI menawarkan solusi yang
+    menjanjikan untuk keberlanjutan lingkungan melalui aplikasinya di berbagai sektor.
+    Sifat ganda dampak AI ini memerlukan pendekatan yang seimbang untuk
+    memanfaatkan potensinya sambil mengurangi efek buruknya.
+    Tabel .53
+  source: ""
+  section: "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
+  page: 52
+  last_update: "19/12/2026"
+
+- intent: GenerativeAI_apadampaknyangmerugikanda
+  answer: |
+    Biaya Lingkungan AI
+    1) Konsumsi Energi dan Emisi Karbon: Teknologi AI, terutama yang melibatkan
+    pemrosesan data skala besar dan pembelajaran mesin, membutuhkan energi yang
+    besar, terutama bersumber dari sumber daya yang tidak terbarukan. Hal ini
+    menghasilkan emisi karbon yang signifikan. Misalnya, pusat data AI mengkonsumsi
+    puluhan terawatt-jam listrik setiap tahun, berkontribusi terhadap permintaan
+    energi global dan jejak karbon (Karakaş & Özdemir, 2025; Sidorkin, 2025; Zhuk,
+    2023).
+    2) Penggunaan Air: Pendinginan pusat data, penting untuk operasi AI, melibatkan
+    penggunaan air tawar yang cukup besar. Diperkirakan bahwa kueri AI dapat
+    menggunakan sekitar 10 mililiter air tawar per kueri, dengan pusat data
+    mengkonsumsi miliaran galon setiap tahun (Sidorkin, 2025).
+    3) E-Waste and Resource Depletion: Kemajuan pesat teknologi AI menyebabkan
+    peningkatan peralatan yang sering terjadi, berkontribusi pada limbah elektronik dan
+    menipisnya mineral langka (Karakaş & Özdemir, 2025; Zhuk, 2023).
+  source: ""
+  section: "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
+  page: 52, 53
+  last_update: "19/12/2026"
+
+- intent: GenerativeAI_apadampakyangmenguntungka
+  answer: |
+    Kontribusi Positif AI untuk Keberlanjutan Lingkungan
+    1) Mitigasi Perubahan Iklim: AI membantu dalam pemodelan prediktif untuk skenario
+    iklim, mengoptimalkan sistem energi terbarukan, dan pemantauan emisi secara
+    real-time, sehingga berkontribusi pada pengurangan emisi gas rumah kaca
+    (Agrawal, 2024; Rahman et al., 2024).
+    2) Keanekaragaman Hayati dan Konservasi: Teknologi AI digunakan dalam identifikasi
+    spesies, pemetaan habitat, dan inisiatif anti-perburuan liar, meningkatkan upaya
+    dalam perlindungan keanekaragaman hayati (Qi, 2024; Rahman et al., 2024).
+    3) Pertanian Cerdas dan Keberlanjutan Perkotaan: AI meningkatkan pertanian presisi,
+    pemantauan tanaman, dan pengelolaan perikanan berkelanjutan. Hal ini juga
+    mengoptimalkan perencanaan kota dan pengelolaan limbah, meningkatkan
+    penggunaan sumber daya dan efisiensi energi (Rahman et al., 2024; Sharf & Sharf,
+    2025).
+  source: ""
+  section: "D. Kesadaran Lingkungan dan Keberlanjutan Teknologi AI"
+  page: 53
+  last_update: "19/12/2026"
+
 - intent: GenerativeAI_PerlindunganData_klasifikasi
   answer: |
     Klasifikasi data berdasarkan Gambar 8 terbagi menjadi data public, internal, dan
