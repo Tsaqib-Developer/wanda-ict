@@ -13,7 +13,7 @@ answers:
 
 - intent: GenerativeAI_EkosistemDigitalABCD_Definisi
   answer:
-  - text: "Bagian 'ABCD = {AI + Blockchain + Cloud + (Big) Data}' pada gambar tersebut menegaskan fondasi teknologi yang lazim hadir bersamaan dalam ekosistem digital modern. Dimana AI sebagai mesin pemrosesan dan generasi konten; Big Data sebagai bahan bakar yang menentukan kualitas keluaran; Cloud sebagai infrastruktur komputasi dan penyimpanan yang mempercepat layanan tetapi menuntut kontrol privasi dan keamanan; serta Blockchain sebagai teknologi pencatatan yang dapat memperkuat jejak audit dan verifikasi dokumen."
+  - text: "Bagian \\\"ABCD = {AI + Blockchain + Cloud + (Big) Data}\\\" pada gambar tersebut menegaskan fondasi teknologi yang lazim hadir bersamaan dalam ekosistem digital modern. Dimana AI sebagai mesin pemrosesan dan generasi konten; Big Data sebagai bahan bakar yang menentukan kualitas keluaran; Cloud sebagai infrastruktur komputasi dan penyimpanan yang mempercepat layanan tetapi menuntut kontrol privasi dan keamanan; serta Blockchain sebagai teknologi pencatatan yang dapat memperkuat jejak audit dan verifikasi dokumen."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "A. Latar Belakang Pemanfaatan AI di Pendidikan Tinggi Keagamaan"
@@ -44,11 +44,11 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Memberi kepastian etika dan batasan yang menjelaskan apa yang boleh, dibatasi, dan dilarang dalam penggunaan AI di pembelajaran, penelitian, dan layanan kampus.''
-      - ''Menjaga integritas akademik dengan memastikan karya ilmiah dan penilaian pembelajaran tetap berlandaskan kejujuran, tanggung jawab, dan keadilan, serta mencegah praktik kecurangan berbasis AI.''
-      - ''Mendorong inovasi yang aman dan memungkinkan pemanfaatan AI untuk peningkatan mutu tanpa mengorbankan akurasi ilmiah, hak cipta, dan privasi.''
-      - ''Memastikan prinsip ''human-in-the-loop'' yang menegaskan bahwa keputusan akademik, penilaian, dan klaim ilmiah tetap harus melalui verifikasi manusia.''
-      - ''Menguatkan nilai-nilai keislaman dengan menempatkan AI sebagai wasilah (sarana) untuk kemaslahatan yang mendukung ilmu, adab, amanah, dan tanggung jawab, serta mencegah mudarat seperti kedustaan ilmiah, ketidakadilan, dan penyalahgunaan pengetahuan.''
+      - "Memberi kepastian etika dan batasan yang menjelaskan apa yang boleh, dibatasi, dan dilarang dalam penggunaan AI di pembelajaran, penelitian, dan layanan kampus."
+      - "Menjaga integritas akademik dengan memastikan karya ilmiah dan penilaian pembelajaran tetap berlandaskan kejujuran, tanggung jawab, dan keadilan, serta mencegah praktik kecurangan berbasis AI."
+      - "Mendorong inovasi yang aman dan memungkinkan pemanfaatan AI untuk peningkatan mutu tanpa mengorbankan akurasi ilmiah, hak cipta, dan privasi."
+      - "Memastikan prinsip \"human-in-the-loop\" yang menegaskan bahwa keputusan akademik, penilaian, dan klaim ilmiah tetap harus melalui verifikasi manusia."
+      - "Menguatkan nilai-nilai keislaman dengan menempatkan AI sebagai wasilah (sarana) untuk kemaslahatan yang mendukung ilmu, adab, amanah, dan tanggung jawab, serta mencegah mudarat seperti kedustaan ilmiah, ketidakadilan, dan penyalahgunaan pengetahuan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "A. Latar Belakang Pemanfaatan AI di Pendidikan Tinggi Keagamaan"
@@ -61,10 +61,10 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Memberikan kerangka etika dan tata kelola penggunaan AI/GenAI di lingkungan Universitas Islam Negeri Sunan Gunung Djati Bandung.''
-      - ''Menjaga integritas akademik dan mutu karya ilmiah menegaskan bahwa AI/GenAI hanya boleh berfungsi sebagai alat bantu, bukan pengganti proses berpikir, pembuktian ilmiah, dan tanggung jawab intelektual penulis.''
-      - ''Melindungi data pribadi dan data sensitif institusi serta sivitas kampus.''
-      - ''Mendorong inovasi pembelajaran, penelitian, dan pengabdian yang selaras nilai-nilai keislaman.''
+      - "Memberikan kerangka etika dan tata kelola penggunaan AI/GenAI di lingkungan Universitas Islam Negeri Sunan Gunung Djati Bandung."
+      - "Menjaga integritas akademik dan mutu karya ilmiah menegaskan bahwa AI/GenAI hanya boleh berfungsi sebagai alat bantu, bukan pengganti proses berpikir, pembuktian ilmiah, dan tanggung jawab intelektual penulis."
+      - "Melindungi data pribadi dan data sensitif institusi serta sivitas kampus."
+      - "Mendorong inovasi pembelajaran, penelitian, dan pengabdian yang selaras nilai-nilai keislaman."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "B. Tujuan dan Ruang Lingkup Pedoman AI"
@@ -77,9 +77,9 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Penggunaan AI/GenAI oleh mahasiswa, dosen, tenaga kependidikan, dan mitra yang terlibat dalam kegiatan universitas, baik di lingkungan kampus maupun dalam aktivitas yang mewakili institusi.''
-      - ''Cakupan aktivitas meliputi pembelajaran (perencanaan perkuliahan, penyusunan materi, tugas, evaluasi, dan bimbingan akademik), penelitian (perumusan masalah, tinjauan pustaka, pengolahan data, penulisan naskah, dan manajemen referensi), publikasi ilmiah (penulisan, penyuntingan, kepatuhan sitasi, dan pernyataan penggunaan AI), layanan administrasi (layanan akademik, informasi mahasiswa, otomasi dokumen, dan korespondensi), serta pengabdian kepada masyarakat (program pemberdayaan, literasi, inovasi layanan sosial, dan komunikasi publik).''
-      - ''Pedoman ini berlaku untuk penggunaan AI pada perangkat pribadi maupun fasilitas kampus, termasuk penggunaan platform AI pihak ketiga, dengan penekanan bahwa setiap penggunaan harus mematuhi ketentuan etika, integritas akademik, serta keamanan data yang ditetapkan universitas.''
+      - "Penggunaan AI/GenAI oleh mahasiswa, dosen, tenaga kependidikan, dan mitra yang terlibat dalam kegiatan universitas, baik di lingkungan kampus maupun dalam aktivitas yang mewakili institusi."
+      - "Cakupan aktivitas meliputi pembelajaran (perencanaan perkuliahan, penyusunan materi, tugas, evaluasi, dan bimbingan akademik), penelitian (perumusan masalah, tinjauan pustaka, pengolahan data, penulisan naskah, dan manajemen referensi), publikasi ilmiah (penulisan, penyuntingan, kepatuhan sitasi, dan pernyataan penggunaan AI), layanan administrasi (layanan akademik, informasi mahasiswa, otomasi dokumen, dan korespondensi), serta pengabdian kepada masyarakat (program pemberdayaan, literasi, inovasi layanan sosial, dan komunikasi publik)."
+      - "Pedoman ini berlaku untuk penggunaan AI pada perangkat pribadi maupun fasilitas kampus, termasuk penggunaan platform AI pihak ketiga, dengan penekanan bahwa setiap penggunaan harus mematuhi ketentuan etika, integritas akademik, serta keamanan data yang ditetapkan universitas."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "B. Tujuan dan Ruang Lingkup Pedoman AI"
@@ -115,7 +115,7 @@ answers:
 
 - intent: GenerativeAI_PosisiDanTanggungJawabAI_Ketentuan
   answer:
-  - text: "AI/GenAI diposisikan sebagai alat bantu yang mempercepat pekerjaan, memperkaya ide, dan membantu analisis. AI bukan pengganti akal, adab, dan tanggung jawab ilmiah. Setiap penggunaan AI harus mengikuti prinsip 'human-in-the-loop', dimana manusia menetapkan tujuan, memverifikasi keluaran, dan menanggung konsekuensi akademik maupun hukum. Pedoman ini menegaskan bahwa tanggung jawab akhir atas seluruh pemanfaatan AI berada pada pengguna manusia."
+  - text: "AI/GenAI diposisikan sebagai alat bantu yang mempercepat pekerjaan, memperkaya ide, dan membantu analisis. AI bukan pengganti akal, adab, dan tanggung jawab ilmiah. Setiap penggunaan AI harus mengikuti prinsip \\\"human-in-the-loop\\\", dimana manusia menetapkan tujuan, memverifikasi keluaran, dan menanggung konsekuensi akademik maupun hukum. Pedoman ini menegaskan bahwa tanggung jawab akhir atas seluruh pemanfaatan AI berada pada pengguna manusia."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "D. Posisi AI sebagai Alat Bantu dalam Pendidikan Tinggi"
@@ -128,17 +128,17 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Keadilan dan non-diskriminasi, mencegah bias yang merugikan kelompok tertentu.''
-      - ''Akuntabilitas dan tanggung jawab, pengguna bertanggung jawab atas hasil yang dipakai.''
-      - ''Transparansi dan keterlacakan (traceability), penggunaan AI harus dapat dijelaskan dan didokumentasikan.''
-      - ''Penghormatan martabat manusia, tidak merendahkan, memanipulasi, atau mengeksploitasi pihak lain.''
-      - ''Human-in-the-loop dan kontrol manusia, AI tidak boleh menjadi satu-satunya dasar keputusan akademik atau administratif. Manusia menetapkan tujuan, melakukan penilaian kritis, memverifikasi keluaran, dan mengambil keputusan final.''
-      - ''Keandalan, keselamatan, dan kehati-hatian (reliability and safety), mempertimbangkan risiko halusinasi, kesalahan faktual, dan bias. Membiasakan cross check kembali hasil dari GenAI.''
-      - ''Privasi, keamanan data, dan minimalisasi data, pengguna hanya memasukkan data yang diperlukan, menghindari data pribadi dan sensitif ke layanan yang tidak disetujui, menerapkan pengaturan akses yang aman, serta mengikuti klasifikasi data kampus.''
-      - ''Kepatuhan hukum dan penghormatan hak kekayaan intelektual dengan ketentuan hak cipta, lisensi, dan aturan pemanfaatan konten, termasuk menghindari penggunaan keluaran AI untuk meniru karya orang lain tanpa atribusi, serta memastikan publikasi mengikuti standar etika penerbit.''
-      - ''Proporsionalitas dan pembatasan berbasis risiko, dimana tingkat kontrol dan pembatasan harus sebanding dengan risiko.''
-      - ''Inklusivitas dan aksesibilitas, AI sebaiknya digunakan untuk memperluas akses belajar dan layanan bagi berbagai kebutuhan (misalnya dukungan bahasa, ringkasan materi, akses bagi difabel), sekaligus mencegah ketimpangan akses (misalnya karena perbedaan kemampuan berlangganan tools).''
-      - ''Pengembangan literasi dan pembelajaran sepanjang hayat, kampus mendorong peningkatan kapasitas sivitas dalam literasi AI, literasi data, dan etika digital, agar penggunaan AI makin matang, kritis, dan produktif seiring perkembangan teknologi.''
+      - "Keadilan dan non-diskriminasi, mencegah bias yang merugikan kelompok tertentu."
+      - "Akuntabilitas dan tanggung jawab, pengguna bertanggung jawab atas hasil yang dipakai."
+      - "Transparansi dan keterlacakan (traceability), penggunaan AI harus dapat dijelaskan dan didokumentasikan."
+      - "Penghormatan martabat manusia, tidak merendahkan, memanipulasi, atau mengeksploitasi pihak lain."
+      - "Human-in-the-loop dan kontrol manusia, AI tidak boleh menjadi satu-satunya dasar keputusan akademik atau administratif. Manusia menetapkan tujuan, melakukan penilaian kritis, memverifikasi keluaran, dan mengambil keputusan final."
+      - "Keandalan, keselamatan, dan kehati-hatian (reliability and safety), mempertimbangkan risiko halusinasi, kesalahan faktual, dan bias. Membiasakan cross check kembali hasil dari GenAI."
+      - "Privasi, keamanan data, dan minimalisasi data, pengguna hanya memasukkan data yang diperlukan, menghindari data pribadi dan sensitif ke layanan yang tidak disetujui, menerapkan pengaturan akses yang aman, serta mengikuti klasifikasi data kampus."
+      - "Kepatuhan hukum dan penghormatan hak kekayaan intelektual dengan ketentuan hak cipta, lisensi, dan aturan pemanfaatan konten, termasuk menghindari penggunaan keluaran AI untuk meniru karya orang lain tanpa atribusi, serta memastikan publikasi mengikuti standar etika penerbit."
+      - "Proporsionalitas dan pembatasan berbasis risiko, dimana tingkat kontrol dan pembatasan harus sebanding dengan risiko."
+      - "Inklusivitas dan aksesibilitas, AI sebaiknya digunakan untuk memperluas akses belajar dan layanan bagi berbagai kebutuhan (misalnya dukungan bahasa, ringkasan materi, akses bagi difabel), sekaligus mencegah ketimpangan akses (misalnya karena perbedaan kemampuan berlangganan tools)."
+      - "Pengembangan literasi dan pembelajaran sepanjang hayat, kampus mendorong peningkatan kapasitas sivitas dalam literasi AI, literasi data, dan etika digital, agar penggunaan AI makin matang, kritis, dan produktif seiring perkembangan teknologi."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "BAB II: PRINSIP DASAR DAN LANDASAN ETIKA AI; A. Prinsip-Prinsip Dasar Etika AI di Perguruan Tinggi"
@@ -150,15 +150,15 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 Tentang Sistem Pendidikan Nasional;''
-      - ''Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP);''
-      - ''Peraturan Menteri Dikbudristek No 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah;''
-      - ''Surat Edaran Menteri Komunikasi dan Informatika Nomor 9 Tahun 2023 tentang Etika Kecerdasan Artifisial;''
-      - ''Surat Keputusan Rektor Nomor B-225A/Un.05/Kp.07.6/011/2016 tentang Kode Etik Dosen dan Tenaga Kependidikan di Lingungan UIN Sunan Gunung Djati Bandung;''
-      - ''Surat Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor: B-240/Un.05/1.1/Pp.00.9/11/2017 tentang Standard Operating Procedure (SOP) Validasi Karya Ilmiah Mahasiswa;''
-      - ''Surat Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor B-457/Un.05/I.I/PP.00.9/10/2019 tentang Pedoman Penulisan Skripsi, Tesis, dan Disertasi UIN Sunan Gunung Djati Bandung;''
-      - ''Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor B-057/UN.05/1.2/PP-00.9/08/2023 tentang Kode Etik dan Tata Tertib Mahasiswa;''
-      - ''Pedoman Akademik 2025 UIN Sunan Gunung Djati Bandung.''
+      - "Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 Tentang Sistem Pendidikan Nasional;"
+      - "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP);"
+      - "Peraturan Menteri Dikbudristek No 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah;"
+      - "Surat Edaran Menteri Komunikasi dan Informatika Nomor 9 Tahun 2023 tentang Etika Kecerdasan Artifisial;"
+      - "Surat Keputusan Rektor Nomor B-225A/Un.05/Kp.07.6/011/2016 tentang Kode Etik Dosen dan Tenaga Kependidikan di Lingungan UIN Sunan Gunung Djati Bandung;"
+      - "Surat Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor: B-240/Un.05/1.1/Pp.00.9/11/2017 tentang Standard Operating Procedure (SOP) Validasi Karya Ilmiah Mahasiswa;"
+      - "Surat Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor B-457/Un.05/I.I/PP.00.9/10/2019 tentang Pedoman Penulisan Skripsi, Tesis, dan Disertasi UIN Sunan Gunung Djati Bandung;"
+      - "Keputusan Rektor UIN Sunan Gunung Djati Bandung Nomor B-057/UN.05/1.2/PP-00.9/08/2023 tentang Kode Etik dan Tata Tertib Mahasiswa;"
+      - "Pedoman Akademik 2025 UIN Sunan Gunung Djati Bandung."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "B. Landasan Hukum; C. Landasan Nilai Keislaman dan Moderasi dan kerukunan antar umat beragama"
@@ -176,7 +176,7 @@ answers:
 
 - intent: GenerativeAI_KebijakanAI_UnitPengelola
   answer:
-  - text: "Unit terkait (Rektorat, Fakultas, Jurusan/ Program Studi, LPM, LPPM, Pusat Teknologi Informasi dan Pangkalan Data (PTIPD), Career Development Center (CDC), Senat, Perpustakaan (Perpus UIN BDG), Language Center (LC)) memastikan kebijakan AI/GenAI selaras dengan visi Universitas Islam Negeri Sunan Gunung Djati Bandung yaitu 'Menjadi Universitas Islam Negeri yang Unggul, Kompetitif, dan Inovatif berbasis Rahmatan Lil Alamin di Asia Tenggara Tahun 2029', statuta, kode etik, serta kebijakan akademik internal."
+  - text: "Unit terkait (Rektorat, Fakultas, Jurusan/ Program Studi, LPM, LPPM, Pusat Teknologi Informasi dan Pangkalan Data (PTIPD), Career Development Center (CDC), Senat, Perpustakaan (Perpus UIN BDG), Language Center (LC)) memastikan kebijakan AI/GenAI selaras dengan visi Universitas Islam Negeri Sunan Gunung Djati Bandung yaitu \\\"Menjadi Universitas Islam Negeri yang Unggul, Kompetitif, dan Inovatif berbasis Rahmatan Lil Alamin di Asia Tenggara Tahun 2029\\\", statuta, kode etik, serta kebijakan akademik internal."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "D. Kesesuaian Pedoman AI dengan Visi, Misi, dan Nilai Institusi PTKI"
@@ -189,11 +189,11 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Gunakan AI/GenAI untuk tujuan akademik yang sah, bukan untuk melakukan kejahatan, menipu, memalsukan, atau mengakali penilaian yang melanggar integritas akademik yang tertuang pada Etika Akademik pada Pedoman Akademik UIN Sunan Gunung Djati Bandung Tahun 2025, Kode Etik dan Tata Tertib bagi Dosen, Tenaga Kependidikan, dan Dosen, serta Peraturan Menteri Dikbudristek No. 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah.''
-      - ''Tidak memasukkan data pribadi atau sensitif seperti NIK, alamat, data kesehatan, nilai individu, data keuangan, rahasia institusi, atau data pribadi lainnya ke layanan AI publik tanpa persetujuan dan pengamanan yang memadai.''
-      - ''Memilih dan memilah informasi yang dihasilkan oleh perangkat GenAI. Selalu lakukan verifikasi fakta, rujukan, angka, kutipan, dan referensi berdasarkan sumber yang terpercaya atau Pakar sebelum digunakan.''
-      - ''Selalu mencantumkan transparansi penggunaan GenAI seperti menyebutkan perangkat AI yang digunakan, pada bagian mana informasi GenAI tersebut digunakan, dan prompt atau instruksi yang digunakan. Cantumkan pula referensi atau alasan logis mengapa menyetujui atau membenarkan informasi yang dihasilkan oleh perangkat AI tersebut.''
-      - ''Simpan dokumentasi penggunaan AI untuk kebutuhan audit dan klarifikasi akademik sebagai bentuk transparansi dan tanggung jawab atas integritas akademik. Dokumentasi berupa prompting atau percakapan yang digunakan.''
+      - "Gunakan AI/GenAI untuk tujuan akademik yang sah, bukan untuk melakukan kejahatan, menipu, memalsukan, atau mengakali penilaian yang melanggar integritas akademik yang tertuang pada Etika Akademik pada Pedoman Akademik UIN Sunan Gunung Djati Bandung Tahun 2025, Kode Etik dan Tata Tertib bagi Dosen, Tenaga Kependidikan, dan Dosen, serta Peraturan Menteri Dikbudristek No. 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah."
+      - "Tidak memasukkan data pribadi atau sensitif seperti NIK, alamat, data kesehatan, nilai individu, data keuangan, rahasia institusi, atau data pribadi lainnya ke layanan AI publik tanpa persetujuan dan pengamanan yang memadai."
+      - "Memilih dan memilah informasi yang dihasilkan oleh perangkat GenAI. Selalu lakukan verifikasi fakta, rujukan, angka, kutipan, dan referensi berdasarkan sumber yang terpercaya atau Pakar sebelum digunakan."
+      - "Selalu mencantumkan transparansi penggunaan GenAI seperti menyebutkan perangkat AI yang digunakan, pada bagian mana informasi GenAI tersebut digunakan, dan prompt atau instruksi yang digunakan. Cantumkan pula referensi atau alasan logis mengapa menyetujui atau membenarkan informasi yang dihasilkan oleh perangkat AI tersebut."
+      - "Simpan dokumentasi penggunaan AI untuk kebutuhan audit dan klarifikasi akademik sebagai bentuk transparansi dan tanggung jawab atas integritas akademik. Dokumentasi berupa prompting atau percakapan yang digunakan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "BAB III: PEDOMAN UMUM PENGGUNAAN AI; A. Ketentuan Umum Penggunaan AI di Lingkungan Kampus"
@@ -215,11 +215,11 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Lembar pernyataan keaslian dokumen ilmiah, baik skripsi, tesis, maupun disertasi (terdapat pada lampiran).''
-      - ''Ethical clearance pada artikel ilmiah (terdapat pada lampiran).''
-      - ''Bagian gambar, tabel, atau video yang menggunakan GenAI.''
-      - ''Bagian-bagian tertentu yang membutuhkan penjelasan mengapa informasi dari GenAI digunakan.''
-      - ''Hindari penggunaan GenAI pada bagian hasil dan pembahasan penelitian pada dokumen dan artikel ilmiah, kecuali untuk mendapatkan referensi. Perhatikan pula keaslian referensi dan pastikan informasi yang dihasilkan sesuai dengan isi referensi.''
+      - "Lembar pernyataan keaslian dokumen ilmiah, baik skripsi, tesis, maupun disertasi (terdapat pada lampiran)."
+      - "Ethical clearance pada artikel ilmiah (terdapat pada lampiran)."
+      - "Bagian gambar, tabel, atau video yang menggunakan GenAI."
+      - "Bagian-bagian tertentu yang membutuhkan penjelasan mengapa informasi dari GenAI digunakan."
+      - "Hindari penggunaan GenAI pada bagian hasil dan pembahasan penelitian pada dokumen dan artikel ilmiah, kecuali untuk mendapatkan referensi. Perhatikan pula keaslian referensi dan pastikan informasi yang dihasilkan sesuai dengan isi referensi."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "C. Tanggung Jawab Sivitas Akademika atas Keluaran AI"
@@ -232,11 +232,11 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Periksa kebenaran fakta melalui sumber primer yang kredibel dan tepercaya (jurnal, buku rujukan, dokumen resmi, statistik resmi, wawancara pakar) dan pastikan kutipan atau rujukan yang disebut benar-benar ada serta sesuai konteks.''
-      - ''Periksa konsistensi logika, metodologi, dan kaidah ilmiah, termasuk alur argumentasi, konsistensi istilah atau definisi, kesesuaian metode dengan tujuan, serta kesimpulan tidak melebihi dukungan data.''
-      - ''Periksa potensi bias, stereotip, dan konten yang tidak pantas, terutama pada isu sensitif (agama, gender, etnis, disabilitas, politik), serta pastikan tidak memuat ujaran kebencian atau generalisasi yang merendahkan.''
-      - ''Periksa kepatuhan hak cipta dan lisensi untuk gambar, tabel, kode, dataset, dan materi berlisensi, termasuk kebutuhan atribusi dan batas pemakaian.''
-      - ''Dokumentasikan penggunaan AI, seperti prompt, versi alat, dan tanggal penggunaan agar keterlacakan (traceability), audit, dan reproduksibilitas dapat dipenuhi.''
+      - "Periksa kebenaran fakta melalui sumber primer yang kredibel dan tepercaya (jurnal, buku rujukan, dokumen resmi, statistik resmi, wawancara pakar) dan pastikan kutipan atau rujukan yang disebut benar-benar ada serta sesuai konteks."
+      - "Periksa konsistensi logika, metodologi, dan kaidah ilmiah, termasuk alur argumentasi, konsistensi istilah atau definisi, kesesuaian metode dengan tujuan, serta kesimpulan tidak melebihi dukungan data."
+      - "Periksa potensi bias, stereotip, dan konten yang tidak pantas, terutama pada isu sensitif (agama, gender, etnis, disabilitas, politik), serta pastikan tidak memuat ujaran kebencian atau generalisasi yang merendahkan."
+      - "Periksa kepatuhan hak cipta dan lisensi untuk gambar, tabel, kode, dataset, dan materi berlisensi, termasuk kebutuhan atribusi dan batas pemakaian."
+      - "Dokumentasikan penggunaan AI, seperti prompt, versi alat, dan tanggal penggunaan agar keterlacakan (traceability), audit, dan reproduksibilitas dapat dipenuhi."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "D. Prinsip Human in the Loop dan Verifikasi Keluaran AI"
@@ -249,10 +249,10 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Mengoreksi informasi tersebut berdasarkan rujukan yang sahih atau tepercaya.''
-      - ''Mencatat bentuk kesalahan dan langkah perbaikan yang dilakukan (untuk kebutuhan keterlacakan dan akuntabilitas).''
-      - ''Tidak menyebarluaskan informasi yang belum tervalidasi, termasuk tidak menjadikannya dasar keputusan akademik, administratif, atau publikasi sebelum diverifikasi.''
-      - ''Untuk isu sensitif, terutama yang berkaitan dengan agama, syariah, hukum, kesehatan, dan keamanan, verifikasi tidak cukup hanya melalui pengecekan umum, melainkan wajib dilakukan bersama ahli, pakar, atau otoritas keilmuan yang berwenang serta sumber rujukan yang kredibel, agar keluaran yang digunakan tidak menimbulkan kesesatan informasi, kerugian, atau dampak sosial yang luas.''
+      - "Mengoreksi informasi tersebut berdasarkan rujukan yang sahih atau tepercaya."
+      - "Mencatat bentuk kesalahan dan langkah perbaikan yang dilakukan (untuk kebutuhan keterlacakan dan akuntabilitas)."
+      - "Tidak menyebarluaskan informasi yang belum tervalidasi, termasuk tidak menjadikannya dasar keputusan akademik, administratif, atau publikasi sebelum diverifikasi."
+      - "Untuk isu sensitif, terutama yang berkaitan dengan agama, syariah, hukum, kesehatan, dan keamanan, verifikasi tidak cukup hanya melalui pengecekan umum, melainkan wajib dilakukan bersama ahli, pakar, atau otoritas keilmuan yang berwenang serta sumber rujukan yang kredibel, agar keluaran yang digunakan tidak menimbulkan kesesatan informasi, kerugian, atau dampak sosial yang luas."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "E. Penanganan Kesalahan, Bias, dan Halusinasi dari AI"
@@ -274,12 +274,12 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Kejujuran (shidq) dapat dibuktikan dengan menyatakan secara terbuka bagian mana dari karya atau produk pendidikan dan penelitian yang menggunakan aplikasi GenAI.''
-      - ''Kepercayaan dapat dibuktikan dengan memastikan informasi yang dihasilkan dari aplikasi GenAI dapat dipercaya dengan melakukan klarifikasi atau verifikasi informasi (tabayyun) dan tetap menjaga akal atau rasionalitas (hifzh al-''aql).''
-      - ''Keadilan (''adl) dapat dijaga dengan memperhatikan hak cipta. Aplikasi GenAI tidak digunakan untuk melakukan penipuan seperti menciptakan deepfake atau melakukan plagiasi terhadap karya orang lain, baik sebagian maupun menyeluruh, baik sengaja maupun tidak disengaja.''
-      - ''Menjaga kehormatan menjadi hal penting dengan menjaga keamanan dan data pribadi atau privasi baik individu maupun lembaga.''
-      - ''Keberanian dan tanggung jawab menjadi satu kesatuan yang tidak dapat dipisahkan. Tanggung jawab adalah bentuk keberanian, misalnya berani mengungkapkan bahwa karya menggunakan GenAI dan meyakinkan bahwa informasi yang dipilih tidak melanggar aturan atau hukum dan dapat dipertanggungjawabkan.''
-      - ''Prinsip moderasi dan kerukunan antar umat beragama menjadi nilai penting dimana aplikasi GenAI tidak dipakai untuk menyebarkan ujaran kebencian, polarisasi, ekstremisme, atau generalisasi yang merendahkan, sehingga komunikasi akademik tetap inklusif dan beradab.''
+      - "Kejujuran (shidq) dapat dibuktikan dengan menyatakan secara terbuka bagian mana dari karya atau produk pendidikan dan penelitian yang menggunakan aplikasi GenAI."
+      - "Kepercayaan dapat dibuktikan dengan memastikan informasi yang dihasilkan dari aplikasi GenAI dapat dipercaya dengan melakukan klarifikasi atau verifikasi informasi (tabayyun) dan tetap menjaga akal atau rasionalitas (hifzh al-'aql)."
+      - "Keadilan ('adl) dapat dijaga dengan memperhatikan hak cipta. Aplikasi GenAI tidak digunakan untuk melakukan penipuan seperti menciptakan deepfake atau melakukan plagiasi terhadap karya orang lain, baik sebagian maupun menyeluruh, baik sengaja maupun tidak disengaja."
+      - "Menjaga kehormatan menjadi hal penting dengan menjaga keamanan dan data pribadi atau privasi baik individu maupun lembaga."
+      - "Keberanian dan tanggung jawab menjadi satu kesatuan yang tidak dapat dipisahkan. Tanggung jawab adalah bentuk keberanian, misalnya berani mengungkapkan bahwa karya menggunakan GenAI dan meyakinkan bahwa informasi yang dipilih tidak melanggar aturan atau hukum dan dapat dipertanggungjawabkan."
+      - "Prinsip moderasi dan kerukunan antar umat beragama menjadi nilai penting dimana aplikasi GenAI tidak dipakai untuk menyebarkan ujaran kebencian, polarisasi, ekstremisme, atau generalisasi yang merendahkan, sehingga komunikasi akademik tetap inklusif dan beradab."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "A. Integritas Akademik dalam Era GenAI"
@@ -301,12 +301,12 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Sengaja maupun tidak sengaja mengutip karya orang lain tanpa sitasi atay mencantumkan sumber aslinya, baik sebagian maupun menyeluruh.''
-      - ''Menggunakan gagasan, pandangan, atau teori orang lain tanpa menyebutkan identitas sumbernya.''
-      - ''Menggunakan fakta (data, informasi) milik orang lain tanpa menyebutkan sumbenya''
-      - ''Mengakui tulisan orang lain sebagai tulisan sendiri''
-      - ''Melakukan paraphrase (mengubah kalimat orang lain ke dalam susunan kalimat sendiri tanpa mengubah idenya) tanpa menyebutkan identitas sumberny''
-      - ''Menyerahkan suatu karya ilmiah yang dihasilkan dan/atau telah dipublikasikan oleh pihak lain seolah-olah sebagai karya ilmiah.''
+      - "Sengaja maupun tidak sengaja mengutip karya orang lain tanpa sitasi atay mencantumkan sumber aslinya, baik sebagian maupun menyeluruh."
+      - "Menggunakan gagasan, pandangan, atau teori orang lain tanpa menyebutkan identitas sumbernya."
+      - "Menggunakan fakta (data, informasi) milik orang lain tanpa menyebutkan sumbenya"
+      - "Mengakui tulisan orang lain sebagai tulisan sendiri"
+      - "Melakukan paraphrase (mengubah kalimat orang lain ke dalam susunan kalimat sendiri tanpa mengubah idenya) tanpa menyebutkan identitas sumberny"
+      - "Menyerahkan suatu karya ilmiah yang dihasilkan dan/atau telah dipublikasikan oleh pihak lain seolah-olah sebagai karya ilmiah."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "B. Sitasi, Plagiarisme, dan Transparansi Penggunaan AI"
@@ -315,7 +315,7 @@ answers:
 
 - intent: GenerativeAI_PlagiarismeUmum_DaftarJenis
   answer:
-  - text: "a. Plagiarisme langsung (verbatim/ copy-paste), yaitu menyalin teks orang lain sama persis tanpa tanda kutip dan tanpa sitasi. b. Plagiarisme mosaik (patchwork/ mosaic plagiarism), yaitu mengambil potongan kalimat dari berbagai sumber lalu 'dirangkai' menjadi paragraf baru, dengan atau tanpa sedikit perubahan kata, tetapi tanpa sitasi yang memadai. c. Plagiarisme parafrase (paraphrasing plagiarism), yaitu mengubah susunan kalimat/kata dari sumber asli, namun ide/ struktur tetap sama dan tidak disitasi. d. Plagiarisme ide/ konsep yang mengambil gagasan, kerangka teori, argumen, metode, atau temuan orang lain tanpa pengakuan sumber, meskipun ditulis dengan kata-kata sendiri. e. Plagiarisme sumber (citation plagiarism) yang terjadi karena tidak mencantumkan sitasi padahal mengambil dari sumber. Sitasi tersedia, tetapi salah atau menyesatkan. f. Plagiarisme kepengarangan (authorship plagiarism) dengan mengaku sebagai penulis padahal dikerjakan orang lain, termasuk ghostwriting atau jok, membeli tugas atau skripsi, atau 'titip nama' penulis. g. Self-plagiarism (plagiarisme diri / duplikasi publikasi), menggunakan kembali karya sendiri yang sudah terbit (sebagian atau seluruhnya) tanpa izin penjelasan yang benar, misalnya mengumpulkan ulang tugas lama, salami slicing, atau publikasi ganda. h. Plagiarisme terjemahan (translation plagiarism) terjadi dengan menerjemahkan karya orang lain, ; alu mengaku sebagai karya sendiri tanpa sitasi. i. Plagiarisme data/ visual yang mengambil tabel, grafik, gambar, bagan, dataset, peta, foto, atau kode program orang lain tanpa atribusi, lisensi, atau sitasi yang sesuai, atau memodifikasi sedikit agar tampak berbeda. j. Accidental plagiarism (plagiarisme tidak sengaja) terjadi karena kelalaian, misalnya lupa sitasi, salah menulis referensi, salah menandai kutipan, atau mengira sesuatu 'pengetahuan umum' padahal bukan."
+  - text: "a. Plagiarisme langsung (verbatim/ copy-paste), yaitu menyalin teks orang lain sama persis tanpa tanda kutip dan tanpa sitasi. b. Plagiarisme mosaik (patchwork/ mosaic plagiarism), yaitu mengambil potongan kalimat dari berbagai sumber lalu \\\"dirangkai\\\" menjadi paragraf baru, dengan atau tanpa sedikit perubahan kata, tetapi tanpa sitasi yang memadai. c. Plagiarisme parafrase (paraphrasing plagiarism), yaitu mengubah susunan kalimat/kata dari sumber asli, namun ide/ struktur tetap sama dan tidak disitasi. d. Plagiarisme ide/ konsep yang mengambil gagasan, kerangka teori, argumen, metode, atau temuan orang lain tanpa pengakuan sumber, meskipun ditulis dengan kata-kata sendiri. e. Plagiarisme sumber (citation plagiarism) yang terjadi karena tidak mencantumkan sitasi padahal mengambil dari sumber. Sitasi tersedia, tetapi salah atau menyesatkan. f. Plagiarisme kepengarangan (authorship plagiarism) dengan mengaku sebagai penulis padahal dikerjakan orang lain, termasuk ghostwriting atau jok, membeli tugas atau skripsi, atau \\\"titip nama\\\" penulis. g. Self-plagiarism (plagiarisme diri / duplikasi publikasi), menggunakan kembali karya sendiri yang sudah terbit (sebagian atau seluruhnya) tanpa izin penjelasan yang benar, misalnya mengumpulkan ulang tugas lama, salami slicing, atau publikasi ganda. h. Plagiarisme terjemahan (translation plagiarism) terjadi dengan menerjemahkan karya orang lain, ; alu mengaku sebagai karya sendiri tanpa sitasi. i. Plagiarisme data/ visual yang mengambil tabel, grafik, gambar, bagan, dataset, peta, foto, atau kode program orang lain tanpa atribusi, lisensi, atau sitasi yang sesuai, atau memodifikasi sedikit agar tampak berbeda. j. Accidental plagiarism (plagiarisme tidak sengaja) terjadi karena kelalaian, misalnya lupa sitasi, salah menulis referensi, salah menandai kutipan, atau mengira sesuatu \\\"pengetahuan umum\\\" padahal bukan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
   - "B. Sitasi, Plagiarisme, dan Transparansi Penggunaan AI"
@@ -355,72 +355,72 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Menggunakan AI/GenAI sesuai arahan dosen dalam RPS dan instruksi tugas,''
+      - "Menggunakan AI/GenAI sesuai arahan dosen dalam RPS dan instruksi tugas,"
   - text: "termasuk ketentuan apakah penggunaan AI dilarang, dibatasi, atau diperbolehkan dengan pengungkapan."
   - list:
       style: alpha
       items:
-      - ''Menjaga keaslian karya; tidak melakukan plagiarisme berbantuan AI, tidak''
+      - "Menjaga keaslian karya; tidak melakukan plagiarisme berbantuan AI, tidak"
   - text: "menggunakan AI untuk menyamarkan kemiripan, dan tidak mengumpulkan keluaran AI sebagai karya pribadi tanpa kontribusi akademik yang nyata."
   - list:
       style: alpha
       items:
-      - ''Melakukan verifikasi minimum terhadap keluaran AI, sekurang-kurangnya''
+      - "Melakukan verifikasi minimum terhadap keluaran AI, sekurang-kurangnya"
   - text: "melalui pemeriksaan fakta pada sumber tepercaya, logika dan konsistensi, potensi bias, serta status hak cipta atau lisensi."
   - list:
       style: alpha
       items:
-      - ''Melakukan pengungkapan (disclosure) bila diwajibkan dengan menyebutkan''
+      - "Melakukan pengungkapan (disclosure) bila diwajibkan dengan menyebutkan"
   - text: "alat yang digunakan, tujuan penggunaan, bagian karya yang dibantu, serta langkah verifikasi yang dilakukan."
   - list:
       style: alpha
       items:
-      - ''Menjaga privasi dan kerahasiaan dengan tidak mengunggah data pribadi, data''
+      - "Menjaga privasi dan kerahasiaan dengan tidak mengunggah data pribadi, data"
   - text: "sensitif, soal ujian, dokumen internal, data penelitian, atau data pihak lain ke platform AI tanpa izin dan ketentuan perlindungan yang berlaku."
   - list:
       style: alpha
       items:
-      - ''Tidak menggunakan AI untuk membuat jawaban ujian atau tugas yang secara''
+      - "Tidak menggunakan AI untuk membuat jawaban ujian atau tugas yang secara"
   - text: "khusus dimaksudkan untuk menilai kemampuan individual, kecuali dosen memberikan izin tertulis atau arahan yang jelas."
   - list:
       style: alpha
       items:
-      - ''Dalam skripsi, tesis, disertasi, atau karya ilmiah, menggunakan AI secara''
+      - "Dalam skripsi, tesis, disertasi, atau karya ilmiah, menggunakan AI secara"
   - text: "terbatas dan terdokumentasi dengan tetap menjaga integritas akademik, prinsip human-in-the-loop, kontribusi ilmiah manusia, serta penggunaan sumber yang valid."
   - list:
       style: alpha
       items:
-      - ''Siap mempertanggungjawabkan seluruh isi tugas melalui presentasi, ujian lisan,''
+      - "Siap mempertanggungjawabkan seluruh isi tugas melalui presentasi, ujian lisan,"
   - text: "penelusuran draf, log proses, atau bentuk pembuktian akademik lain apabila diminta. Aturan Penggunaan AI/GenAI bagi Dosen sebagai Pendidik Tanggung jawab utama dosen sebagai pendidik adalah menjaga mutu pembelajaran dan integritas akademik sambil mendorong inovasi yang aman, adil, dan berorientasi pada capaian pembelajaran. Dosen wajib:"
   - list:
       style: alpha
       items:
-      - ''Menginformasikan penggunaan AI apabila AI/GenAI digunakan untuk membantu''
+      - "Menginformasikan penggunaan AI apabila AI/GenAI digunakan untuk membantu"
   - text: "desain pembelajaran, pembuatan variasi soal, rubrik, atau materi pendukung, serta tetap memeriksa kebenaran substansi dan kualitas pedagogiknya."
   - list:
       style: alpha
       items:
-      - ''Menetapkan aturan penggunaan AI pada setiap mata kuliah dan/atau materi,''
+      - "Menetapkan aturan penggunaan AI pada setiap mata kuliah dan/atau materi,"
   - text: "yaitu bagian yang diperbolehkan, dibatasi, atau dilarang, lalu mencantumkannya secara jelas dalam RPS dan instruksi tugas."
   - list:
       style: alpha
       items:
-      - ''Mendesain asesmen yang menjaga orisinalitas dan menilai proses berpikir,''
+      - "Mendesain asesmen yang menjaga orisinalitas dan menilai proses berpikir,"
   - text: "misalnya melalui tugas berbasis proses, refleksi, oral defense atau presentasi lisan, portofolio, studi kasus kontekstual, log kerja, atau proyek kolaboratif terstruktur."
   - list:
       style: alpha
       items:
-      - ''Memberikan literasi AI kepada mahasiswa, termasuk penyusunan prompt yang''
+      - "Memberikan literasi AI kepada mahasiswa, termasuk penyusunan prompt yang"
   - text: "etis, verifikasi keluaran, sitasi, pengungkapan penggunaan GenAI, perlindungan data, serta pengenalan halusinasi dan bias."
   - list:
       style: alpha
       items:
-      - ''Memastikan penilaian dilakukan secara adil dan tidak semata-mata bergantung''
+      - "Memastikan penilaian dilakukan secara adil dan tidak semata-mata bergantung"
   - text: "pada alat deteksi AI. Dugaan penyalahgunaan harus ditindaklanjuti melalui dialog akademik, pemeriksaan bukti proses, dan prosedur yang berlaku."
   - list:
       style: alpha
       items:
-      - ''Dalam pembimbingan skripsi, tesis, atau disertasi, memastikan AI tidak''
+      - "Dalam pembimbingan skripsi, tesis, atau disertasi, memastikan AI tidak"
   - text: "menggantikan kontribusi ilmiah mahasiswa dan meminta dokumentasi penggunaan AI apabila diperlukan untuk menjamin akuntabilitas."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2028"
   section:
@@ -434,32 +434,32 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Status penggunaan AI pada setiap aktivitas pembelajaran harus dinyatakan''
+      - "Status penggunaan AI pada setiap aktivitas pembelajaran harus dinyatakan"
   - text: "dengan salah satu kategori: Dilarang, Terbatas, atau Diperbolehkan dengan Pengungkapan."
   - list:
       style: alpha
       items:
-      - ''Penggunaan AI untuk umpan balik formatif, latihan, penyuntingan bahasa,''
+      - "Penggunaan AI untuk umpan balik formatif, latihan, penyuntingan bahasa,"
   - text: "brainstorming, atau pembuatan contoh dapat diperbolehkan selama tidak mengurangi capaian pembelajaran yang dinilai."
   - list:
       style: alpha
       items:
-      - ''Pengguna tetap bertanggung jawab atas seluruh keluaran AI yang diserahkan,''
+      - "Pengguna tetap bertanggung jawab atas seluruh keluaran AI yang diserahkan,"
   - text: "ditampilkan, atau digunakan dalam proses akademik."
   - list:
       style: alpha
       items:
-      - ''Catatan prompt, keluaran utama, draf, sumber verifikasi, dan pernyataan''
+      - "Catatan prompt, keluaran utama, draf, sumber verifikasi, dan pernyataan"
   - text: "penggunaan AI dapat diminta sebagai bukti proses akademik."
   - list:
       style: alpha
       items:
-      - ''Pelanggaran ditangani sesuai pedoman akademik, kode etik mahasiswa, kode''
+      - "Pelanggaran ditangani sesuai pedoman akademik, kode etik mahasiswa, kode"
   - text: "etik dosen dan tenaga kependidikan, serta ketentuan integritas akademik yang berlaku."
   - list:
       style: alpha
       items:
-      - ''Matriks Aturan dan Pemangku Kepentingan Bidang Pendidikan/Pembelajaran:''
+      - "Matriks Aturan dan Pemangku Kepentingan Bidang Pendidikan/Pembelajaran:"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2029"
   section:
   - "A.  Aturan Penggunaan AI/GenAI untuk kegiatan Pendidikan dan Pembelajaran"
@@ -481,77 +481,77 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Mematuhi arahan pembimbing, pedoman penulisan karya ilmiah, ketentuan''
+      - "Mematuhi arahan pembimbing, pedoman penulisan karya ilmiah, ketentuan"
   - text: "program studi/pascasarjana, dan kebijakan etik penelitian."
   - list:
       style: alpha
       items:
-      - ''Menjaga kontribusi intelektual pribadi pada rumusan masalah, metode,''
+      - "Menjaga kontribusi intelektual pribadi pada rumusan masalah, metode,"
   - text: "pengumpulan data, analisis, interpretasi, dan kesimpulan."
   - list:
       style: alpha
       items:
-      - ''Memastikan setiap sumber, kutipan, dan referensi benar-benar ada, relevan,''
+      - "Memastikan setiap sumber, kutipan, dan referensi benar-benar ada, relevan,"
   - text: "dan telah diperiksa pada sumber asli."
   - list:
       style: alpha
       items:
-      - ''Tidak memasukkan data partisipan, transkrip wawancara, dokumen rahasia,''
+      - "Tidak memasukkan data partisipan, transkrip wawancara, dokumen rahasia,"
   - text: "atau data belum dipublikasikan ke layanan AI tanpa izin dan perlindungan yang memadai."
   - list:
       style: alpha
       items:
-      - ''Melakukan disclosure dan menyediakan dokumentasi penggunaan AI apabila''
+      - "Melakukan disclosure dan menyediakan dokumentasi penggunaan AI apabila"
   - text: "diminta pembimbing, penguji, komite etik, atau pengelola program."
   - list:
       style: alpha
       items:
-      - ''Mempertanggungjawabkan karya melalui bimbingan, seminar, ujian lisan,''
+      - "Mempertanggungjawabkan karya melalui bimbingan, seminar, ujian lisan,"
   - text: "sidang, atau pemeriksaan bukti proses penelitian. Aturan bagi Dosen dan Peneliti"
   - list:
       style: alpha
       items:
-      - ''Menggunakan AI hanya untuk aktivitas yang diperbolehkan, seperti pencarian''
+      - "Menggunakan AI hanya untuk aktivitas yang diperbolehkan, seperti pencarian"
   - text: "dan peringkasan awal literatur, dukungan analisis, penyuntingan bahasa, atau bantuan kode, dengan verifikasi ketat dan pembandingan terhadap sumber tepercaya."
   - list:
       style: alpha
       items:
-      - ''Tidak menggunakan AI untuk fabrikasi data, falsifikasi atau manipulasi hasil,''
+      - "Tidak menggunakan AI untuk fabrikasi data, falsifikasi atau manipulasi hasil,"
   - text: "pembuatan sitasi palsu, pemalsuan gambar atau bukti, maupun penyusunan klaim yang tidak didukung data."
   - list:
       style: alpha
       items:
-      - ''Menjaga kepatuhan terhadap hak cipta dan lisensi atas teks, gambar, tabel,''
+      - "Menjaga kepatuhan terhadap hak cipta dan lisensi atas teks, gambar, tabel,"
   - text: "dataset, diagram, infografis, audio, video, serta kode program, dan mematuhi kebijakan jurnal atau penerbit mengenai penggunaan AI."
   - list:
       style: alpha
       items:
-      - ''Tidak mencantumkan AI/GenAI sebagai penulis. Seluruh penulis manusia''
+      - "Tidak mencantumkan AI/GenAI sebagai penulis. Seluruh penulis manusia"
   - text: "bertanggung jawab penuh atas substansi, akurasi, metode, data, dan kesimpulan karya ilmiah."
   - list:
       style: alpha
       items:
-      - ''Melindungi data riset dan data partisipan, memastikan persetujuan (consent)''
+      - "Melindungi data riset dan data partisipan, memastikan persetujuan (consent)"
   - text: "bila relevan, serta tidak mengunggah data sensitif atau rahasia ke layanan AI yang tidak disetujui."
   - list:
       style: alpha
       items:
-      - ''Menganalisis dan menginterpretasi hasil penelitian secara mandiri. GenAI dapat''
+      - "Menganalisis dan menginterpretasi hasil penelitian secara mandiri. GenAI dapat"
   - text: "membantu pencarian literatur terkait temuan dan penyuntingan bahasa, tetapi tidak digunakan untuk menghasilkan analisis atau interpretasi ilmiah yang menggantikan peneliti."
   - list:
       style: alpha
       items:
-      - ''Pada bagian hasil dan pembahasan, penggunaan GenAI dibatasi. Keluaran AI''
+      - "Pada bagian hasil dan pembahasan, penggunaan GenAI dibatasi. Keluaran AI"
   - text: "tidak boleh menjadi dasar utama penyajian hasil atau interpretasi; penggunaan untuk pencarian literatur terkait temuan dan penyuntingan bahasa hanya dilakukan setelah analisis manusia selesai, diverifikasi, dan diungkapkan bila material."
   - list:
       style: alpha
       items:
-      - ''Mendokumentasikan penggunaan AI yang memengaruhi substansi penelitian,''
+      - "Mendokumentasikan penggunaan AI yang memengaruhi substansi penelitian,"
   - text: "termasuk alat, tujuan, bagian yang dibantu, data yang diproses, langkah verifikasi, dan keputusan manusia."
   - list:
       style: alpha
       items:
-      - ''Mengikuti persetujuan etik, tata kelola data, kebijakan institusi, kebijakan''
+      - "Mengikuti persetujuan etik, tata kelola data, kebijakan institusi, kebijakan"
   - text: "sponsor, dan ketentuan penerbit yang relevan sebelum menggunakan AI dalam penelitian."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2031"
   section:
@@ -565,27 +565,27 @@ answers:
   - list:
       style: alpha
       items:
-      - ''Pembimbing dan penguji menilai kontribusi ilmiah manusia melalui dialog''
+      - "Pembimbing dan penguji menilai kontribusi ilmiah manusia melalui dialog"
   - text: "akademik, konsistensi antara data dan argumen, serta bukti proses; bukan semata-mata melalui alat deteksi AI."
   - list:
       style: alpha
       items:
-      - ''LP2M, komite etik, program studi, atau unit pengelola menetapkan prosedur''
+      - "LP2M, komite etik, program studi, atau unit pengelola menetapkan prosedur"
   - text: "dokumentasi, perlindungan data, pemeriksaan etik, dan penanganan pelanggaran yang proporsional."
   - list:
       style: alpha
       items:
-      - ''Unit teknologi informasi menyediakan rekomendasi layanan AI yang disetujui,''
+      - "Unit teknologi informasi menyediakan rekomendasi layanan AI yang disetujui,"
   - text: "pengamanan akun, serta panduan klasifikasi data yang boleh dan tidak boleh diproses."
   - list:
       style: alpha
       items:
-      - ''Ketentuan publikasi mengikuti kebijakan jurnal/penerbit yang dituju. Apabila''
+      - "Ketentuan publikasi mengikuti kebijakan jurnal/penerbit yang dituju. Apabila"
   - text: "kebijakan lebih ketat daripada panduan ini, ketentuan jurnal/penerbit yang berlaku harus diikuti."
   - list:
       style: alpha
       items:
-      - ''Matriks Aturan dan Pemangku Kepentingan Bidang Penelitian:''
+      - "Matriks Aturan dan Pemangku Kepentingan Bidang Penelitian:"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2032"
   section:
   - "B. Aturan Penggunaan AI/GenAI untuk kegiatan Penelitian"
@@ -606,8 +606,7 @@ answers:
   - text: "Penggunaan AI/GenAI dalam pengabdian kepada masyarakat diarahkan untuk meningkatkan mutu layanan, efektivitas komunikasi, pengembangan materi, analisis kebutuhan, dan keberlanjutan program. Pemanfaatannya harus bersifat partisipatoris, inklusif, transparan, aman, dan berorientasi pada kemaslahatan. AI tidak boleh menggantikan relasi manusia, musyawarah, penilaian profesional, maupun penghormatan terhadap nilai agama, budaya, dan kearifan lokal."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2034"
   section:
-  - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada
-Masyarakat"
+  - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada\nMasyarakat"
   page: "38"
   last_update: "2026-11-29"
 
@@ -616,32 +615,31 @@ Masyarakat"
   - list:
       style: alpha
       items:
-      - ''LP2M atau unit pengelola menetapkan jenis data dan layanan AI yang boleh''
+      - "LP2M atau unit pengelola menetapkan jenis data dan layanan AI yang boleh"
   - text: "digunakan dalam kegiatan pengabdian, termasuk mekanisme persetujuan, dokumentasi, dan pelaporan insiden."
   - list:
       style: alpha
       items:
-      - ''Penanggung jawab kegiatan memastikan ada verifikasi ahli, uji keterbacaan, uji''
+      - "Penanggung jawab kegiatan memastikan ada verifikasi ahli, uji keterbacaan, uji"
   - text: "kesesuaian konteks, dan persetujuan mitra sebelum materi atau layanan berbantuan AI diterapkan."
   - list:
       style: alpha
       items:
-      - ''Mitra dan masyarakat berhak memperoleh penjelasan yang mudah dipahami,''
+      - "Mitra dan masyarakat berhak memperoleh penjelasan yang mudah dipahami,"
   - text: "menyampaikan keberatan, menolak pemrosesan data yang tidak wajib, dan meminta koreksi atas keluaran AI yang keliru."
   - list:
       style: alpha
       items:
-      - ''Evaluasi kegiatan harus menilai manfaat, risiko, keadilan akses, dampak pada''
+      - "Evaluasi kegiatan harus menilai manfaat, risiko, keadilan akses, dampak pada"
   - text: "kelompok rentan, dan keberlanjutan, bukan hanya efisiensi penggunaan teknologi."
   - list:
       style: alpha
       items:
-      - ''Matriks Aturan dan Pemangku Kepentingan Bidang Pengabdian kepada''
+      - "Matriks Aturan dan Pemangku Kepentingan Bidang Pengabdian kepada"
   - text: "Masyarakat:"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2036"
   section:
-  - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada
-Masyarakat"
+  - "C. Aturan Penggunaan AI/GenAI untuk kegiatan Pengabdian Kapada\nMasyarakat"
   page: "38 , 39"
   last_update: "2026-11-29"
 
@@ -677,38 +675,36 @@ Masyarakat"
   - list:
       style: alpha
       items:
-      - ''Tutor belajar (asisten belajar) yang dapat digunakan untuk penjelasan konsep,''
+      - "Tutor belajar (asisten belajar) yang dapat digunakan untuk penjelasan konsep,"
   - text: "contoh soal, latihan bertahap, umpan balik awal. Contoh: mahasiswa meminta AI menjelaskan “qiyas” dengan contoh sederhana. Setelah itu mahasiswa memverifikasi definisi dan contoh melalui buku ushul fikih/slide dosen, lalu menuliskan ulang dengan pemahaman sendiri."
   - list:
       style: alpha
       items:
-      - ''Umpan balik latihan (feedback formatif) dimana AI memberi komentar awal''
+      - "Umpan balik latihan (feedback formatif) dimana AI memberi komentar awal"
   - text: "terhadap struktur jawaban, alur argumen, atau kesalahan umum. Contoh: mahasiswa mengunggah draf esai 1 paragraf dan meminta AI menilai “apakah argumen saya sudah koheren?”. Mahasiswa kemudian memperbaiki draf dan meminta dosen menilai versi final."
   - list:
       style: alpha
       items:
-      - ''Pengembangan materi ajar seperti merangkum bahan bacaan, membuat peta''
+      - "Pengembangan materi ajar seperti merangkum bahan bacaan, membuat peta"
   - text: "konsep, daftar istilah, contoh kasus, variasi latihan. Contoh: Dosen meminta AI membuat peta konsep tentang “metode penelitian kualitatif”. Dosen mengecek ulang istilah dan menambahkan rujukan buku metodologi yang dipakai sebagai referensi kuliah."
   - list:
       style: alpha
       items:
-      - ''Pembelajaran berbasis kasus yang menghasilkan skenario kasus, studi kasus''
+      - "Pembelajaran berbasis kasus yang menghasilkan skenario kasus, studi kasus"
   - text: "lokal, atau simulasi diskusi. Contoh: Dosen membuat studi kasus “pengelolaan zakat produktif di kecamatan X” lalu meminta AI menyusun pertanyaan diskusi. Dosen menyesuaikan dengan data lokal dan konteks PTKI."
   - list:
       style: alpha
       items:
-      - ''Pembelajaran inklusif dan aksesibilitas seperti terjemahan, teks-ke-suara,''
+      - "Pembelajaran inklusif dan aksesibilitas seperti terjemahan, teks-ke-suara,"
   - text: "ringkasan, penyederhanaan bahasa. Contoh: Mahasiswa difabel membaca artikel panjang menggunakan text-to-speech. Untuk tugas, mahasiswa tetap menyusun analisis sendiri dan tidak mengunggah data sensitive."
   - list:
       style: alpha
       items:
-      - ''Pendampingan literasi sumber (tabayyun) dengan meminta AI menyarankan''
+      - "Pendampingan literasi sumber (tabayyun) dengan meminta AI menyarankan"
   - text: "daftar sumber awal, lalu pengguna memeriksa sumber primer. Contoh: AI menyarankan beberapa rujukan tentang “moderasi dan kerukunan antar umat beragama”. Mahasiswa kemudian mencari versi resmi atau terindeks dan hanya memakai sumber yang benar-benar ditemukan dan relevan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2041"
   section:
-  - "BAB VI
-
-PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses Pembelajaran"
+  - "BAB VI\n\nPENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses Pembelajaran"
   page: "42"
   last_update: "2026-11-29"
 
@@ -718,37 +714,37 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
   - list:
       style: alpha
       items:
-      - ''Kebijakan AI per aktivitas (dilarang/dibatasi/diizinkan)''
+      - "Kebijakan AI per aktivitas (dilarang/dibatasi/diizinkan)"
   - text: "Contoh dalam RPS: (1) Diizinkan: ringkasan bacaan, latihan soal, perbaikan tata bahasa. (2) Dibatasi: penyusunan outline (wajib bukti proses). (3) Dilarang: penulisan esai ujian akhir secara otomatis."
   - list:
       style: alpha
       items:
-      - ''Kewajiban disclosure (pengungkapan penggunaan AI) yang dapat dilihat pada''
+      - "Kewajiban disclosure (pengungkapan penggunaan AI) yang dapat dilihat pada"
   - text: "Bab III bagian C."
   - list:
       style: alpha
       items:
-      - ''Bukti proses (process evidence) dengan melampirkan draft bertahap, catatan''
+      - "Bukti proses (process evidence) dengan melampirkan draft bertahap, catatan"
   - text: "bacaan, log prompt penting, rekaman revisi, jurnal refleksi. Jurnal refleksi menjadi bagian prinsip human-in-the-loop yang mengikutsertakan human knowledge saat memilih, memilah, dan memverifikasi luaran AI."
   - list:
       style: alpha
       items:
-      - ''Konsekuensi pelanggaran disuaikan dengan aturan integritas akademik dan''
+      - "Konsekuensi pelanggaran disuaikan dengan aturan integritas akademik dan"
   - text: "penduan akademik UIN Sunan Gunung Djati Bandung"
   - list:
       style: alpha
       items:
-      - ''Standar verifikasi minimum (human-in-the-loop), contoh di RPS adalah cek''
+      - "Standar verifikasi minimum (human-in-the-loop), contoh di RPS adalah cek"
   - text: "fakta ke sumber primer, cek logika atau metode, cek bias, cek hak cipta/lisensi, dokumentasi penggunaan (bila dibutuhkan)."
   - list:
       style: alpha
       items:
-      - ''Batasan data dan privasi misalnya mahasiswa dilarang mengunggah data''
+      - "Batasan data dan privasi misalnya mahasiswa dilarang mengunggah data"
   - text: "mahasiswa (nilai/NIM) data responden, dan dokumen internal ke platform AI public."
   - list:
       style: alpha
       items:
-      - ''Ketentuan khusus mata kuliah keagamaan denganpenetapan kesimpulan''
+      - "Ketentuan khusus mata kuliah keagamaan denganpenetapan kesimpulan"
   - text: "normatif (hukum/pendapat) yang wajib merujuk pada sumber asli seperti Al- Qur’an, Sunnah, ijma’, qiyas, dan dokumen terpercaya lainnya, AI hanya alat bantu awal."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2042"
   section:
@@ -762,32 +758,32 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
   - list:
       style: alpha
       items:
-      - ''Perkuat penilaian proses''
+      - "Perkuat penilaian proses"
   - text: "Contoh: tugas artikel 8 halaman dinilai dengan 4 checkpoint: (1) topik dan pertanyaan riset, (2) peta literatur dengan 10 sumber primer, (3) draf 1, (4) final dan refleksi revisi."
   - list:
       style: alpha
       items:
-      - ''Gunakan tugas kontekstual dan data lokal''
+      - "Gunakan tugas kontekstual dan data lokal"
   - text: "Contoh: mahasiswa menganalisis kasus layanan keagamaan/pendidikan di komunitas sekitar kampus (data lapangan, wawancara, observasi). AI tidak dapat menjawab generik tanpa data lokal yang dimiliki mahasiswa."
   - list:
       style: alpha
       items:
-      - ''Tambahkan komponen lisan''
+      - "Tambahkan komponen lisan"
   - text: "Contoh: setelah mengumpulkan esai, mahasiswa melakukan presentasi lisan 7 menit yang menjelaskan argumen inti, metode, dan sumber utama. Ini menguji pemahaman asli."
   - list:
       style: alpha
       items:
-      - ''Gunakan rubrik yang menilai kualitas berpikir''
+      - "Gunakan rubrik yang menilai kualitas berpikir"
   - text: "Contoh rubrik: ketajaman argumen, keterhubungan data–kesimpulan, penggunaan rujukan primer, kedalaman analisis, dan refleksi kritis."
   - list:
       style: alpha
       items:
-      - ''Assessment berbasis demonstrasi/praktik''
+      - "Assessment berbasis demonstrasi/praktik"
   - text: "Contoh: mata kuliah statistik mahasiswa diminta mendemonstrasikan analisis di depan kelas (menjalankan skrip, menjelaskan variabel, menafsirkan output). AI boleh membantu kode, tetapi mahasiswa harus paham."
   - list:
       style: alpha
       items:
-      - ''Desain soal yang tahan AI (AI-resilient)''
+      - "Desain soal yang tahan AI (AI-resilient)"
   - text: "Contoh: soal meminta interpretasi data kelas sendiri, mengaitkan dengan kebijakan kampus atau masyarakat lokal, atau membandingkan dua sumber primer yang ditentukan dosen."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2043"
   section:
@@ -801,12 +797,12 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
   - list:
       style: alpha
       items:
-      - ''Lampiran bukti proses (untuk tugas tertentu)''
-      - ''Pernyataan penggunaan AI (AI disclosure)''
-      - ''Model tugas “AI-assisted writing” (AI sebagai kompetensi)''
-      - ''Dialog akademik saat ada indikasi masalah''
-      - ''Penggunaan alat deteksi (bila dipakai) dengan kehati-hatian''
-      - ''Ketentuan perbaikan bila ada kesalahan keluaran AI''
+      - "Lampiran bukti proses (untuk tugas tertentu)"
+      - "Pernyataan penggunaan AI (AI disclosure)"
+      - "Model tugas “AI-assisted writing” (AI sebagai kompetensi)"
+      - "Dialog akademik saat ada indikasi masalah"
+      - "Penggunaan alat deteksi (bila dipakai) dengan kehati-hatian"
+      - "Ketentuan perbaikan bila ada kesalahan keluaran AI"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2044"
   section:
   - "D. Mekanisme Penilaian yang Menjaga Orisinalitas Mahasiswa"
@@ -818,8 +814,7 @@ PENGGUNAAN AI DALAM PEMBELAJARAN DAN PENILAIAN; A. Penggunaan GenAI dalam Proses
   - text: "Alat deteksi AI (AI detector) dapat digunakan di lingkungan UIN Sunan Gunung Djati Bandung sebagai indikator awal untuk membantu dosen melakukan screening terhadap tugas, laporan, atau naskah. Namun, alat deteksi tidak boleh diperlakukan sebagai bukti tunggal karena tingkat akurasinya bervariasi tergantung pada jenis teks, bahasa, bidang ilmu, panjang dokumen, serta model AI yang diduga digunakan. Dikarenakan AI semakin pintar dan semakin banyak belajar melaui interaksi dengan manusia, maka seringkali hasil generasi teks pun menyerupai manusia. Tak jarang alat deteksi AI menghasilkan deteksi AI yang tinggi pada karya asli manusia."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2045"
   section:
-  - "BAB VII
-DETEKSI AI DAN MEKANISME EVALUASI"
+  - "BAB VII\nDETEKSI AI DAN MEKANISME EVALUASI"
   page: "45"
   last_update: "2026-11-29"
 
@@ -865,33 +860,33 @@ DETEKSI AI DAN MEKANISME EVALUASI"
   - list:
       style: alpha
       items:
-      - ''Hasil aplikasi pendeteksi AI tidak dapat dijadikan satu-satunya dasar untuk''
+      - "Hasil aplikasi pendeteksi AI tidak dapat dijadikan satu-satunya dasar untuk"
   - text: "menyatakan terjadinya pelanggaran akademik."
   - list:
       style: alpha
       items:
-      - ''Hasil deteksi merupakan indikator awal yang harus dikonfirmasi melalui''
+      - "Hasil deteksi merupakan indikator awal yang harus dikonfirmasi melalui"
   - text: "pemeriksaan naskah, bukti proses, sumber rujukan, catatan penggunaan GenAI, dan dialog akademik."
   - list:
       style: alpha
       items:
-      - ''Mahasiswa bertanggung jawab penuh atas seluruh isi tugas, skripsi, tesis, atau''
+      - "Mahasiswa bertanggung jawab penuh atas seluruh isi tugas, skripsi, tesis, atau"
   - text: "disertasi yang diserahkan."
   - list:
       style: alpha
       items:
-      - ''Penilaian mengutamakan penguasaan substansi, proses penyusunan karya,''
+      - "Penilaian mengutamakan penguasaan substansi, proses penyusunan karya,"
   - text: "validitas sumber, dan kemampuan mempertanggungjawabkan isi karya."
   - list:
       style: alpha
       items:
-      - ''Penggunaan GenAI yang diperbolehkan wajib diungkapkan secara transparan.''
-      - ''Pelaksanaan deteksi dan penilaian harus proporsional, edukatif, transparan,''
+      - "Penggunaan GenAI yang diperbolehkan wajib diungkapkan secara transparan."
+      - "Pelaksanaan deteksi dan penilaian harus proporsional, edukatif, transparan,"
   - text: "tidak diskriminatif, serta menjaga kerahasiaan data akademik."
   - list:
       style: alpha
       items:
-      - ''Persentase yang dihasilkan aplikasi pendeteksi AI adalah sinyal pemeriksaan,''
+      - "Persentase yang dihasilkan aplikasi pendeteksi AI adalah sinyal pemeriksaan,"
   - text: "bukan bukti final bahwa suatu teks dibuat oleh AI. Keputusan akademik harus didasarkan pada gabungan bukti dan verifikasi manusia."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2050"
   section:
@@ -905,12 +900,12 @@ DETEKSI AI DAN MEKANISME EVALUASI"
   - list:
       style: alpha
       items:
-      - ''studi kasus kontekstual dan pemecahan masalah;''
-      - ''proyek individu atau kelompok terstruktur;''
-      - ''portofolio dan jurnal reflektif;''
-      - ''praktik, demonstrasi, atau laporan berbasis observasi;''
-      - ''presentasi, ujian lisan, atau oral defense;''
-      - ''tugas berbasis pengalaman lapangan, kondisi lokal, atau data yang''
+      - "studi kasus kontekstual dan pemecahan masalah;"
+      - "proyek individu atau kelompok terstruktur;"
+      - "portofolio dan jurnal reflektif;"
+      - "praktik, demonstrasi, atau laporan berbasis observasi;"
+      - "presentasi, ujian lisan, atau oral defense;"
+      - "tugas berbasis pengalaman lapangan, kondisi lokal, atau data yang"
   - text: "dikumpulkan mahasiswa."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2051"
   section:
@@ -923,12 +918,12 @@ DETEKSI AI DAN MEKANISME EVALUASI"
   - list:
       style: alpha
       items:
-      - ''Penguasaan substansi (25%): Memahami konsep, teori, dan materi yang digunakan (tidak terindikasi ghost writer).''
-      - ''Proses pengerjaan (20%): Tersedia draf, catatan kerja, sumber, revisi, dan bukti perkembangan tugas (tidak terindikasi patch writing).''
-      - ''Penerapan kontekstual (20%): Tugas berkaitan dengan kasus, kondisi, pengalaman, atau data nyata.''
-      - ''Penalaran dan orisinalitas (20%): Menunjukkan analisis, argumentasi, dan keputusan mahasiswa (tidak terindikasi AI is).''
-      - ''Verifikasi dan sumber (10%): Fakta, kutipan, data, dan referensi telah diperiksa (tidak terindikasi sumber fiktif).''
-      - ''Transparansi penggunaan GenAI (5%): Alat, tujuan, bagian yang dibantu, dan proses verifikasi diungkapkan.''
+      - "Penguasaan substansi (25%): Memahami konsep, teori, dan materi yang digunakan (tidak terindikasi ghost writer)."
+      - "Proses pengerjaan (20%): Tersedia draf, catatan kerja, sumber, revisi, dan bukti perkembangan tugas (tidak terindikasi patch writing)."
+      - "Penerapan kontekstual (20%): Tugas berkaitan dengan kasus, kondisi, pengalaman, atau data nyata."
+      - "Penalaran dan orisinalitas (20%): Menunjukkan analisis, argumentasi, dan keputusan mahasiswa (tidak terindikasi AI is)."
+      - "Verifikasi dan sumber (10%): Fakta, kutipan, data, dan referensi telah diperiksa (tidak terindikasi sumber fiktif)."
+      - "Transparansi penggunaan GenAI (5%): Alat, tujuan, bagian yang dibantu, dan proses verifikasi diungkapkan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2052"
   section:
   - "B. Mekanisme Penilaian pada Pembelajaran"
@@ -940,18 +935,18 @@ DETEKSI AI DAN MEKANISME EVALUASI"
   - list:
       style: alpha
       items:
-      - ''Pendekatan Self-Assessment''
+      - "Pendekatan Self-Assessment"
   - text: "Mahasiswa yang menggunakan GenAI dalam penyusunan skripsi, tesis, atau disertasi wajib melakukan self-assessment sebelum naskah diajukan untuk seminar, ujian, atau penilaian akhir. Self-assessment bertujuan untuk:"
   - list:
       style: alpha
       items:
-      - ''meningkatkan kesadaran mahasiswa atas batas penggunaan GenAI;''
-      - ''memastikan kontribusi intelektual mahasiswa tetap dominan;''
-      - ''mendokumentasikan penggunaan GenAI;''
-      - ''membantu pembimbing mengidentifikasi bagian yang perlu diverifikasi;''
-      - ''mencegah penggunaan GenAI yang tidak transparan;''
-      - ''memastikan seluruh isi karya dapat dipertanggungjawabkan.''
-      - ''Ambang Toleransi untuk Pemeriksaan.''
+      - "meningkatkan kesadaran mahasiswa atas batas penggunaan GenAI;"
+      - "memastikan kontribusi intelektual mahasiswa tetap dominan;"
+      - "mendokumentasikan penggunaan GenAI;"
+      - "membantu pembimbing mengidentifikasi bagian yang perlu diverifikasi;"
+      - "mencegah penggunaan GenAI yang tidak transparan;"
+      - "memastikan seluruh isi karya dapat dipertanggungjawabkan."
+      - "Ambang Toleransi untuk Pemeriksaan."
   - text: "tabel hal 49 50 Aplikasi yang dapat digunakan pada Self-assessment dapat menggunakan QuillBot, SciSpace, Grammarly, atau aplikasi AI Detector lain yang memiliki fungsi setara dan disetujui program studi atau perguruan tinggi. Apabila hasil pertama tidak konsisten atau meragukan, pemeriksaan dengan lebih dari satu aplikasi dianjurkan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2053"
   section:
@@ -964,9 +959,7 @@ DETEKSI AI DAN MEKANISME EVALUASI"
   - text: "Pemanfaatan AI/GenAI tidak menghapus tanggung jawab hukum pengguna. Setiap sivitas akademika yang membuat, menggunakan, atau memublikasikan konten dengan bantuan AI tetap dipandang sebagai pihak yang bertanggung jawab atas dampak konten tersebut, baik di lingkungan kampus maupun di ruang publik. Tanggung jawab ini mencakup kewajiban memastikan konten tidak melanggar peraturan perundang- undangan, tidak memuat informasi palsu yang merugikan, tidak melakukan pencemaran nama baik, tidak mengandung ujaran kebencian atau diskriminasi, serta tidak melanggar hak cipta dan hak kekayaan intelektual. Karena AI dapat menghasilkan keluaran yang keliru namun meyakinkan, pengguna wajib melakukan verifikasi (tabayyun) sebelum konten dipakai sebagai dasar keputusan akademik, disebarkan melalui media sosial, atau diterbitkan sebagai dokumen resmi. Dalam konteks institusi, konten yang membawa nama UIN Sunan Gunung Djati bandung, seperti rilis, publikasi resmi, materi promosi, atau konten edukasi public, harus melalui proses pengecekan dan otorisasi sesuai SOP agar tidak menimbulkan risiko hukum dan reputasi bagi universitas."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2054"
   section:
-  - "BAB VIII
-TANGGUNG JAWAB HUKUM, SOSIAL, DAN DAMPAK AI ; 
-A. Tanggung Jawab Hukum atas Konten yang Dihasilkan AI"
+  - "BAB VIII\nTANGGUNG JAWAB HUKUM, SOSIAL, DAN DAMPAK AI ; \nA. Tanggung Jawab Hukum atas Konten yang Dihasilkan AI"
   page: "51"
   last_update: "2026-11-29"
 
@@ -990,11 +983,10 @@ A. Tanggung Jawab Hukum atas Konten yang Dihasilkan AI"
 
 - intent: GenerativeAI_PerlindunganData_klasifikasi
   answer:
-  - text: "Klasifikasi data berdasarkan Gambar 8 terbagi menjadi data public, internal, dan rahasia. 1) Data public merupakan informasi yang memang ditujukan untuk publik (misalnya pengumuman, profil prodi, berita resmi, materi promosi yang sudah rilis). Boleh diproses oleh AI (dengan tetap memperhatikan hak cipta dan akurasi). 2) Data internal adalah informasi operasional yang tidak untuk publik (mis. dokumen kerja internal, SOP draft, notulen rapat internal, rencana kegiatan sebelum diumumkan). Boleh terbatas dengan kontrol (akun institusional, akses terbatas, tidak diunggah ke platform yang tidak disetujui). 3) Data rahasia/sensitive adalah data yang jika bocor menimbulkan risiko tinggi bagi individu/institusi. Contoh data sensitive seperti identitas (NIK/NIM lengkap, alamat, nomor telepon, biometrik), nilai dan rekam akademik individu, data keuangan, data kesehatan, data penelitian yang belum dipublikasikan, dokumen kontrak/kerja sama, kunci API/kredensial, data keamanan sistem, serta informasi rahasia institusi. Data ini dilarang dimasukkan ke AI public, hanya boleh diproses melalui platform yang disetujui dengan kontrol ketat dan persetujuan berwenang.'"
+  - text: "Klasifikasi data berdasarkan Gambar 8 terbagi menjadi data public, internal, dan rahasia. 1) Data public merupakan informasi yang memang ditujukan untuk publik (misalnya pengumuman, profil prodi, berita resmi, materi promosi yang sudah rilis). Boleh diproses oleh AI (dengan tetap memperhatikan hak cipta dan akurasi). 2) Data internal adalah informasi operasional yang tidak untuk publik (mis. dokumen kerja internal, SOP draft, notulen rapat internal, rencana kegiatan sebelum diumumkan). Boleh terbatas dengan kontrol (akun institusional, akses terbatas, tidak diunggah ke platform yang tidak disetujui). 3) Data rahasia/sensitive adalah data yang jika bocor menimbulkan risiko tinggi bagi individu/institusi. Contoh data sensitive seperti identitas (NIK/NIM lengkap, alamat, nomor telepon, biometrik), nilai dan rekam akademik individu, data keuangan, data kesehatan, data penelitian yang belum dipublikasikan, dokumen kontrak/kerja sama, kunci API/kredensial, data keamanan sistem, serta informasi rahasia institusi. Data ini dilarang dimasukkan ke AI public, hanya boleh diproses melalui platform yang disetujui dengan kontrol ketat dan persetujuan berwenang.\\\""
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2026"
   section:
-  - "BAB IX: KEAMANAN DATA DAN PRIVASI 
-A. Perlindungan Data Pribadi dan Data Sensitif"
+  - "BAB IX: KEAMANAN DATA DAN PRIVASI \nA. Perlindungan Data Pribadi dan Data Sensitif"
   page: "55, 56"
   last_update: "2026-11-29"
 
@@ -1031,10 +1023,10 @@ A. Perlindungan Data Pribadi dan Data Sensitif"
   - list:
       style: alpha
       items:
-      - ''Perjanjian pemrosesan data tersedia (Data Processing Agreement/DPA) Pastikan ada ketentuan tertulis tentang tujuan pemrosesan, jenis data, peran penyedia (processor), hak dan kewajiban, retensi/masa simpan, penghapusan data, subprosesor, mekanisme audit atau bukti kepatuhan. Jika tidak ada DPA untuk penggunaan institusional, platform dinilai berisiko lebih tinggi.''
-      - ''Opsi “opt-out pelatihan model” (jika tersedia) Prioritaskan platform yang menyediakan pengaturan agar data pengguna tidak digunakan untuk melatih model. Bila tidak tersedia, batasi penggunaan hanya untuk data publik atau data yang sudah dianonimkan.''
-      - ''Enkripsi dan kontrol akses memadai Minimal yang dicek enkripsi saat transit dan saat tersimpan, kontrol akses berbasis peran (RBAC) bila ada, pengaturan berbagi dokumen yang aman, dan logging aktivitas akses. Jika kontrol akses lemah, platform tidak layak untuk data internal/rahasia.''
-      - ''Penyimpanan sesuai kebijakan kampus Pastikan lokasi penyimpanan/retensi sejalan dengan kebijakan internal. Pastikan data yang diunggah dapat dihapus (right to delete) dan tidak tersimpan permanen tanpa kendali kampus. Mempertimbangkan penyimanan data bersama supaya penelusuran penggunaan AI termonitoring dengan transparan.''
+      - "Perjanjian pemrosesan data tersedia (Data Processing Agreement/DPA) Pastikan ada ketentuan tertulis tentang tujuan pemrosesan, jenis data, peran penyedia (processor), hak dan kewajiban, retensi/masa simpan, penghapusan data, subprosesor, mekanisme audit atau bukti kepatuhan. Jika tidak ada DPA untuk penggunaan institusional, platform dinilai berisiko lebih tinggi."
+      - "Opsi “opt-out pelatihan model” (jika tersedia) Prioritaskan platform yang menyediakan pengaturan agar data pengguna tidak digunakan untuk melatih model. Bila tidak tersedia, batasi penggunaan hanya untuk data publik atau data yang sudah dianonimkan."
+      - "Enkripsi dan kontrol akses memadai Minimal yang dicek enkripsi saat transit dan saat tersimpan, kontrol akses berbasis peran (RBAC) bila ada, pengaturan berbagi dokumen yang aman, dan logging aktivitas akses. Jika kontrol akses lemah, platform tidak layak untuk data internal/rahasia."
+      - "Penyimpanan sesuai kebijakan kampus Pastikan lokasi penyimpanan/retensi sejalan dengan kebijakan internal. Pastikan data yang diunggah dapat dihapus (right to delete) dan tidak tersimpan permanen tanpa kendali kampus. Mempertimbangkan penyimanan data bersama supaya penelusuran penggunaan AI termonitoring dengan transparan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2030"
   section:
   - "B. Penggunaan Platform AI Berbasis Cloud"
@@ -1056,14 +1048,14 @@ A. Perlindungan Data Pribadi dan Data Sensitif"
   - list:
       style: alpha
       items:
-      - ''SSO (Single Sign-On): akses terpusat, mudah dicabut saat ada insiden.''
-      - ''MFA (Multi-Factor Authentication): mengurangi risiko pembajakan akun.''
-      - ''DLP (Data Loss Prevention): mencegah pengunggahan data sensitif ke layanan''
+      - "SSO (Single Sign-On): akses terpusat, mudah dicabut saat ada insiden."
+      - "MFA (Multi-Factor Authentication): mengurangi risiko pembajakan akun."
+      - "DLP (Data Loss Prevention): mencegah pengunggahan data sensitif ke layanan"
   - text: "tidak aman (jika infrastruktur mendukung)."
   - list:
       style: alpha
       items:
-      - ''Logging dan monitoring: pencatatan aktivitas akses/penggunaan untuk''
+      - "Logging dan monitoring: pencatatan aktivitas akses/penggunaan untuk"
   - text: "investigasi dan audit."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2032"
   section:
@@ -1085,8 +1077,7 @@ A. Perlindungan Data Pribadi dan Data Sensitif"
   - text: "Gugus tugas melibatkan unsur pimpinan universitas, LPM, LPPM, PTIPD, unit hukum/kehumasan, perpustakaan (literasi informasi dan sitasi), serta perwakilan fakultas/program studi (termasuk rumpun keagamaan, sosial humaniora, dan sains teknologi)."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2034"
   section:
-  - "BAB X: TATA KELOLA DAN PENGAWASAN AI
-A. Tata Kelola Institusional Penggunaan AI"
+  - "BAB X: TATA KELOLA DAN PENGAWASAN AI\nA. Tata Kelola Institusional Penggunaan AI"
   page: "59"
   last_update: "2026-11-29"
 
@@ -1105,17 +1096,17 @@ A. Tata Kelola Institusional Penggunaan AI"
   - list:
       style: alpha
       items:
-      - ''Sub-Tim Pembelajaran, yang terdiri atas:''
-      - ''Divisi Pengembang Kurikulum.''
-      - ''Divisi Pengembang Penilaian.''
-      - ''Divisi Pengembang Bahan Ajar.''
-      - ''Sub-Tim Riset dan Publikasi, yang melibatkan:''
-      - ''Puslit LPPM.''
-      - ''Rumah Jurnal.''
-      - ''Sub-Tim Keamanan Data (PTIPD), yang bertanggung jawab pada aspek keamanan data dalam penggunaan GenAI.''
-      - ''Sub-Tim Etika dan Moderasi Beragama, yang melibatkan:''
-      - ''Senat Bidang Akademik.''
-      - ''Rumah Moderasi Beragama.''
+      - "Sub-Tim Pembelajaran, yang terdiri atas:"
+      - "Divisi Pengembang Kurikulum."
+      - "Divisi Pengembang Penilaian."
+      - "Divisi Pengembang Bahan Ajar."
+      - "Sub-Tim Riset dan Publikasi, yang melibatkan:"
+      - "Puslit LPPM."
+      - "Rumah Jurnal."
+      - "Sub-Tim Keamanan Data (PTIPD), yang bertanggung jawab pada aspek keamanan data dalam penggunaan GenAI."
+      - "Sub-Tim Etika dan Moderasi Beragama, yang melibatkan:"
+      - "Senat Bidang Akademik."
+      - "Rumah Moderasi Beragama."
   - text: "Secara keseluruhan, Gugus Tugas GenAI (LPM) dibentuk dengan pembagian tugas yang mencakup aspek pembelajaran, riset dan publikasi, keamanan data, serta etika dan moderasi beragama dalam pengawasan penggunaan Generative Artificial Intelligence (GenAI)."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2036"
   section:
@@ -1183,34 +1174,31 @@ A. Tata Kelola Institusional Penggunaan AI"
   - list:
       style: alpha
       items:
-      - ''Setiap mahasiswa, dosen, peneliti, tenaga kependidikan, dan pihak lain yang''
+      - "Setiap mahasiswa, dosen, peneliti, tenaga kependidikan, dan pihak lain yang"
   - text: "menggunakan AI/GenAI dalam kegiatan pendidikan, penelitian, pengabdian kepada masyarakat, atau administrasi akademik wajib mematuhi peraturan integritas akademik, kode etik UIN Sunan Gunung Djati Bandung, ketentuan keamanan informasi, ketentuan pelindungan data pribadi, ketentuan mengenai informasi dan transaksi elektronik, serta kebijakan penggunaan AI/GenAI yang berlaku di lingkungan universitas."
   - list:
       style: alpha
       items:
-      - ''Pelanggaran penggunaan AI/GenAI ditangani secara edukatif, objektif,''
+      - "Pelanggaran penggunaan AI/GenAI ditangani secara edukatif, objektif,"
   - text: "proporsional, transparan, dan akuntabel, dengan menjamin praduga tidak bersalah, hak memperoleh informasi mengenai dugaan pelanggaran, hak memberikan klarifikasi, hak mengajukan bukti, dan hak mengajukan keberatan."
   - list:
       style: alpha
       items:
-      - ''Hasil aplikasi pendeteksi AI, pemeriksa kemiripan, atau alat analisis otomatis''
+      - "Hasil aplikasi pendeteksi AI, pemeriksa kemiripan, atau alat analisis otomatis"
   - text: "lainnya hanya merupakan indikasi awal dan tidak boleh menjadi satu-satunya dasar penetapan pelanggaran. Penetapan harus didukung pemeriksaan substansi, bukti proses, riwayat revisi, log penggunaan AI, sumber rujukan, data penelitian, dan klarifikasi pihak yang diperiksa."
   - list:
       style: alpha
       items:
-      - ''Sanksi internal universitas tidak menghapus kemungkinan timbulnya tanggung''
+      - "Sanksi internal universitas tidak menghapus kemungkinan timbulnya tanggung"
   - text: "jawab administratif, perdata, atau pidana berdasarkan peraturan perundang- undangan."
   - list:
       style: alpha
       items:
-      - ''Rujukan terhadap Undang-Undang Informasi dan Transaksi Elektronik''
+      - "Rujukan terhadap Undang-Undang Informasi dan Transaksi Elektronik"
   - text: "mencakup Undang-Undang Nomor 11 Tahun 2008 beserta perubahan- perubahannya dan harus dibaca bersama peraturan pidana serta peraturan pelaksana yang berlaku pada saat penanganan perkara."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2043"
   section:
-  - "BAB XI:
-SANKSI DAN PENANGANAN PELANGGARAN ETIKA PENGGUNAAN
-AI/GENAI
-A. Ketentuan Umum"
+  - "BAB XI:\nSANKSI DAN PENANGANAN PELANGGARAN ETIKA PENGGUNAAN\nAI/GENAI\nA. Ketentuan Umum"
   page: "62"
   last_update: "2026-11-29"
 
@@ -1220,17 +1208,17 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Pelanggaran Integritas Akademik''
+      - "Pelanggaran Integritas Akademik"
   - text: "Pelanggaran integritas akademik yang dilakukan dengan atau tanpa bantuan AI/GenAI meliputi: 1) Fabrikasi, yaitu membuat data penelitian atau informasi fiktif. 2) Falsifikasi, yaitu merekayasa, mengubah, menghilangkan, atau memanipulasi data dan informasi penelitian. 3) Plagiat, termasuk mengambil karya pihak lain tanpa menyebutkan sumber secara tepat, menulis ulang karya orang lain tanpa menggunakan bahasa sendiri, atau menggunakan kembali karya sendiri tanpa atribusi yang tepat. 4) Kepengarangan yang tidak sah, termasuk mencantumkan orang yang tidak berkontribusi, menghilangkan nama pihak yang berkontribusi, atau menyuruh pihak lain membuat karya untuk diakui sebagai karya sendiri. 5) Konflik kepentingan yang memengaruhi objektivitas karya ilmiah. 6) Pengajuan jamak, yaitu mengajukan karya yang sama pada lebih dari satu jurnal sehingga diterbitkan lebih dari satu kali. Dalam konteks AI/GenAI, pelanggaran dapat berbentuk: 1) mengumpulkan tugas yang dibuat AI sebagai karya pribadi; 2) menggunakan AI untuk menjawab ujian atau asesmen individual tanpa izin; 3) membuat kutipan atau referensi palsu; 4) menciptakan data responden, hasil eksperimen, wawancara, atau observasi fiktif; 5) memanipulasi gambar, tabel, transkrip, statistik, atau hasil penelitian; 6) menggunakan AI untuk menyamarkan plagiarisme; 7) menyembunyikan penggunaan AI yang secara material memengaruhi isi karya; 8) mencantumkan AI sebagai penulis; 9) menggunakan karya mahasiswa atau pihak lain sebagai karya pribadi; atau 10)membuat identitas, persetujuan partisipan, atau dokumen akademik palsu."
   - list:
       style: alpha
       items:
-      - ''Pelanggaran Sistem Elektronik dan Keamanan Informasi''
+      - "Pelanggaran Sistem Elektronik dan Keamanan Informasi"
   - text: "1) mengakses akun, komputer, basis data, sistem akademik, atau penyimpanan digital milik orang lain tanpa hak; 2) memperoleh dokumen elektronik dengan menerobos atau melampaui sistem pengamanan; 3) mengubah, memindahkan, mentransfer, menghapus, menyembunyikan, atau merusak informasi elektronik tanpa hak; 4) menggunakan AI untuk membuat atau memanipulasi dokumen elektronik agar dianggap sebagai data yang autentik; 5) menggunakan kredensial atau identitas orang lain; 6) mengganggu sistem elektronik universitas; atau 7) menyebarkan dokumen rahasia universitas melalui platform AI publik."
   - list:
       style: alpha
       items:
-      - ''Pelanggaran Pelindungan Data Pribadi''
+      - "Pelanggaran Pelindungan Data Pribadi"
   - text: "1) memasukkan data mahasiswa, dosen, tenaga kependidikan, responden, pasien, narasumber, atau mitra ke platform AI tanpa dasar pemrosesan yang sah; 2) mengunggah transkrip wawancara yang memuat identitas partisipan tanpa anonimisasi; 3) memperoleh atau mengumpulkan data pribadi tanpa hak; 4) mengungkapkan atau menyebarkan data pribadi kepada pihak yang tidak berhak 5) menggunakan data pribadi untuk tujuan yang berbeda dari persetujuan awal; 6) membuat data pribadi palsu atau memalsukan identitas; 7) mengabaikan keamanan penyimpanan data; 8) tidak melaporkan insiden kebocoran data kepada unit yang berwenang; atau 9) tetap menyimpan data yang seharusnya dihapus atau dimusnahkan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2044"
   section:
@@ -1271,49 +1259,49 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Tingkat Ringan''
-      - ''Kriteria umum:''
-      - ''Pelanggaran pertama.''
-      - ''Dampaknya terbatas.''
-      - ''Tidak terdapat niat menipu yang kuat.''
-      - ''Dapat segera diperbaiki.''
-      - ''Tidak menimbulkan kebocoran data atau kerugian material.''
-      - ''Contoh pelanggaran:''
-      - ''Disclosure penggunaan AI tidak lengkap.''
-      - ''Menggunakan AI untuk penyuntingan bahasa tanpa menyebutkan alat.''
-      - ''Tidak menyimpan log penggunaan.''
-      - ''Keluaran AI belum diverifikasi, tetapi segera diperbaiki.''
-      - ''Kelalaian administratif yang tidak memengaruhi substansi penilaian.''
-      - ''Tingkat Sedang''
-      - ''Kriteria umum:''
-      - ''Dilakukan dengan kesadaran atau karena kelalaian serius.''
-      - ''Memengaruhi penilaian atau mutu akademik.''
-      - ''Merupakan pengulangan pelanggaran ringan.''
-      - ''Menimbulkan risiko terbatas terhadap data atau pihak lain.''
-      - ''Contoh pelanggaran:''
-      - ''Menggunakan AI pada tugas yang dibatasi.''
-      - ''Menyerahkan bagian substansial tugas yang dibuat AI.''
-      - ''Membuat referensi yang tidak dapat diverifikasi.''
-      - ''Menggunakan AI detector sebagai satu-satunya dasar untuk menghukum mahasiswa.''
-      - ''Mengunggah data pribadi dengan anonimisasi yang tidak memadai.''
-      - ''Tidak memperbaiki pelanggaran setelah teguran.''
-      - ''Tingkat Berat''
-      - ''Kriteria umum:''
-      - ''Dilakukan dengan sengaja, sistematis, atau berulang.''
-      - ''Menimbulkan kerugian serius.''
-      - ''Melibatkan fabrikasi, falsifikasi, akses tanpa hak, penyalahgunaan data pribadi, pemalsuan identitas, atau upaya menutupi pelanggaran.''
-      - ''Contoh pelanggaran:''
-      - ''Fabrikasi data.''
-      - ''Memanipulasi hasil.''
-      - ''Plagiarisme substansial.''
-      - ''Membuat jawaban ujian menggunakan AI tanpa izin.''
-      - ''Tugas akhir dibuat pihak lain atau AI tanpa kontribusi ilmiah mahasiswa.''
-      - ''Melakukan akses ilegal ke sistem.''
-      - ''Menyebarkan data pribadi.''
-      - ''Membuat dokumen atau persetujuan palsu.''
-      - ''Membuat deepfake yang merugikan.''
-      - ''Melakukan tindakan balasan kepada pelapor.''
-      - ''Menghilangkan atau merusak bukt''
+      - "Tingkat Ringan"
+      - "Kriteria umum:"
+      - "Pelanggaran pertama."
+      - "Dampaknya terbatas."
+      - "Tidak terdapat niat menipu yang kuat."
+      - "Dapat segera diperbaiki."
+      - "Tidak menimbulkan kebocoran data atau kerugian material."
+      - "Contoh pelanggaran:"
+      - "Disclosure penggunaan AI tidak lengkap."
+      - "Menggunakan AI untuk penyuntingan bahasa tanpa menyebutkan alat."
+      - "Tidak menyimpan log penggunaan."
+      - "Keluaran AI belum diverifikasi, tetapi segera diperbaiki."
+      - "Kelalaian administratif yang tidak memengaruhi substansi penilaian."
+      - "Tingkat Sedang"
+      - "Kriteria umum:"
+      - "Dilakukan dengan kesadaran atau karena kelalaian serius."
+      - "Memengaruhi penilaian atau mutu akademik."
+      - "Merupakan pengulangan pelanggaran ringan."
+      - "Menimbulkan risiko terbatas terhadap data atau pihak lain."
+      - "Contoh pelanggaran:"
+      - "Menggunakan AI pada tugas yang dibatasi."
+      - "Menyerahkan bagian substansial tugas yang dibuat AI."
+      - "Membuat referensi yang tidak dapat diverifikasi."
+      - "Menggunakan AI detector sebagai satu-satunya dasar untuk menghukum mahasiswa."
+      - "Mengunggah data pribadi dengan anonimisasi yang tidak memadai."
+      - "Tidak memperbaiki pelanggaran setelah teguran."
+      - "Tingkat Berat"
+      - "Kriteria umum:"
+      - "Dilakukan dengan sengaja, sistematis, atau berulang."
+      - "Menimbulkan kerugian serius."
+      - "Melibatkan fabrikasi, falsifikasi, akses tanpa hak, penyalahgunaan data pribadi, pemalsuan identitas, atau upaya menutupi pelanggaran."
+      - "Contoh pelanggaran:"
+      - "Fabrikasi data."
+      - "Memanipulasi hasil."
+      - "Plagiarisme substansial."
+      - "Membuat jawaban ujian menggunakan AI tanpa izin."
+      - "Tugas akhir dibuat pihak lain atau AI tanpa kontribusi ilmiah mahasiswa."
+      - "Melakukan akses ilegal ke sistem."
+      - "Menyebarkan data pribadi."
+      - "Membuat dokumen atau persetujuan palsu."
+      - "Membuat deepfake yang merugikan."
+      - "Melakukan tindakan balasan kepada pelapor."
+      - "Menghilangkan atau merusak bukt"
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2048"
   section:
   - "C.Klasifikasi Tingkat Pelanggaran"
@@ -1326,77 +1314,77 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Teguran _ Tingkat ringan''
+      - "Teguran _ Tingkat ringan"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Disclosure penggunaan AI tidak lengkap.''
-      - ''Tidak menyimpan catatan penggunaan AI.''
-      - ''Menggunakan AI untuk penyuntingan atau peringkasan yang diperbolehkan, tetapi tidak melakukan verifikasi memadai.''
-      - ''Pelanggaran pertama yang tidak memengaruhi substansi tugas.''
-      - ''Peringatan Tertulis _ Tingkat ringan–sedang''
+      - "Disclosure penggunaan AI tidak lengkap."
+      - "Tidak menyimpan catatan penggunaan AI."
+      - "Menggunakan AI untuk penyuntingan atau peringkasan yang diperbolehkan, tetapi tidak melakukan verifikasi memadai."
+      - "Pelanggaran pertama yang tidak memengaruhi substansi tugas."
+      - "Peringatan Tertulis _ Tingkat ringan–sedang"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Mengulangi pelanggaran setelah mendapat teguran.''
-      - ''Menggunakan AI pada bagian yang dibatasi.''
-      - ''Menggunakan sumber atau kutipan keluaran AI yang tidak dapat diverifikasi.''
-      - ''Menolak memperbaiki disclosure.''
-      - ''Kelalaian menjaga data yang belum mengakibatkan kebocoran.''
-      - ''Penundaan Pemberian Sebagian Hak Mahasiswa _ Tingkat sedang''
+      - "Mengulangi pelanggaran setelah mendapat teguran."
+      - "Menggunakan AI pada bagian yang dibatasi."
+      - "Menggunakan sumber atau kutipan keluaran AI yang tidak dapat diverifikasi."
+      - "Menolak memperbaiki disclosure."
+      - "Kelalaian menjaga data yang belum mengakibatkan kebocoran."
+      - "Penundaan Pemberian Sebagian Hak Mahasiswa _ Tingkat sedang"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Melakukan pelanggaran secara berulang.''
-      - ''Tidak menyerahkan bukti proses atau log setelah diminta.''
-      - ''Menggunakan AI secara tidak sah pada tugas penting.''
-      - ''Mengunggah data penelitian atau data partisipan tanpa mengikuti prosedur yang ditetapkan.''
-      - ''Menghambat pemeriksaan.''
-      - ''Pembatalan Nilai _ Tingkat sedang–berat''
+      - "Melakukan pelanggaran secara berulang."
+      - "Tidak menyerahkan bukti proses atau log setelah diminta."
+      - "Menggunakan AI secara tidak sah pada tugas penting."
+      - "Mengunggah data penelitian atau data partisipan tanpa mengikuti prosedur yang ditetapkan."
+      - "Menghambat pemeriksaan."
+      - "Pembatalan Nilai _ Tingkat sedang–berat"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Menggunakan AI untuk menjawab ujian atau asesmen individual tanpa izin.''
-      - ''Menyerahkan tugas yang secara substansial dibuat AI sebagai karya pribadi.''
-      - ''Melakukan plagiarisme berbantuan AI.''
-      - ''Menggunakan referensi palsu.''
-      - ''Merekayasa data atau analisis.''
-      - ''Tidak mampu mempertanggungjawabkan isi karya.''
-      - ''Pemberhentian dengan Hormat dari Status sebagai Mahasiswa _ Tingkat berat''
+      - "Menggunakan AI untuk menjawab ujian atau asesmen individual tanpa izin."
+      - "Menyerahkan tugas yang secara substansial dibuat AI sebagai karya pribadi."
+      - "Melakukan plagiarisme berbantuan AI."
+      - "Menggunakan referensi palsu."
+      - "Merekayasa data atau analisis."
+      - "Tidak mampu mempertanggungjawabkan isi karya."
+      - "Pemberhentian dengan Hormat dari Status sebagai Mahasiswa _ Tingkat berat"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Melakukan pelanggaran berat atau berulang yang menunjukkan kegagalan memenuhi integritas akademik setelah pembinaan dan sanksi sebelumnya.''
-      - ''Pemberian sanksi mempertimbangkan kondisi khusus serta ketentuan akademik.''
-      - ''Pemberhentian Tidak dengan Hormat dari Status sebagai Mahasiswa _ Tingkat berat''
+      - "Melakukan pelanggaran berat atau berulang yang menunjukkan kegagalan memenuhi integritas akademik setelah pembinaan dan sanksi sebelumnya."
+      - "Pemberian sanksi mempertimbangkan kondisi khusus serta ketentuan akademik."
+      - "Pemberhentian Tidak dengan Hormat dari Status sebagai Mahasiswa _ Tingkat berat"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Melakukan fabrikasi atau falsifikasi secara sistematis.''
-      - ''Membeli atau menyerahkan karya yang dibuat pihak lain atau AI.''
-      - ''Melakukan akses tanpa hak ke sistem akademik.''
-      - ''Melakukan pemalsuan identitas atau dokumen.''
-      - ''Menyebarkan data pribadi secara sengaja.''
-      - ''Memanipulasi nilai.''
-      - ''Melakukan pelanggaran secara terorganisasi.''
-      - ''Mengulangi pelanggaran berat.''
-      - ''Pembatalan Ijazah Apabila Telah Lulus _ Tingkat berat''
+      - "Melakukan fabrikasi atau falsifikasi secara sistematis."
+      - "Membeli atau menyerahkan karya yang dibuat pihak lain atau AI."
+      - "Melakukan akses tanpa hak ke sistem akademik."
+      - "Melakukan pemalsuan identitas atau dokumen."
+      - "Menyebarkan data pribadi secara sengaja."
+      - "Memanipulasi nilai."
+      - "Melakukan pelanggaran secara terorganisasi."
+      - "Mengulangi pelanggaran berat."
+      - "Pembatalan Ijazah Apabila Telah Lulus _ Tingkat berat"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Setelah kelulusan ditemukan bahwa skripsi, tesis, disertasi, atau karya yang menentukan kelulusan mengandung:''
-      - ''Plagiarisme substansial.''
-      - ''Fabrikasi.''
-      - ''Falsifikasi.''
-      - ''Kepengarangan tidak sah.''
-      - ''Penggunaan AI yang disembunyikan dan secara material menghilangkan kontribusi ilmiah lulusan.''
+      - "Setelah kelulusan ditemukan bahwa skripsi, tesis, disertasi, atau karya yang menentukan kelulusan mengandung:"
+      - "Plagiarisme substansial."
+      - "Fabrikasi."
+      - "Falsifikasi."
+      - "Kepengarangan tidak sah."
+      - "Penggunaan AI yang disembunyikan dan secara material menghilangkan kontribusi ilmiah lulusan."
   - text: "Permendikbudristek Nomor 39 Tahun 2021 juga memuat sanksi administratif bagi mahasiswa berupa pengurangan nilai atas karya ilmiah, penundaan atau pembatalan sebagian hak mahasiswa, pembatalan nilai satu atau beberapa mata kuliah, pemberhentian dari status mahasiswa, serta pembatalan ijazah, sertifikat kompetensi, atau sertifikat profesi."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2049"
   section:
@@ -1410,40 +1398,40 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Teguran Lisan _ Tingkat ringan''
+      - "Teguran Lisan _ Tingkat ringan"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Tidak mengungkapkan penggunaan AI dalam materi pendukung yang sifatnya terbatas.''
-      - ''Menggunakan keluaran AI tanpa verifikasi memadai, tetapi segera memperbaikinya.''
-      - ''Tidak mencantumkan aturan AI secara jelas dalam instruksi tugas.''
-      - ''Kelalaian pertama yang tidak menimbulkan kerugian.''
-      - ''Peringatan Tertulis _ Tingkat ringan–sedang''
+      - "Tidak mengungkapkan penggunaan AI dalam materi pendukung yang sifatnya terbatas."
+      - "Menggunakan keluaran AI tanpa verifikasi memadai, tetapi segera memperbaikinya."
+      - "Tidak mencantumkan aturan AI secara jelas dalam instruksi tugas."
+      - "Kelalaian pertama yang tidak menimbulkan kerugian."
+      - "Peringatan Tertulis _ Tingkat ringan–sedang"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Mengulangi pelanggaran setelah mendapat teguran.''
-      - ''Menggunakan AI untuk menghasilkan materi, rubrik, atau penilaian tanpa pemeriksaan.''
-      - ''Menilai mahasiswa hanya berdasarkan AI detector.''
-      - ''Memasukkan data mahasiswa atau penelitian ke platform yang tidak disetujui.''
-      - ''Tidak menjaga dokumentasi.''
-      - ''Tidak mengungkapkan penggunaan AI yang memengaruhi karya ilmiah.''
-      - ''Peringatan Keras Tertulis _ Tingkat sedang–berat''
+      - "Mengulangi pelanggaran setelah mendapat teguran."
+      - "Menggunakan AI untuk menghasilkan materi, rubrik, atau penilaian tanpa pemeriksaan."
+      - "Menilai mahasiswa hanya berdasarkan AI detector."
+      - "Memasukkan data mahasiswa atau penelitian ke platform yang tidak disetujui."
+      - "Tidak menjaga dokumentasi."
+      - "Tidak mengungkapkan penggunaan AI yang memengaruhi karya ilmiah."
+      - "Peringatan Keras Tertulis _ Tingkat sedang–berat"
   - text: "Bentuk pelanggaran yang dapat dikenai sanksi:"
   - list:
       style: alpha
       items:
-      - ''Melakukan plagiarisme berbantuan AI.''
-      - ''Membuat referensi atau data palsu.''
-      - ''Menggunakan karya mahasiswa sebagai karya pribadi.''
-      - ''Menyalahgunakan data mahasiswa atau partisipan.''
-      - ''Mengungkapkan informasi rahasia.''
-      - ''Melakukan pemalsuan dokumen.''
-      - ''Menghalangi pemeriksaan.''
-      - ''Melakukan tindakan balasan terhadap pelapor.''
-      - ''Mengulangi pelanggaran tingkat sedang.''
+      - "Melakukan plagiarisme berbantuan AI."
+      - "Membuat referensi atau data palsu."
+      - "Menggunakan karya mahasiswa sebagai karya pribadi."
+      - "Menyalahgunakan data mahasiswa atau partisipan."
+      - "Mengungkapkan informasi rahasia."
+      - "Melakukan pemalsuan dokumen."
+      - "Menghalangi pemeriksaan."
+      - "Melakukan tindakan balasan terhadap pelapor."
+      - "Mengulangi pelanggaran tingkat sedang."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2050"
   section:
   - "E. Sanksi bagi Dosen dan Tenaga Kependidikan"
@@ -1456,27 +1444,27 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Penerimaan Laporan''
+      - "Penerimaan Laporan"
   - text: "Laporan dugaan pelanggaran harus: 1) disampaikan melalui saluran resmi; 2) memuat identitas pelapor, kecuali mekanisme khusus memungkinkan perlindungan identitas; 3) menjelaskan pihak yang dilaporkan; 4) menjelaskan waktu, tempat, karya, sistem, atau data yang terkait; 5) dilengkapi bukti awal yang relevan; dan 6) dibuat dengan itikad baik."
   - list:
       style: alpha
       items:
-      - ''Pemeriksaan Awal''
+      - "Pemeriksaan Awal"
   - text: "1) memastikan laporan berada dalam kewenangan universitas; 2) menilai kecukupan bukti awal; 3) mencegah pemeriksaan ganda atas perkara yang sama; 4) menetapkan kebutuhan tindakan pengamanan sementara; 5) melindungi data pribadi pelapor, terlapor, saksi, dan partisipan; serta 6) memastikan tidak terdapat konflik kepentingan dalam tim pemeriksa."
   - list:
       style: alpha
       items:
-      - ''Pemberitahuan dan Klarifikasi''
+      - "Pemberitahuan dan Klarifikasi"
   - text: "Pihak yang dilaporkan berhak: 1) memperoleh pemberitahuan tertulis mengenai dugaan pelanggaran; 2) mengetahui bukti yang dapat dibuka menurut ketentuan; 3) memberikan jawaban dan klarifikasi; 4) mengajukan dokumen, saksi, ahli, atau bukti proses; 5) menjelaskan penggunaan AI/GenAI; 6) didampingi sesuai kebijakan universitas; dan 7) memperoleh keputusan tertulis."
   - list:
       style: alpha
       items:
-      - ''Pemeriksaan Bukti''
+      - "Pemeriksaan Bukti"
   - text: "Bukti dapat meliputi: 1) naskah dan draf; 2) riwayat revisi; 3) log penggunaan GenAI; 4) prompt dan keluaran yang relevan; 5) metadata dokumen; 6) sumber rujukan; 7) data mentah penelitian; 8) persetujuan partisipan; 9) catatan pembimbingan; 10)hasil presentasi atau ujian lisan; 11)bukti akses sistem; dan 12)hasil pemeriksaan aplikasi. Pemeriksaan dilaksanakan berdasarkan prinsip keadilan, kejujuran, kecermatan, keseimbangan, dan transparansi. Dalam perkara integritas karya ilmiah, pemeriksaan dilakukan oleh tim sesuai ketentuan universitas dan hasilnya disertai rekomendasi sanksi."
   - list:
       style: alpha
       items:
-      - ''Penetapan Keputusan''
+      - "Penetapan Keputusan"
   - text: "Keputusan sekurang-kurangnya memuat: 1) identitas pihak yang diperiksa; 2) uraian pelanggaran yang terbukti dan tidak terbukti; 3) bukti yang dipertimbangkan; 4) tingkat pelanggaran; 5) faktor yang memberatkan dan meringankan; 6) sanksi yang dijatuhkan; 7) tindakan pemulihan; 8) jangka waktu pelaksanaan; dan 9) mekanisme keberatan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2051"
   section:
@@ -1490,12 +1478,12 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Faktor yang Memberatkan''
+      - "Faktor yang Memberatkan"
   - text: "1) dilakukan dengan sengaja atau direncanakan; 2) bertujuan memperoleh nilai, jabatan, dana, publikasi, atau keuntungan lain; 3) melibatkan fabrikasi, falsifikasi, atau pemalsuan identitas; 4) dilakukan secara terorganisasi; 5) menyangkut data pribadi yang bersifat spesifik atau sensitif; 6) menimbulkan kerugian akademik, reputasi, finansial, psikologis, atau hukum; 7) dilakukan oleh pihak yang memiliki posisi pembimbingan atau kewenangan; 8) menghalangi pemeriksaan atau menghilangkan bukti; 9) melakukan intimidasi atau tindakan balasan kepada pelapor dan saksi; 10)tidak mengakui atau tidak memperbaiki pelanggaran; atau 11)pernah dikenai sanksi sebelumnya."
   - list:
       style: alpha
       items:
-      - ''Faktor yang Meringankan''
+      - "Faktor yang Meringankan"
   - text: "1) pelanggaran terjadi pertama kali; 2) dampaknya terbatas dan dapat dipulihkan; 3) pelaku mengakui kesalahan secara sukarela; 4) segera menghentikan penggunaan atau penyebaran; 5) membantu proses pemeriksaan; 6) menyerahkan bukti secara lengkap; 7) melakukan koreksi atau penarikan karya; 8) meminta maaf dan memulihkan kerugian; atau 9) aturan penggunaan AI sebelumnya belum disampaikan secara jelas."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2052"
   section:
@@ -1518,19 +1506,19 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''Pihak yang dikenai sanksi berhak mengajukan keberatan secara tertulis disertai''
+      - "Pihak yang dikenai sanksi berhak mengajukan keberatan secara tertulis disertai"
   - text: "alasan dan bukti pendukung."
   - list:
       style: alpha
       items:
-      - ''Keberatan tidak serta-merta menunda tindakan pengamanan data atau sistem.''
-      - ''Apabila pihak yang diperiksa dinyatakan tidak terbukti, universitas wajib''
+      - "Keberatan tidak serta-merta menunda tindakan pengamanan data atau sistem."
+      - "Apabila pihak yang diperiksa dinyatakan tidak terbukti, universitas wajib"
   - text: "memulihkan hak akademik atau kepegawaiannya, memperbaiki catatan administratif, menjaga kerahasiaan hasil pemeriksaan, dan mengambil langkah pemulihan reputasi secara proporsional."
   - list:
       style: alpha
       items:
-      - ''Pelapor yang beritikad baik harus dilindungi dari intimidasi atau pembalasan.''
-      - ''Mengacu pada Permendikbudristek Nomor 39 Tahun 2021, keberatan dapat''
+      - "Pelapor yang beritikad baik harus dilindungi dari intimidasi atau pembalasan."
+      - "Mengacu pada Permendikbudristek Nomor 39 Tahun 2021, keberatan dapat"
   - text: "diajukan dalam jangka waktu 21 hari sejak sanksi ditetapkan; keberatan dijawab paling lama 14 hari sejak diterima; dan penyelesaian keberatan dilakukan paling lama 60 hari sejak jawaban diterbitkan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2054"
   section:
@@ -1544,18 +1532,18 @@ A. Ketentuan Umum"
   - list:
       style: alpha
       items:
-      - ''pelatihan integritas akademik dan literasi AI;''
-      - ''penulisan ulang atau perbaikan tugas;''
-      - ''penyusunan disclosure penggunaan AI;''
-      - ''verifikasi ulang data dan sumber;''
-      - ''penarikan atau koreksi publikasi;''
-      - ''penghapusan data dari platform AI;''
-      - ''pemberitahuan dan pemulihan bagi subjek data terdampak;''
-      - ''pembatasan sementara akses ke sistem;''
-      - ''pembimbingan khusus;''
-      - ''ujian lisan atau presentasi ulang;''
-      - ''kewajiban menyusun refleksi etik; atau''
-      - ''pemantauan penggunaan AI dalam jangka waktu tertentu.''
+      - "pelatihan integritas akademik dan literasi AI;"
+      - "penulisan ulang atau perbaikan tugas;"
+      - "penyusunan disclosure penggunaan AI;"
+      - "verifikasi ulang data dan sumber;"
+      - "penarikan atau koreksi publikasi;"
+      - "penghapusan data dari platform AI;"
+      - "pemberitahuan dan pemulihan bagi subjek data terdampak;"
+      - "pembatasan sementara akses ke sistem;"
+      - "pembimbingan khusus;"
+      - "ujian lisan atau presentasi ulang;"
+      - "kewajiban menyusun refleksi etik; atau"
+      - "pemantauan penggunaan AI dalam jangka waktu tertentu."
   - text: "Tindakan edukatif tidak menggantikan sanksi apabila pelanggaran terbukti berat atau mengandung dugaan tindak pidana."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2055"
   section:
@@ -1568,9 +1556,7 @@ A. Ketentuan Umum"
   - text: "pemanfaatan AI dan GenAI tanpa didukung literasi yang memadai berpotensi menimbulkan berbagai risiko, seperti ketergantungan berlebihan terhadap sistem otomatis, pelanggaran etika akademik, penyalahgunaan karya intelektual, kebocoran data pribadi, bias algoritmik, disinformasi, serta penyimpangan dari nilai- nilai keislaman dan integritas ilmiah."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2056"
   section:
-  - "BAB XII
-LITERASI, PELATIHAN, DAN PENGEMBANGAN SDM 
-A. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
+  - "BAB XII\nLITERASI, PELATIHAN, DAN PENGEMBANGAN SDM \nA. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
   page: "71"
   last_update: "2026-11-29"
 
@@ -1643,11 +1629,11 @@ A. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
   - list:
       style: alpha
       items:
-      - ''sertifikasi kompetensi AI pada tingkat Basic, Intermediate, dan Advanced;''
-      - ''pembentukan komunitas praktik melalui forum, klinik, dan laboratorium AI;''
-      - ''konsultasi dan pendampingan melalui helpdesk, klinik, serta riset;''
-      - ''pengembangan kapasitas melalui program Training of Trainers (ToT) dan magang riset;''
-      - ''integrasi kelembagaan melalui BKD, SISTER, dan LMS.''
+      - "sertifikasi kompetensi AI pada tingkat Basic, Intermediate, dan Advanced;"
+      - "pembentukan komunitas praktik melalui forum, klinik, dan laboratorium AI;"
+      - "konsultasi dan pendampingan melalui helpdesk, klinik, serta riset;"
+      - "pengembangan kapasitas melalui program Training of Trainers (ToT) dan magang riset;"
+      - "integrasi kelembagaan melalui BKD, SISTER, dan LMS."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2064"
   section:
   - "C.Penguatan Kapasitas SDM dan Gugus Tugas AI"
@@ -1677,8 +1663,7 @@ A. Literasi AI Etis bagi Dosen, Mahasiswa, dan Tenaga Kependidikan"
   - text: "Ya, Karena pedoman ini bersifat dinamis. Universitas akan melakukan evaluasi dan pembaruan secara berkala mengikuti perkembangan teknologi, perubahan regulasi, serta kebutuhan pembelajaran dan riset."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2068"
   section:
-  - "BAB XII
-PENUTUP"
+  - "BAB XII\nPENUTUP"
   page: "75"
   last_update: "2026-11-29"
 
@@ -1687,8 +1672,7 @@ PENUTUP"
   - text: "Pedoman ini menegaskan satu prinsip utama yaitu AI adalah alat bantu untuk memperkuat kinerja Tridharma, bukan pengganti akal, adab, dan tanggung jawab ilmiah manusia.Pedoman ini juga menegaskan pentingnya perlindungan data pribadi dan data sensitif, serta kehati-hatian dalam penggunaan platform AI berbasis cloud melalui mekanisme evaluasi, kontrol akses, enkripsi, kebijakan penyimpanan, dan manajemen insiden. Selain itu, universitas berkomitmen memperkuat literasi dan kapasitas sivitas akademika agar penggunaan AI/GenAI mendorong inovasi pembelajaran, produktivitas penelitian, dan efektivitas layanan, tanpa mengorbankan keamanan, kepatuhan hukum, hak cipta, maupun reputasi institusi."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2069"
   section:
-  - "BAB XII
-PENUTUP"
+  - "BAB XII\nPENUTUP"
   page: "75"
   last_update: "2026-11-29"
 
@@ -1697,8 +1681,7 @@ PENUTUP"
   - text: "Pedoman Pemanfaatan Artificial Intelligence (AI) dan Generative AI (GenAI) di UIN Sunan Gunung Djati Bandung disusun sebagai rujukan bersama agar pemanfaatan teknologi AI berlangsung bertanggung jawab, aman, bermutu, dan berkeadaban. Seluruh bab dalam dokumen ini, mulai dari kerangka umum, prinsip etika, integritas akademik, pembelajaran dan penilaian, deteksi AI, tanggung jawab hukum dan sosial, keamanan data dan privasi, hingga tata kelola dan pengawasan."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2070"
   section:
-  - "BAB XII
-PENUTUP"
+  - "BAB XII\nPENUTUP"
   page: "75"
   last_update: "2026-11-29"
 
@@ -1708,95 +1691,95 @@ PENUTUP"
   - list:
       style: alpha
       items:
-      - ''Aplikasi pengolahan teks dan asisten AI''
-      - ''OpenAI: Model AI yang dapat digunakan untuk menyusun draf, melakukan analisis, meringkas informasi, serta mengintegrasikan sistem melalui API.''
-      - ''ChatGPT: Asisten AI untuk brainstorming, meringkas materi, latihan soal, dan membantu penyusunan draf tulisan.''
-      - ''Gemini: Asisten AI untuk menjawab pertanyaan, meringkas informasi, dan mengembangkan ide.''
-      - ''Claude: Membantu meringkas dokumen panjang dan melakukan analisis teks.''
-      - ''DeepSeek: Membantu brainstorming, analisis, dan penulisan kode.''
-      - ''Microsoft Copilot: Membantu pekerjaan menggunakan aplikasi Microsoft Office.''
-      - ''Agnes: Asisten AI untuk membantu menghasilkan ide, ringkasan, dan draf tulisan.''
-      - ''Aplikasi penerjemahan dan penyuntingan bahasa''
-      - ''BahasaKita: Membantu memperbaiki ejaan, struktur kalimat, dan gaya bahasa akademik dalam bahasa Indonesia.''
-      - ''DeepL Write: Membantu memperbaiki gaya penulisan, terutama dalam bahasa Inggris.''
-      - ''Grammarly: Memeriksa tata bahasa, kejelasan, dan konsistensi gaya tulisan.''
-      - ''Meemo Prosa: Membantu penyuntingan bahasa Indonesia untuk dokumen akademik.''
-      - ''Hemingway: Membantu meningkatkan kejelasan dan keterbacaan tulisan.''
-      - ''Google Translate: Membantu menerjemahkan literatur dan komunikasi.''
-      - ''Bing Translator: Membantu proses penerjemahan dengan tetap memperhatikan ketepatan istilah.''
-      - ''DeepL: Membantu menerjemahkan dokumen akademik.''
-      - ''Aplikasi penelitian dan pengelolaan referensi''
-      - ''Connected Papers: Membantu menemukan artikel ilmiah melalui pemetaan hubungan sitasi.''
-      - ''Open Knowledge Maps: Membantu memetakan topik dan kelompok penelitian.''
-      - ''Research Rabbit: Membantu menemukan artikel ilmiah dan memetakan keterkaitan antarpaper.''
-      - ''Perplexity: Membantu pencarian informasi awal berdasarkan sumber rujukan.''
-      - ''SciSpace: Membantu membaca dan memahami artikel ilmiah.''
-      - ''Mendeley: Membantu mengelola referensi, sitasi, dan daftar pustaka.''
-      - ''Scopus AI: Membantu eksplorasi literatur ilmiah melalui basis data Scopus.''
-      - ''Elicit: Membantu menemukan dan merangkum bukti dari penelitian ilmiah.''
-      - ''NotebookLM: Membantu meringkas dan menjawab pertanyaan berdasarkan dokumen yang diunggah.''
-      - ''Aplikasi pemrograman dan pengembangan teknologi''
-      - ''GitHub Copilot: Memberikan saran kode untuk mendukung pembelajaran pemrograman dan penelitian.''
-      - ''Chat.z.ai: Membantu pembuatan perangkat lunak, antarmuka pengguna, dan kode program.''
-      - ''DeepSeek: Membantu analisis serta pengembangan kode program.''
-      - ''Aplikasi pembuatan dan pengolahan gambar''
-      - ''Stable Diffusion: Menghasilkan ilustrasi untuk modul dan poster pembelajaran.''
-      - ''DALL·E 3: Membuat visual untuk infografik dan materi pembelajaran.''
-      - ''Illustroke: Membuat ikon dan ilustrasi berbentuk vektor.''
-      - ''Midjourney: Menghasilkan ilustrasi kreatif.''
-      - ''Stockimg: Membantu menghasilkan aset visual seperti poster dan thumbnail.''
-      - ''Flair.ai: Membuat foto produk dan visual branding.''
-      - ''Clean Up: Membersihkan atau menghapus objek tertentu pada gambar.''
-      - ''Eraser: Membantu membuat diagram teknis, seperti flowchart dan arsitektur sistem.''
-      - ''Canva: Membantu pembuatan desain grafis, poster, infografik, dan modul.''
-      - ''Microsoft Designer: Membantu membuat poster, banner, dan konten media sosial.''
-      - ''Figma: Membantu merancang desain antarmuka aplikasi (UI/UX) dan prototipe.''
-      - ''Aplikasi pembuatan dan pengolahan audio''
-      - ''Google Text-to-Speech: Mengubah teks menjadi suara untuk materi pembelajaran.''
-      - ''TTS Prosa: Menghasilkan audio berbahasa Indonesia untuk narasi pembelajaran.''
-      - ''Speechify: Membacakan dokumen PDF dan artikel dalam bentuk suara.''
-      - ''Mubert: Menghasilkan musik latar untuk konten edukasi.''
-      - ''Soundful: Membuat musik latar untuk video pembelajaran.''
-      - ''Suno: Menghasilkan lagu atau musik untuk konten edukasi.''
-      - ''Krisp: Mengurangi gangguan suara saat kuliah daring atau webinar.''
-      - ''Cleanvoice: Membersihkan gangguan suara dan jeda pada rekaman audio.''
-      - ''Vocal Remover: Memisahkan vokal dan musik dalam pengolahan audio.''
-      - ''Aplikasi transkripsi suara menjadi teks''
-      - ''Whisper: Mengubah rekaman kuliah atau wawancara menjadi teks.''
-      - ''Microsoft Azure Speech to Text: Mendukung transkripsi suara untuk kebutuhan institusi.''
-      - ''Sonix: Membantu transkripsi rekaman audio dan video.''
-      - ''Otter.ai: Membuat transkripsi dan ringkasan rapat maupun kegiatan pembelajaran.''
-      - ''Descript: Membantu transkripsi serta penyuntingan audio dan video berbasis teks.''
-      - ''Aplikasi pembuatan dan pengolahan video''
-      - ''Synthesia: Membuat video pembelajaran menggunakan avatar digital.''
-      - ''Sora AI: Menghasilkan video dari deskripsi teks untuk visualisasi konsep.''
-      - ''Lumen5: Mengubah artikel atau poin-poin tulisan menjadi video.''
-      - ''InVideo: Membantu pembuatan video menggunakan templat.''
-      - ''RunwayML: Membantu penyuntingan dan pembuatan video dengan teknologi AI.''
-      - ''DeepBrain: Membuat video menggunakan presenter virtual berbasis AI.''
-      - ''Filmora: Membantu penyuntingan video untuk kebutuhan pembelajaran dan pengabdian.''
-      - ''Aplikasi pembuatan presentasi dan dokumen''
-      - ''Tome.app: Membantu membuat kerangka dan rancangan awal slide presentasi.''
-      - ''Magic Slides: Menghasilkan draf slide berdasarkan teks.''
-      - ''SmallPPT: Membantu pembuatan slide presentasi secara cepat.''
-      - ''AIPPT: Membantu menyusun materi presentasi menggunakan AI.''
-      - ''Gamma: Membantu membuat presentasi dan dokumen visual.''
-      - ''Aplikasi kolaborasi, manajemen, dan otomasi''
-      - ''ClickUp: Membantu mengelola proyek penelitian, tugas, jadwal, dan dokumentasi.''
-      - ''Miro: Menyediakan papan kolaborasi untuk brainstorming dan diskusi.''
-      - ''n8n: Membantu mengotomatisasi alur kerja dan mengintegrasikan berbagai layanan.''
-      - ''Padlet: Membantu mengumpulkan tugas, diskusi, dan refleksi pembelajaran.''
-      - ''Mentimeter: Membuat polling, kuis, dan word cloud untuk kegiatan pembelajaran.''
-      - ''Kahoot: Membuat kuis interaktif untuk evaluasi pembelajaran.''
-      - ''Wayground: Membantu membuat aktivitas pembelajaran dan latihan interaktif.''
-      - ''Wix: Membantu pembuatan situs web untuk kebutuhan akademik dan informasi.''
-      - ''Odoo: Membantu pengelolaan organisasi, seperti proyek, inventaris, dan layanan.''
-      - ''Aplikasi analisis data dan laporan''
-      - ''Julius.ai: Membantu menganalisis data, khususnya spreadsheet dan angka, serta menghasilkan ringkasan dan informasi penting.''
-      - ''Real Fast Reports: Membantu menyusun laporan kegiatan berdasarkan data terstruktur.''
-      - ''Aplikasi pemeriksaan dan evaluasi akademik''
-      - ''Gradescope: Membantu mempercepat pemeriksaan tugas dan penerapan rubrik penilaian.''
-      - ''Turnitin: Membantu memeriksa tingkat kemiripan naskah untuk mendukung integritas akademik.''
+      - "Aplikasi pengolahan teks dan asisten AI"
+      - "OpenAI: Model AI yang dapat digunakan untuk menyusun draf, melakukan analisis, meringkas informasi, serta mengintegrasikan sistem melalui API."
+      - "ChatGPT: Asisten AI untuk brainstorming, meringkas materi, latihan soal, dan membantu penyusunan draf tulisan."
+      - "Gemini: Asisten AI untuk menjawab pertanyaan, meringkas informasi, dan mengembangkan ide."
+      - "Claude: Membantu meringkas dokumen panjang dan melakukan analisis teks."
+      - "DeepSeek: Membantu brainstorming, analisis, dan penulisan kode."
+      - "Microsoft Copilot: Membantu pekerjaan menggunakan aplikasi Microsoft Office."
+      - "Agnes: Asisten AI untuk membantu menghasilkan ide, ringkasan, dan draf tulisan."
+      - "Aplikasi penerjemahan dan penyuntingan bahasa"
+      - "BahasaKita: Membantu memperbaiki ejaan, struktur kalimat, dan gaya bahasa akademik dalam bahasa Indonesia."
+      - "DeepL Write: Membantu memperbaiki gaya penulisan, terutama dalam bahasa Inggris."
+      - "Grammarly: Memeriksa tata bahasa, kejelasan, dan konsistensi gaya tulisan."
+      - "Meemo Prosa: Membantu penyuntingan bahasa Indonesia untuk dokumen akademik."
+      - "Hemingway: Membantu meningkatkan kejelasan dan keterbacaan tulisan."
+      - "Google Translate: Membantu menerjemahkan literatur dan komunikasi."
+      - "Bing Translator: Membantu proses penerjemahan dengan tetap memperhatikan ketepatan istilah."
+      - "DeepL: Membantu menerjemahkan dokumen akademik."
+      - "Aplikasi penelitian dan pengelolaan referensi"
+      - "Connected Papers: Membantu menemukan artikel ilmiah melalui pemetaan hubungan sitasi."
+      - "Open Knowledge Maps: Membantu memetakan topik dan kelompok penelitian."
+      - "Research Rabbit: Membantu menemukan artikel ilmiah dan memetakan keterkaitan antarpaper."
+      - "Perplexity: Membantu pencarian informasi awal berdasarkan sumber rujukan."
+      - "SciSpace: Membantu membaca dan memahami artikel ilmiah."
+      - "Mendeley: Membantu mengelola referensi, sitasi, dan daftar pustaka."
+      - "Scopus AI: Membantu eksplorasi literatur ilmiah melalui basis data Scopus."
+      - "Elicit: Membantu menemukan dan merangkum bukti dari penelitian ilmiah."
+      - "NotebookLM: Membantu meringkas dan menjawab pertanyaan berdasarkan dokumen yang diunggah."
+      - "Aplikasi pemrograman dan pengembangan teknologi"
+      - "GitHub Copilot: Memberikan saran kode untuk mendukung pembelajaran pemrograman dan penelitian."
+      - "Chat.z.ai: Membantu pembuatan perangkat lunak, antarmuka pengguna, dan kode program."
+      - "DeepSeek: Membantu analisis serta pengembangan kode program."
+      - "Aplikasi pembuatan dan pengolahan gambar"
+      - "Stable Diffusion: Menghasilkan ilustrasi untuk modul dan poster pembelajaran."
+      - "DALL·E 3: Membuat visual untuk infografik dan materi pembelajaran."
+      - "Illustroke: Membuat ikon dan ilustrasi berbentuk vektor."
+      - "Midjourney: Menghasilkan ilustrasi kreatif."
+      - "Stockimg: Membantu menghasilkan aset visual seperti poster dan thumbnail."
+      - "Flair.ai: Membuat foto produk dan visual branding."
+      - "Clean Up: Membersihkan atau menghapus objek tertentu pada gambar."
+      - "Eraser: Membantu membuat diagram teknis, seperti flowchart dan arsitektur sistem."
+      - "Canva: Membantu pembuatan desain grafis, poster, infografik, dan modul."
+      - "Microsoft Designer: Membantu membuat poster, banner, dan konten media sosial."
+      - "Figma: Membantu merancang desain antarmuka aplikasi (UI/UX) dan prototipe."
+      - "Aplikasi pembuatan dan pengolahan audio"
+      - "Google Text-to-Speech: Mengubah teks menjadi suara untuk materi pembelajaran."
+      - "TTS Prosa: Menghasilkan audio berbahasa Indonesia untuk narasi pembelajaran."
+      - "Speechify: Membacakan dokumen PDF dan artikel dalam bentuk suara."
+      - "Mubert: Menghasilkan musik latar untuk konten edukasi."
+      - "Soundful: Membuat musik latar untuk video pembelajaran."
+      - "Suno: Menghasilkan lagu atau musik untuk konten edukasi."
+      - "Krisp: Mengurangi gangguan suara saat kuliah daring atau webinar."
+      - "Cleanvoice: Membersihkan gangguan suara dan jeda pada rekaman audio."
+      - "Vocal Remover: Memisahkan vokal dan musik dalam pengolahan audio."
+      - "Aplikasi transkripsi suara menjadi teks"
+      - "Whisper: Mengubah rekaman kuliah atau wawancara menjadi teks."
+      - "Microsoft Azure Speech to Text: Mendukung transkripsi suara untuk kebutuhan institusi."
+      - "Sonix: Membantu transkripsi rekaman audio dan video."
+      - "Otter.ai: Membuat transkripsi dan ringkasan rapat maupun kegiatan pembelajaran."
+      - "Descript: Membantu transkripsi serta penyuntingan audio dan video berbasis teks."
+      - "Aplikasi pembuatan dan pengolahan video"
+      - "Synthesia: Membuat video pembelajaran menggunakan avatar digital."
+      - "Sora AI: Menghasilkan video dari deskripsi teks untuk visualisasi konsep."
+      - "Lumen5: Mengubah artikel atau poin-poin tulisan menjadi video."
+      - "InVideo: Membantu pembuatan video menggunakan templat."
+      - "RunwayML: Membantu penyuntingan dan pembuatan video dengan teknologi AI."
+      - "DeepBrain: Membuat video menggunakan presenter virtual berbasis AI."
+      - "Filmora: Membantu penyuntingan video untuk kebutuhan pembelajaran dan pengabdian."
+      - "Aplikasi pembuatan presentasi dan dokumen"
+      - "Tome.app: Membantu membuat kerangka dan rancangan awal slide presentasi."
+      - "Magic Slides: Menghasilkan draf slide berdasarkan teks."
+      - "SmallPPT: Membantu pembuatan slide presentasi secara cepat."
+      - "AIPPT: Membantu menyusun materi presentasi menggunakan AI."
+      - "Gamma: Membantu membuat presentasi dan dokumen visual."
+      - "Aplikasi kolaborasi, manajemen, dan otomasi"
+      - "ClickUp: Membantu mengelola proyek penelitian, tugas, jadwal, dan dokumentasi."
+      - "Miro: Menyediakan papan kolaborasi untuk brainstorming dan diskusi."
+      - "n8n: Membantu mengotomatisasi alur kerja dan mengintegrasikan berbagai layanan."
+      - "Padlet: Membantu mengumpulkan tugas, diskusi, dan refleksi pembelajaran."
+      - "Mentimeter: Membuat polling, kuis, dan word cloud untuk kegiatan pembelajaran."
+      - "Kahoot: Membuat kuis interaktif untuk evaluasi pembelajaran."
+      - "Wayground: Membantu membuat aktivitas pembelajaran dan latihan interaktif."
+      - "Wix: Membantu pembuatan situs web untuk kebutuhan akademik dan informasi."
+      - "Odoo: Membantu pengelolaan organisasi, seperti proyek, inventaris, dan layanan."
+      - "Aplikasi analisis data dan laporan"
+      - "Julius.ai: Membantu menganalisis data, khususnya spreadsheet dan angka, serta menghasilkan ringkasan dan informasi penting."
+      - "Real Fast Reports: Membantu menyusun laporan kegiatan berdasarkan data terstruktur."
+      - "Aplikasi pemeriksaan dan evaluasi akademik"
+      - "Gradescope: Membantu mempercepat pemeriksaan tugas dan penerapan rubrik penilaian."
+      - "Turnitin: Membantu memeriksa tingkat kemiripan naskah untuk mendukung integritas akademik."
   source_reference: "Pedoman Generative AI UIN Sunan Gunung Djati Bandung 2071"
   section:
   - "Lampiran 3. Aplikasi Gen AI yang diperbolehkan"
